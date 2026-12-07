@@ -1,0 +1,9 @@
+{
+  "package": "xz-decompress@0.2.3",
+  "upstream": "https://github.com/httptoolkit/xz-decompress",
+  "revision": "02e7ec3ee164de24cd3d1baf76911dd0be68a7c0",
+  "inputSha256": "eb37d130fd379597765e87a044b243fb6ac6d0870ea468374003b9d4c2bee0e4",
+  "tool": "Binaryen 110",
+  "toolRevision": "590f63782b9ee6307a2bc0e21917001a66ba16ba",
+  "outputSha256": "766c39d60f3efdc5dbd37ea1e69d33d70f57362a2b13704c92464f0590593324"
+}

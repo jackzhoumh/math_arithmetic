@@ -1,0 +1,7 @@
+{
+  "name": "Calc",
+  "repository": "https://github.com/Develifture/scientific-calculator",
+  "revision": "f79fbd8a20fbc2e152867811500bfb63212ef5e9",
+  "license": "MIT",
+  "mathjs": { "version": "13.2.3", "license": "Apache-2.0" }
+}

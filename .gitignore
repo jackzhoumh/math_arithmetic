@@ -1,0 +1,33 @@
+# 发布文件和构建输出
+/math.html
+/dist/
+/out/
+/coverage/
+
+# 本地依赖和缓存
+node_modules/
+.venv/
+venv/
+.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+
+# 临时目录、日志和编辑器文件
+/.tmp/
+/tmp/
+*.tmp
+*.temp
+*.log
+/npm-debug.log*
+*.swp
+*.swo
+*~
+*.bak
+.DS_Store
+Thumbs.db
+
+# 开发与验收文档
+!/docs/AGENTS.md
+!/docs/VALIDATION.md
