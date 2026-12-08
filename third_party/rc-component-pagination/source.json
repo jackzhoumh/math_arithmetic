@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/pagination",
+  "version": "1.7.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/pagination",
+  "revision": "f71d381edfabb6047ff5f1f3d8a82651f1377fcd",
+  "archiveSha256": "f5d17a14d9c537578e8593b11d321a42a1183e1b92ec0f7c4aafa39858dbbe4f",
+  "archiveUrl": "https://codeload.github.com/react-component/pagination/tar.gz/f71d381edfabb6047ff5f1f3d8a82651f1377fcd",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-pagination/react-component-pagination-f71d381edfabb6047ff5f1f3d8a82651f1377fcd.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/pagination@1.7.0": {
+      "license": "MIT",
+      "integrity": "sha512-bG3H6gNTABAX9wIRjonxld2SU8C4wvpq/8Xgg30oQWsunRTtUeIlM7J+9UvJAC0CXgG9ZFpoiQ+vbyOuXCcveA=="
+    }
+  }
+}

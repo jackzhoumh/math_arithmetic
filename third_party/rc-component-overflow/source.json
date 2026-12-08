@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/overflow",
+  "version": "1.0.1",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/overflow",
+  "revision": "3636d9e68493d6937e050363e5e24d9d380d3acd",
+  "archiveSha256": "0f3285eb5c53006da1de1358b1c3557f95bf5a53f0776361b81c2a29cf7106e6",
+  "archiveUrl": "https://codeload.github.com/react-component/overflow/tar.gz/3636d9e68493d6937e050363e5e24d9d380d3acd",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-overflow/react-component-overflow-3636d9e68493d6937e050363e5e24d9d380d3acd.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "2481b61123d4f8be84e11847d4bc9684f2aa073d1d2a3275e36fdb7f1cff019a"
+  },
+  "npm": {
+    "@rc-component/overflow@1.0.1": {
+      "license": "MIT",
+      "integrity": "sha512-syfmgAABaHCnCDzPwHZ/2tuvIcpOO3jefYZMmfkN+pmo8HKTzsfhS57vxo4ksPdN0By+uWVJhJWNFozNBxi2eA=="
+    }
+  }
+}

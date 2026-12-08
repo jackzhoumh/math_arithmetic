@@ -1,0 +1,19 @@
+{
+  "name": "jose",
+  "version": "5.10.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/panva/jose.git",
+  "revision": "839b6dad41af850ced40c7a9badf1d725259aefc",
+  "archiveSha256": "f103c7d30c56c641f53d95e34f9f724b37b166ac73f565b6086449b8251fa9d0",
+  "archiveUrl": "https://codeload.github.com/panva/jose/tar.gz/839b6dad41af850ced40c7a9badf1d725259aefc",
+  "localArchive": "jose/source-5.10.0.tar.gz",
+  "licenses": {
+    "LICENSE": "8078b0829d6c3e9ecde2f003e1966e4cad3efc6e7a640efbab0313cc166b1af1"
+  },
+  "npm": {
+    "jose@5.10.0": {
+      "license": "MIT",
+      "integrity": "sha512-s+3Al/p9g32Iq+oqXxkW//7jk2Vig6FF1CFqzVXoTUXt2qz89YWbL+OwS17NFYEvxC35n0FKeGO2LGYSxeM2Gg=="
+    }
+  }
+}

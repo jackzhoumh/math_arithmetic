@@ -1,0 +1,66 @@
+# 发布文件和构建输出
+/dist/
+/out/
+/coverage/
+
+# Git 网页预览入口
+!/index.html
+
+# 第三方展开源码、发行件和预构建文件
+/third_party/*/src/
+/third_party/*/distfiles/
+/third_party/*/prebuilt/
+/third_party/*/generated/
+/third_party/**/*.whl
+
+# 本地依赖和缓存
+node_modules/
+.venv/
+venv/
+.cache/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+
+# 本地环境配置和凭据
+.env
+.env.*
+*.env
+!.env.example
+!.env.sample
+!.env.template
+.npmrc
+.pypirc
+.netrc
+.git-credentials
+credentials.json
+id_rsa
+id_ecdsa
+id_ed25519
+id_dsa
+*.key
+*.pem
+*.p8
+*.p12
+*.pfx
+*.jks
+*.keystore
+
+# 临时目录、日志和编辑器文件
+/.tmp/
+/tmp/
+*.tmp
+*.temp
+*.log
+/npm-debug.log*
+*.swp
+*.swo
+*~
+*.bak
+.DS_Store
+Thumbs.db
+
+# 开发与验收文档
+!/docs/AGENTS.md
+!/docs/VALIDATION.md

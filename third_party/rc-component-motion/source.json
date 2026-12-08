@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/motion",
+  "version": "1.4.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/motion",
+  "revision": "2149783ec8cee3212703787a7fed88dc1a093e6a",
+  "archiveSha256": "42396ba28e2417d0544dc25140e09702129ea653ef5c561a24aa9703f5090117",
+  "archiveUrl": "https://codeload.github.com/react-component/motion/tar.gz/2149783ec8cee3212703787a7fed88dc1a093e6a",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-motion/react-component-motion-2149783ec8cee3212703787a7fed88dc1a093e6a.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/motion@1.4.0": {
+      "license": "MIT",
+      "integrity": "sha512-Eg2Wop56M8ZS1KrNhBHZD29gFg+WOT3W+ckncJuuLSGV95EabAyewJH6p28BFJryCSqRsuXRH3/iMiAIY7dtnw=="
+    }
+  }
+}

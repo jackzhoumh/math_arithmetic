@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/trigger",
+  "version": "3.10.1",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/trigger",
+  "revision": "6e7b38514578d8c259eb42f2b79d69817c66b41e",
+  "archiveSha256": "0f5cf9fecfd85faff09dc66847232e74fb16994c28239e0c19bc7906c06178a5",
+  "archiveUrl": "https://codeload.github.com/react-component/trigger/tar.gz/6e7b38514578d8c259eb42f2b79d69817c66b41e",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-trigger/react-component-trigger-6e7b38514578d8c259eb42f2b79d69817c66b41e.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "4973f756e858531bdae451f98054278dabd2ef50fc4d3dbccc084ee35964ad3d"
+  },
+  "npm": {
+    "@rc-component/trigger@3.10.1": {
+      "license": "MIT",
+      "integrity": "sha512-mXlDN0IXdtV8Yqqm8195ECCyrbmfvvfKvwVvSlH0+qvKD6BUF8gRhEjSy0FOcD1+CcDRHgTiX99LoxfQrmh3Cw=="
+    }
+  }
+}

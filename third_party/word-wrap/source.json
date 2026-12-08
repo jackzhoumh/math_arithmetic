@@ -1,0 +1,19 @@
+{
+  "name": "word-wrap",
+  "version": "1.2.5",
+  "kind": "upstream",
+  "origin": "git+https://github.com/jonschlinkert/word-wrap.git",
+  "revision": "207044ebda1dd3809d15b6000a48409266536771",
+  "archiveSha256": "2e4f9934aac849bb86efde8c246f620f88af02a9d87c11b945f3408efdbdf9a4",
+  "archiveUrl": "https://codeload.github.com/jonschlinkert/word-wrap/tar.gz/207044ebda1dd3809d15b6000a48409266536771",
+  "localArchive": "word-wrap/source-1.2.5.tar.gz",
+  "licenses": {
+    "LICENSE": "73b5283588baa142c5baaef5f56d3e8fdea7a30b214e8c5737e87640f882453a"
+  },
+  "npm": {
+    "word-wrap@1.2.5": {
+      "license": "MIT",
+      "integrity": "sha512-BN22B5eaMMI9UMtjrGd5g5eCYPpCPDUy0FJXbYsaT5zYxjFOckS53SQDE3pWkVoWpHXVb3BrYcEN4Twa55B5cA=="
+    }
+  }
+}

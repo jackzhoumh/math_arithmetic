@@ -1,0 +1,19 @@
+{
+  "name": "commander",
+  "version": "12.1.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/tj/commander.js.git",
+  "revision": "970ecae402b253de691e6a9066fea22f38fe7431",
+  "archiveSha256": "12c8c6e3f36127e3ca439cf75e9067fc1935a806481eb140ff4a8b9fcd61322b",
+  "archiveUrl": "https://codeload.github.com/tj/commander.js/tar.gz/970ecae402b253de691e6a9066fea22f38fe7431",
+  "localArchive": "commander/source-12.1.0.tar.gz",
+  "licenses": {
+    "LICENSE": "04512a63dce4d2d506ad612dc0bd7681ccf6e3655f7b6eaef7dfac8323d1ec0b"
+  },
+  "npm": {
+    "commander@12.1.0": {
+      "license": "MIT",
+      "integrity": "sha512-Vw8qHK3bZM9y/P10u3Vib8o/DdkvA2OtPtZvD871QKjy74Wj1WSKFILMPRPSdUSx5RFK1arlJzEtA4PkFgnbuA=="
+    }
+  }
+}

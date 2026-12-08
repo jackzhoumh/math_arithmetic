@@ -1,0 +1,21 @@
+{
+  "name": "clsx",
+  "version": "2.1.1",
+  "kind": "upstream",
+  "origin": "https://github.com/lukeed/clsx",
+  "revision": "925494cf31bcd97d3337aacd34e659e80cae7fe2",
+  "archiveSha256": "90b01de6b585bd1f2a86edee60a0142e2d4ac3347ae9dc297a76033eb4b77e73",
+  "archiveUrl": "https://codeload.github.com/lukeed/clsx/tar.gz/925494cf31bcd97d3337aacd34e659e80cae7fe2",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "clsx/lukeed-clsx-925494cf31bcd97d3337aacd34e659e80cae7fe2.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97"
+  },
+  "npm": {
+    "clsx@2.1.1": {
+      "license": "MIT",
+      "integrity": "sha512-eYm0QWBtUrBWZWG0d386OGAw16Z995PiOVo2B7bjWSbHedGl5e0ZWaq65kOGgUSNesEIDkB9ISbTg/JK9dhCZA=="
+    }
+  }
+}

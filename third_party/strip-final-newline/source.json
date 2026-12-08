@@ -1,0 +1,19 @@
+{
+  "name": "strip-final-newline",
+  "version": "2.0.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/sindresorhus/strip-final-newline.git",
+  "revision": "51c93d6c8683d9fd1cacdb32f2afebac9a1155a1",
+  "archiveSha256": "d2f7a1aefa2d93f53ce1aa0f6d8cebc2c072c4658e8618d072e7f6d11c3f818a",
+  "archiveUrl": "https://codeload.github.com/sindresorhus/strip-final-newline/tar.gz/51c93d6c8683d9fd1cacdb32f2afebac9a1155a1",
+  "localArchive": "strip-final-newline/source-2.0.0.tar.gz",
+  "licenses": {
+    "LICENSE": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+  },
+  "npm": {
+    "strip-final-newline@2.0.0": {
+      "license": "MIT",
+      "integrity": "sha512-BrpvfNAE3dcvq7ll3xVumzjKjZQ5tI1sEUIKr3Uoks0XUl45St3FlatVqef9prk4jRDzhW6WZg+3bk93y6pLjA=="
+    }
+  }
+}

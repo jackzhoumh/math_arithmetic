@@ -1,0 +1,19 @@
+{
+  "name": "deep-is",
+  "version": "0.1.4",
+  "kind": "upstream",
+  "origin": "git+ssh://git@github.com/thlorenz/deep-is.git",
+  "revision": "2f94b606a8be7df8c5c1c536cce4e32f5eeef1e1",
+  "archiveSha256": "709d219922a1b2b3d43a8cb24f65484bc8524cce2f29ef16b5f81fae2d73a8e3",
+  "archiveUrl": "https://codeload.github.com/thlorenz/deep-is/tar.gz/2f94b606a8be7df8c5c1c536cce4e32f5eeef1e1",
+  "localArchive": "deep-is/source-0.1.4.tar.gz",
+  "licenses": {
+    "LICENSE": "f2042f3634c4136d06b5139c9c6aefb81a3a462b514548bc1845953233dfba98"
+  },
+  "npm": {
+    "deep-is@0.1.4": {
+      "license": "MIT",
+      "integrity": "sha512-oIPzksmTg4/MriiaYGO+okXDT7ztn/w3Eptv/+gSIdMdKsJo0u4CfYNFJPy+4SKMuCqGw2wxnA+URMg3t8a/bQ=="
+    }
+  }
+}

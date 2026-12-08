@@ -1,0 +1,22 @@
+{
+  "name": "@ant-design/icons",
+  "version": "6.3.4",
+  "kind": "upstream",
+  "origin": "https://github.com/ant-design/ant-design-icons",
+  "revision": "7f2516ac91226d2b41f93b35cb5197c8d94f7189",
+  "archiveSha256": "2b73c58deffca639b01c0ad34545dc46685574088a11749a12e2d28544f6cc78",
+  "archiveUrl": "https://codeload.github.com/ant-design/ant-design-icons/tar.gz/7f2516ac91226d2b41f93b35cb5197c8d94f7189",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "ant-design-icons/ant-design-ant-design-icons-7f2516ac91226d2b41f93b35cb5197c8d94f7189.tar.gz",
+  "revisionEvidence": "release commit bumping package.json to 6.3.4",
+  "subdirectory": "packages/icons-react",
+  "licenses": {
+    "LICENSE": "5d367fb0a07340571542eb4ee8eb1add62d37b71bad6786a57c2e9a86bf76c70"
+  },
+  "npm": {
+    "@ant-design/icons@6.3.4": {
+      "license": "MIT",
+      "integrity": "sha512-kDoUlppczVyCUTFthF6cHmPzMBYqNZQhu9j6EyIX/YIdM9j9CZNZoJUjzVw7/1v1VO8WwVMmPp15r/uwIAS0AQ=="
+    }
+  }
+}

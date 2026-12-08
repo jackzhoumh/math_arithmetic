@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/rate",
+  "version": "1.0.1",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/rate",
+  "revision": "87c72e7781fa0e3060d3575e7fd5910f26696e3a",
+  "archiveSha256": "c33246dee7dc3e6991e1524ef885271467d09fe37799e80cb5d22b19fa0a519a",
+  "archiveUrl": "https://codeload.github.com/react-component/rate/tar.gz/87c72e7781fa0e3060d3575e7fd5910f26696e3a",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "rc-component-rate/react-component-rate-87c72e7781fa0e3060d3575e7fd5910f26696e3a.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "5d0427088e37071c4b942de990f6365d5c2d195f3e957ce925322d184784e2eb"
+  },
+  "npm": {
+    "@rc-component/rate@1.0.1": {
+      "license": "MIT",
+      "integrity": "sha512-bkXxeBqDpl5IOC7yL7GcSYjQx9G8H+6kLYQnNZWeBYq2OYIv1MONd6mqKTjnnJYpV0cQIU2z3atdW0j1kttpTw=="
+    }
+  }
+}

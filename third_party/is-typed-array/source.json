@@ -1,0 +1,19 @@
+{
+  "name": "is-typed-array",
+  "version": "1.1.15",
+  "kind": "upstream",
+  "origin": "git://github.com/inspect-js/is-typed-array.git",
+  "revision": "4310dcb2d390f090bc74f557174301cd8aed5d5c",
+  "archiveSha256": "db297186ecf5756ea43588ed7357f800d192e91e8c9bf1ed45c7e6e88e648354",
+  "archiveUrl": "https://codeload.github.com/inspect-js/is-typed-array/tar.gz/4310dcb2d390f090bc74f557174301cd8aed5d5c",
+  "localArchive": "is-typed-array/source-1.1.15.tar.gz",
+  "licenses": {
+    "LICENSE": "c61652db3d2808f667b48af0a358f0d85fd07ad4a0d0b1a50882dec3b764c522"
+  },
+  "npm": {
+    "is-typed-array@1.1.15": {
+      "license": "MIT",
+      "integrity": "sha512-p3EcsicXjit7SaskXHs1hA91QxgTw46Fv6EFKKGS5DRFLD8yKnohjF3hxoju94b/OcMZoQukzpPpBE9uLVKzgQ=="
+    }
+  }
+}

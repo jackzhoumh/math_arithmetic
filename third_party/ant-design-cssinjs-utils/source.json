@@ -1,0 +1,21 @@
+{
+  "name": "@ant-design/cssinjs-utils",
+  "version": "2.1.2",
+  "kind": "upstream",
+  "origin": "https://github.com/ant-design/cssinjs-util",
+  "revision": "0c992a1706f0b74de9c57bd348f8c063b72a16f3",
+  "archiveSha256": "58c49a6a180977795fefe77e0eabb4040f76e46fc5c726ed73d0f6d2a660180a",
+  "archiveUrl": "https://codeload.github.com/ant-design/cssinjs-util/tar.gz/0c992a1706f0b74de9c57bd348f8c063b72a16f3",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "ant-design-cssinjs-utils/ant-design-cssinjs-util-0c992a1706f0b74de9c57bd348f8c063b72a16f3.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "4973f756e858531bdae451f98054278dabd2ef50fc4d3dbccc084ee35964ad3d"
+  },
+  "npm": {
+    "@ant-design/cssinjs-utils@2.1.2": {
+      "license": "MIT",
+      "integrity": "sha512-5fTHQ158jJJ5dC/ECeyIdZUzKxE/mpEMRZxthyG1sw/AKRHKgJBg00Yi6ACVXgycdje7KahRNvNET/uBccwCnA=="
+    }
+  }
+}

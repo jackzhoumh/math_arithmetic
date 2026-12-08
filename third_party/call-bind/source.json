@@ -1,0 +1,19 @@
+{
+  "name": "call-bind",
+  "version": "1.0.9",
+  "kind": "upstream",
+  "origin": "git+https://github.com/ljharb/call-bind.git",
+  "revision": "8d6a98c3e049fac59e17b9a2399bb39624d7abd7",
+  "archiveSha256": "dc358f1fbbba564469404150a9de479ec99570918500c3782a4c63b6739a384c",
+  "archiveUrl": "https://codeload.github.com/ljharb/call-bind/tar.gz/8d6a98c3e049fac59e17b9a2399bb39624d7abd7",
+  "localArchive": "call-bind/source-1.0.9.tar.gz",
+  "licenses": {
+    "LICENSE": "39c5ec504cf6bd5cd782a7c695828e09189df79f5d94840e4f08feb97b9fd416"
+  },
+  "npm": {
+    "call-bind@1.0.9": {
+      "license": "MIT",
+      "integrity": "sha512-a/hy+pNsFUTR+Iz8TCJvXudKVLAnz/DyeSUo10I5yvFDQJBFU2s9uqQpoSrJlroHUKoKqzg+epxyP9lqFdzfBQ=="
+    }
+  }
+}

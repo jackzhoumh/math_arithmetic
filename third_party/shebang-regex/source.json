@@ -1,0 +1,19 @@
+{
+  "name": "shebang-regex",
+  "version": "3.0.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/sindresorhus/shebang-regex.git",
+  "revision": "27a9a6f0f85c04b9c37a43cf7503fdb58f5ae8d6",
+  "archiveSha256": "216926cf46c00b58cb8808650b4068ed2121a93bce6b9dd779be7efd2d973355",
+  "archiveUrl": "https://codeload.github.com/sindresorhus/shebang-regex/tar.gz/27a9a6f0f85c04b9c37a43cf7503fdb58f5ae8d6",
+  "localArchive": "shebang-regex/source-3.0.0.tar.gz",
+  "licenses": {
+    "LICENSE": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+  },
+  "npm": {
+    "shebang-regex@3.0.0": {
+      "license": "MIT",
+      "integrity": "sha512-7++dFhtcx3353uBaq8DDR4NuxBetBzC7ZQOhmTQInHEd6bSrXdiEyzCvG07Z44UYdLShWUyXt5M/yhz8ekcb1A=="
+    }
+  }
+}

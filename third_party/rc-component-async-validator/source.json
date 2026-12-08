@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/async-validator",
+  "version": "6.0.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/async-validator",
+  "revision": "75ebc66dc53afd22ef863501e33fdd9bb46037b4",
+  "archiveSha256": "215746c2aa4650b319f0f74fddef57ac5f2d4dc891737dd3ef534660d89b9dca",
+  "archiveUrl": "https://codeload.github.com/react-component/async-validator/tar.gz/75ebc66dc53afd22ef863501e33fdd9bb46037b4",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-async-validator/react-component-async-validator-75ebc66dc53afd22ef863501e33fdd9bb46037b4.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "5d0427088e37071c4b942de990f6365d5c2d195f3e957ce925322d184784e2eb"
+  },
+  "npm": {
+    "@rc-component/async-validator@6.0.0": {
+      "license": "MIT",
+      "integrity": "sha512-D3AGQwdyE58gmvx6waVSXJ80JGO+IY5L2O8HDnSOex7JNlzB3GuN/4hyHNTdhy2qtOhkpbIjmeAN3tL993wKbA=="
+    }
+  }
+}

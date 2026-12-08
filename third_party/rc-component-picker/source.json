@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/picker",
+  "version": "1.17.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/picker",
+  "revision": "9ecb0508645e1c0d9f3181263eecafdd1e262f6b",
+  "archiveSha256": "f5aabc86f3e24c8be905e2c9ac9efbe17cc422bbbbf84195c8dc0d49fb47e9c9",
+  "archiveUrl": "https://codeload.github.com/react-component/picker/tar.gz/9ecb0508645e1c0d9f3181263eecafdd1e262f6b",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-picker/react-component-picker-9ecb0508645e1c0d9f3181263eecafdd1e262f6b.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/picker@1.17.0": {
+      "license": "MIT",
+      "integrity": "sha512-r+fJajCeT2gIVzuOSX+M2jjMglCYLa2b7ESZbD1IYrhOBhnHN3H0rSrbcThi/XRumlz1qWMncnC1WHQTzPolSg=="
+    }
+  }
+}

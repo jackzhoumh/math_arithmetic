@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/qrcode",
+  "version": "2.0.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/qrcode",
+  "revision": "a7993ef4f81d78d7f13b314ab789b52cafb5635f",
+  "archiveSha256": "09c1f1430dbbf8ea47429638cc1d214fbc140433d7a6bd54ce0505cc797b527d",
+  "archiveUrl": "https://codeload.github.com/react-component/qrcode/tar.gz/a7993ef4f81d78d7f13b314ab789b52cafb5635f",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "rc-component-qrcode/react-component-qrcode-a7993ef4f81d78d7f13b314ab789b52cafb5635f.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "4973f756e858531bdae451f98054278dabd2ef50fc4d3dbccc084ee35964ad3d"
+  },
+  "npm": {
+    "@rc-component/qrcode@2.0.0": {
+      "license": "MIT",
+      "integrity": "sha512-aAv3QhPP1xyafuTZOxub6a54pCeBnN3IwQkpETrBtthq4BL5IgxnCbuoBWPDpdLw1y1j6BgBUCAKV92+yX06Dw=="
+    }
+  }
+}

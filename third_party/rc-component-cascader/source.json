@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/cascader",
+  "version": "1.26.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/cascader",
+  "revision": "d09fcf3420292fd4dfffceba01567aa59bc89830",
+  "archiveSha256": "9799c66093a3b214c07ad166a40115647761003365f8d20615ba66736f9df8c3",
+  "archiveUrl": "https://codeload.github.com/react-component/cascader/tar.gz/d09fcf3420292fd4dfffceba01567aa59bc89830",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "rc-component-cascader/react-component-cascader-d09fcf3420292fd4dfffceba01567aa59bc89830.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/cascader@1.26.0": {
+      "license": "MIT",
+      "integrity": "sha512-x8n7/LKzdOcuo0+rzmLlMI7mwo2bkOzXS0BST8/X0XyD7NVBdC3xbXvL3/ZH6wsLAWBQAmkmJVrK3DKeDgqDMQ=="
+    }
+  }
+}

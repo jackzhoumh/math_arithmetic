@@ -1,0 +1,35 @@
+{
+  "name": "Calc",
+  "revision": "f79fbd8a20fbc2e152867811500bfb63212ef5e9",
+  "license": "MIT",
+  "mathjs": {
+    "version": "13.2.3",
+    "license": "Apache-2.0",
+    "source": "mathjs"
+  },
+  "version": "f79fbd8a20fbc2e152867811500bfb63212ef5e9",
+  "kind": "upstream",
+  "origin": "https://github.com/Develifture/scientific-calculator",
+  "localArchive": "calc/scientific-calculator-f79fbd8a20fbc2e152867811500bfb63212ef5e9.tar.gz",
+  "archiveUrl": "https://codeload.github.com/Develifture/scientific-calculator/tar.gz/f79fbd8a20fbc2e152867811500bfb63212ef5e9",
+  "archiveSha256": "929ba1c0c618604b9a917071cce526499c1356e19445fd57a4363daa6f5ce52a",
+  "archiveRoot": "scientific-calculator-f79fbd8a20fbc2e152867811500bfb63212ef5e9",
+  "buildFiles": {
+    "LICENSE": "72f73f88d4c3c6abb4467c422c7d647f0e59374dd5188fa6093367f184afdbdf",
+    "src/app.js": "8f2480f160a07c644d87c230311bbdd1ccd1733fe9d4e81c5102e676ca50d233",
+    "src/engine.js": "82402c2544d46bbbc89a2e5e3c89ad32339df0c3aff52472994c74231cc05190",
+    "src/graph.js": "cceae8cbb4eb5c55315b62c2a8176be85078a2659f4c1f0232bfb2105f9776f2",
+    "src/index.html": "ee036f93f9e55b0d25c7bc0bede37e4bbb2315ff59a86cb1b5f19cc266372eb8",
+    "src/panels.js": "9451c00f026ae95d40d9abfb7db35b6a16f352312e51877f1f13b2c67ad6caaa",
+    "src/styles.css": "e3c582829edd06ad8b089a1e73f093b3a25ea79bd5bb7cd5edbe7450fc8ed46c",
+    "src/sw.js": "13b1c210bce1ea7d771d591080960560752b301b9df88d4b8e73c30b6953c38c",
+    "src/tools.js": "24ccf898cd59bdbc8f4b1d4eefafc651c925095e2014d28d29bd05d92a5ea153",
+    "src/vendor/math.js": "36d0ee2f33c9251b20d098b4e0a3cbb70f12f50fab56c71e80ffc65bccaa75a6",
+    "src/vendor/math.js.LICENSE.txt": "3dbb1c6a99ef31cb26945b319a36f8802385a6a603018cea293f8a628a48da4c",
+    "src/vendor/mathjs.js": "bad988c4830d9dea8c5aa52e3927b05d2abcead6cd0fc952623f52b92eb3dea4"
+  },
+  "licenses": {
+    "LICENSE": "72f73f88d4c3c6abb4467c422c7d647f0e59374dd5188fa6093367f184afdbdf"
+  },
+  "archiveSize": 512346
+}

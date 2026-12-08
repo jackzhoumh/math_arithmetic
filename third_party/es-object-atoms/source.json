@@ -1,0 +1,19 @@
+{
+  "name": "es-object-atoms",
+  "version": "1.1.2",
+  "kind": "upstream",
+  "origin": "git+https://github.com/ljharb/es-object-atoms.git",
+  "revision": "9e62644a85743af8a51d3e276bc40c3cd4cafcd1",
+  "archiveSha256": "8b313cd1763329b95806ab012cbc26a98be621a2d1b31ae2e8d2046c3b22db1f",
+  "archiveUrl": "https://codeload.github.com/ljharb/es-object-atoms/tar.gz/9e62644a85743af8a51d3e276bc40c3cd4cafcd1",
+  "localArchive": "es-object-atoms/source-1.1.2.tar.gz",
+  "licenses": {
+    "LICENSE": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
+  },
+  "npm": {
+    "es-object-atoms@1.1.2": {
+      "license": "MIT",
+      "integrity": "sha512-HWcBoN6NileqtSydK2FqHbS/LoDd2pqrnQHLyJzBj4kOp/ky2MWMN694xOfkK8/SnUsW2DH7EfyVlydKCsm1Zw=="
+    }
+  }
+}

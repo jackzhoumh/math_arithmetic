@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/slider",
+  "version": "1.2.2",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/slider",
+  "revision": "b36d9e8df5dda37a687b43db710ad0968585648d",
+  "archiveSha256": "ee1a64209f437101873a23de4e1ee7cbc426703b1488b9e2426a2d8bc0917f8c",
+  "archiveUrl": "https://codeload.github.com/react-component/slider/tar.gz/b36d9e8df5dda37a687b43db710ad0968585648d",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-slider/react-component-slider-b36d9e8df5dda37a687b43db710ad0968585648d.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "4973f756e858531bdae451f98054278dabd2ef50fc4d3dbccc084ee35964ad3d"
+  },
+  "npm": {
+    "@rc-component/slider@1.2.2": {
+      "license": "MIT",
+      "integrity": "sha512-DrzJRjZVGK6N/zYKAsi6k1g1IwTxVSDUA7SzgzQ5IOJz1nY3kLtq70t0T0Pw5yOYi1LNlt0rzCWaFvZmYsX6Gw=="
+    }
+  }
+}

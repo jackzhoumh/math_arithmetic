@@ -1,0 +1,19 @@
+{
+  "name": "stringz",
+  "version": "2.1.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/sallar/stringz.git",
+  "revision": "87bc753df068eb0633c6e85d92e2283053572c30",
+  "archiveSha256": "d4ed3df35d1b069cb18485fc6e4df66f973d11ec93a9bfaacec3fba1388d165e",
+  "archiveUrl": "https://codeload.github.com/sallar/stringz/tar.gz/87bc753df068eb0633c6e85d92e2283053572c30",
+  "localArchive": "stringz/source-2.1.0.tar.gz",
+  "licenses": {
+    "LICENSE": "9d49d00b32187d81be6f057c90e773a520ae0ed8019012a17622216c7f518de7"
+  },
+  "npm": {
+    "stringz@2.1.0": {
+      "license": "MIT",
+      "integrity": "sha512-KlywLT+MZ+v0IRepfMxRtnSvDCMc3nR1qqCs3m/qIbSOWkNZYT8XHQA31rS3TnKp0c5xjZu3M4GY/2aRKSi/6A=="
+    }
+  }
+}

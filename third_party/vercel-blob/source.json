@@ -1,0 +1,20 @@
+{
+  "name": "@vercel/blob",
+  "version": "2.9.0",
+  "kind": "upstream",
+  "origin": "https://github.com/vercel/storage",
+  "revision": "bf0c1c5446618fe86d67a9297cd21a58eb9a7274",
+  "archiveSha256": "3696a29f7915a2bb20e230af5be59ae85f9282ab1838f3f70fd69b43863e331a",
+  "subdirectory": "packages/blob",
+  "archiveUrl": "https://codeload.github.com/vercel/storage/tar.gz/bf0c1c5446618fe86d67a9297cd21a58eb9a7274",
+  "localArchive": "vercel-blob/source-2.9.0.tar.gz",
+  "licenses": {
+    "LICENSE": "2b6fc3f4a995e6ad29f4e2ed8881a32979058b8d6557efaa6d86b7e985849f40"
+  },
+  "npm": {
+    "@vercel/blob@2.9.0": {
+      "license": "Apache-2.0",
+      "integrity": "sha512-o+1CMRlT8/RvGo1aGkFv40F7v3MLdSOaVaIccepBXWrXgonKId3hHKSKGQ+iBDPoSe03crmHfhpHtTs0CCXiig=="
+    }
+  }
+}

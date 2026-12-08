@@ -1,0 +1,19 @@
+{
+  "name": "which",
+  "version": "2.0.2",
+  "kind": "upstream",
+  "origin": "git://github.com/isaacs/node-which.git",
+  "revision": "6a822d836de79f92fb3170f685a6e283fbfeff87",
+  "archiveSha256": "4ba68c2a519e1d42196fd7ee6512924f56d479f111fb8a87120343bddffb3553",
+  "archiveUrl": "https://codeload.github.com/isaacs/node-which/tar.gz/6a822d836de79f92fb3170f685a6e283fbfeff87",
+  "localArchive": "which/source-2.0.2.tar.gz",
+  "licenses": {
+    "LICENSE": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+  },
+  "npm": {
+    "which@2.0.2": {
+      "license": "ISC",
+      "integrity": "sha512-BLI3Tl1TW3Pvl70l3yq3Y64i+awpwXqsGBYWkkqMtnbXgrMD+yj7rhW0kuEDxzJaYXGjEW5ogapKNMEKNMjibA=="
+    }
+  }
+}

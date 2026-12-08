@@ -1,0 +1,59 @@
+--- a/src/cli-config.ts
++++ b/src/cli-config.ts
+@@ -31,7 +31,6 @@
+   '// Note':
+     'This is your Vercel config file. For more information see the global configuration documentation.',
+   '// Docs': `${DOCS_URL}#config.json`,
+-  usedBefore: false,
+ };
+ 
+ export function getDefaultAuthConfig(): AuthConfig {
+--- a/src/schema.zod.ts
++++ b/src/schema.zod.ts
+@@ -26,12 +26,6 @@
+   skipWrite: z.boolean().optional(),
+   token: z.string().optional(),
+   userId: z.string().optional(),
+-  cachedUser: z
+-    .object({
+-      id: z.string(),
+-      username: z.string(),
+-    })
+-    .optional(),
+   refreshToken: z.string().optional(),
+   expiresAt: z.number().optional(),
+   tokenSource: z.union([z.literal('flag'), z.literal('env')]).optional(),
+@@ -52,5 +46,4 @@
+   updates: updatesConfigSchema.optional(),
+   useNativeBinary: z.boolean().optional(),
+   nativeBinaryAutoOptIn: z.boolean().optional(),
+-  usedBefore: z.boolean().optional(),
+ });
+--- a/src/types.ts
++++ b/src/types.ts
+@@ -41,8 +41,6 @@
+   skipWrite?: boolean;
+   token?: string;
+   userId?: string;
+-  /** The last looked-up user's name, with the id it belongs to, for `whoami --cached`. */
+-  cachedUser?: { id: string; username: string };
+   refreshToken?: string;
+   expiresAt?: number;
+   tokenSource?: 'flag' | 'env';
+@@ -59,14 +57,8 @@
+   telemetry?: TelemetryConfig;
+   guidance?: GuidanceConfig;
+   updates?: UpdatesConfig;
+-  /** `false` opts out of the native CLI. Honored for one more release. */
++  /** Explicit preference for running the native CLI; overrides automatic enrollment. */
+   useNativeBinary?: boolean;
+-  /** Ignored. Older releases chose the native CLI with it. */
++  /** Persisted automatic enrollment, independent of eligibility criteria. */
+   nativeBinaryAutoOptIn?: boolean;
+-  /**
+-   * `false` in a config the CLI created for a first-time user, until their
+-   * first successful interactive run. Configs from earlier releases don't set
+-   * it and count as used.
+-   */
+-  usedBefore?: boolean;
+ }

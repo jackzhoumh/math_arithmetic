@@ -1,0 +1,19 @@
+{
+  "name": "is-generator-function",
+  "version": "1.1.2",
+  "kind": "upstream",
+  "origin": "git://github.com/inspect-js/is-generator-function.git",
+  "revision": "f84a57cf5195c30c6610af3fdaebcf90df9666b5",
+  "archiveSha256": "853d506ebd6afd67c8fa26ad430752653bc4eabab3151465056381f1721f6edb",
+  "archiveUrl": "https://codeload.github.com/inspect-js/is-generator-function/tar.gz/f84a57cf5195c30c6610af3fdaebcf90df9666b5",
+  "localArchive": "is-generator-function/source-1.1.2.tar.gz",
+  "licenses": {
+    "LICENSE": "dc0fe5a22d9336f345ee984f9bf56f11f22877a3aa5fd16a1db9a8ca0e23a5d1"
+  },
+  "npm": {
+    "is-generator-function@1.1.2": {
+      "license": "MIT",
+      "integrity": "sha512-upqt1SkGkODW9tsGNG5mtXTXtECizwtS2kA161M+gJPc1xdb/Ax629af6YrTwcOeQHbewrPNlE5Dx7kzvXTizA=="
+    }
+  }
+}

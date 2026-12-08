@@ -1,0 +1,20 @@
+{
+  "name": "source-map-js",
+  "version": "1.3.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/7rulnik/source-map-js.git",
+  "npm": {
+    "source-map-js@1.3.0": {
+      "license": "BSD-3-Clause",
+      "integrity": "sha512-pdUVfIWcK0kCgK831ibqkZDcL7I9zljjOu0TQFnA+fiQ6y1CYqYB7RkTOHHO45FGMg5P/Mvk/+4ToQ7gAYAL5Q=="
+    }
+  },
+  "localArchive": "source-map-js/source-map-js-5fef0c21dba03277e97d5bf22fc9e18d77342c5b.tar.gz",
+  "archiveUrl": "https://codeload.github.com/7rulnik/source-map-js/tar.gz/5fef0c21dba03277e97d5bf22fc9e18d77342c5b",
+  "archiveSha256": "0c45c35648f41a0364fa5fc5f10342d95be88ce0c2b28beae5ea1926bc33e2c9",
+  "revision": "5fef0c21dba03277e97d5bf22fc9e18d77342c5b",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "6cb0631f71c7749763fd3dd1d5bee52dd1070ec17f2edc1710079ad070bd2fbd"
+  }
+}

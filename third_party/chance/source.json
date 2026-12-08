@@ -1,0 +1,19 @@
+{
+  "name": "chance",
+  "version": "1.1.13",
+  "kind": "upstream",
+  "origin": "git+https://github.com/chancejs/chancejs.git",
+  "revision": "bd69becf18edce68e140639400d10167c7173674",
+  "archiveSha256": "5b7c2ab1e219a0a64274cc4d110c6149a26b61a83634fe1f9a2931122478bdd2",
+  "archiveUrl": "https://codeload.github.com/chancejs/chancejs/tar.gz/bd69becf18edce68e140639400d10167c7173674",
+  "localArchive": "chance/source-1.1.13.tar.gz",
+  "licenses": {
+    "LICENSE": "41b5079e6ecc80adf2c4b320d276cfc3f8a157cf563f09d9899d338d9eb272ca"
+  },
+  "npm": {
+    "chance@1.1.13": {
+      "license": "MIT",
+      "integrity": "sha512-V6lQCljcLznE7tUYUM9EOAnnKXbctE6j/rdQkYOHIWbfGQbrzTsAXNW9CdU5XCo4ArXQCj/rb6HgxPlmGJcaUg=="
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/image",
+  "version": "1.10.1",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/image",
+  "revision": "b1a0b0a22d8cca51f3a369de92f2f3e229c74c00",
+  "archiveSha256": "441bc9de70e4455617078d6a29a11a449e28a9d9c74474bd3b810cead6b267f2",
+  "archiveUrl": "https://codeload.github.com/react-component/image/tar.gz/b1a0b0a22d8cca51f3a369de92f2f3e229c74c00",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "rc-component-image/react-component-image-b1a0b0a22d8cca51f3a369de92f2f3e229c74c00.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/image@1.10.1": {
+      "license": "MIT",
+      "integrity": "sha512-7sTn7OPKersX02jCp+iLyE4rjz1A6OS2UJKBJLAL+bdFPSC3wP9DC546ZMVroCeG8n2p2dq8/Jt4latiA1xF9g=="
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "define-properties",
+  "version": "1.2.1",
+  "kind": "upstream",
+  "origin": "git://github.com/ljharb/define-properties.git",
+  "revision": "d7a4db30214eb06d3997dc3e662c11dfe95b25bd",
+  "archiveSha256": "8c1f491ec60f357c3cb6cc8a736dde82678e4948218809354c9bd09c8e57bfb5",
+  "archiveUrl": "https://codeload.github.com/ljharb/define-properties/tar.gz/d7a4db30214eb06d3997dc3e662c11dfe95b25bd",
+  "localArchive": "define-properties/source-1.2.1.tar.gz",
+  "licenses": {
+    "LICENSE": "00d402c2bbe7c67369bd01ce2c16b8ed46ccc949a1ee2d6bb8f9606afa8c7434"
+  },
+  "npm": {
+    "define-properties@1.2.1": {
+      "license": "MIT",
+      "integrity": "sha512-8QmQKqEASLd5nx0U1B1okLElbUuuttJ/AnYmRXbbbGDWh6uS208EjD4Xqq/I9wK7u0v6O08XhTWnt5XtEbR6Dg=="
+    }
+  }
+}

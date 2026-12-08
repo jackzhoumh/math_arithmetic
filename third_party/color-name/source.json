@@ -1,0 +1,19 @@
+{
+  "name": "color-name",
+  "version": "1.1.4",
+  "kind": "upstream",
+  "origin": "git+ssh://git@github.com/colorjs/color-name.git",
+  "revision": "4536ce5944f56659a2dfb2198eaf81b5ad5f2ad9",
+  "archiveSha256": "56592fa7cdfbc1b9c1f314f90fb1ec78de2ec2ad908ed4aa145a553b427e934f",
+  "archiveUrl": "https://codeload.github.com/colorjs/color-name/tar.gz/4536ce5944f56659a2dfb2198eaf81b5ad5f2ad9",
+  "localArchive": "color-name/source-1.1.4.tar.gz",
+  "licenses": {
+    "LICENSE": "7357445bac398c76c0aef75a587009fe406d40de6a79789eb5b7ecbbad317ef2"
+  },
+  "npm": {
+    "color-name@1.1.4": {
+      "license": "MIT",
+      "integrity": "sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA=="
+    }
+  }
+}

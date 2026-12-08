@@ -1,0 +1,19 @@
+{
+  "name": "call-bind-apply-helpers",
+  "version": "1.0.2",
+  "kind": "upstream",
+  "origin": "git+https://github.com/ljharb/call-bind-apply-helpers.git",
+  "revision": "7068296a67b98424d5299606599d2f8117ded880",
+  "archiveSha256": "da4af6e6eaa3ba13da5e56b953877a6f8efe599fc0a6b0f14f128e92d8b87c3e",
+  "archiveUrl": "https://codeload.github.com/ljharb/call-bind-apply-helpers/tar.gz/7068296a67b98424d5299606599d2f8117ded880",
+  "localArchive": "call-bind-apply-helpers/source-1.0.2.tar.gz",
+  "licenses": {
+    "LICENSE": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
+  },
+  "npm": {
+    "call-bind-apply-helpers@1.0.2": {
+      "license": "MIT",
+      "integrity": "sha512-Sp1ablJ0ivDkSzjcaJdxEunN5/XvksFJ2sMBFfq6x0ryhQV/2b/KwFe21cMpmHtPOSij8K99/wSfoEuTObmuMQ=="
+    }
+  }
+}

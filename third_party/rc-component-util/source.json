@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/util",
+  "version": "1.14.1",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/util",
+  "revision": "149b6c258586f1c6448d60dbb33489bc1017e7a1",
+  "archiveSha256": "93222cc48edbf6c51f65393c82014963439faf8bc5439e105e219463628b9aef",
+  "archiveUrl": "https://codeload.github.com/react-component/util/tar.gz/149b6c258586f1c6448d60dbb33489bc1017e7a1",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-util/react-component-util-149b6c258586f1c6448d60dbb33489bc1017e7a1.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "f3ae1f96cf22ff7028a4a908b2bf099968391fe06785e4d830926b07e5125ea6"
+  },
+  "npm": {
+    "@rc-component/util@1.14.1": {
+      "license": "MIT",
+      "integrity": "sha512-pyCKpJ+L2EcNspFpKBG10C1dyMv0w9FzcM+gM3FK4h6/NtMZzdimr5iYDR8ptfp4wJj9lnYHg3OTvLVE1EuTbQ=="
+    }
+  }
+}

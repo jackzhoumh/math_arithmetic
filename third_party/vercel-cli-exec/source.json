@@ -1,0 +1,33 @@
+{
+  "name": "@vercel/cli-exec",
+  "version": "1.0.1",
+  "kind": "upstream",
+  "origin": "https://github.com/vercel/vercel",
+  "revision": "c628be7835e03a965b93e9cf9e2bd5ac2acbf5eb",
+  "archiveSha256": "5d4714d1cd00681a558b565bba4b134f5eab21ecabfe1ebec4ef1f505fbb4289",
+  "archiveSubdirectory": "packages/cli-exec",
+  "localArchive": "vercel-cli-exec/upstream-c628be7835e0.tar.gz",
+  "subdirectory": "",
+  "versionEvidence": "10 source map entries match; upstream package name and version match",
+  "vercelRelease": {
+    "sourceArchive": "upstream-c628be7835e0.tar.gz",
+    "archiveSha256": "5d4714d1cd00681a558b565bba4b134f5eab21ecabfe1ebec4ef1f505fbb4289",
+    "dependencies": {
+      "@vercel/style-guide": "4.0.2",
+      "@types/node": "26.6.6",
+      "execa": "5.1.1"
+    },
+    "uncompressedSha256": "27bc228822e9657d5e21de425710f12489274fa5af820c56834bc7c20c9f1e26"
+  },
+  "originalTarSha256": "27bc228822e9657d5e21de425710f12489274fa5af820c56834bc7c20c9f1e26",
+  "licenses": {
+    "LICENSE": "b070d77bfb2c52a1dd6996de0ce5f64c49a0ca55c889b163a963ddf5cb001ee2",
+    "publisher-license.txt": "b070d77bfb2c52a1dd6996de0ce5f64c49a0ca55c889b163a963ddf5cb001ee2"
+  },
+  "npm": {
+    "@vercel/cli-exec@1.0.1": {
+      "license": "Apache-2.0",
+      "integrity": "sha512-g9XerViJ/paZujufXYcu5XYI2vU2rtB4sgdpjUHde5RnOkdmpu0ngH46LCFGHoPXO/C+qDPSczIHIRN+8Q2YKQ=="
+    }
+  }
+}
