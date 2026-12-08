@@ -1,0 +1,19 @@
+{
+  "name": "reflect-metadata",
+  "version": "0.2.2",
+  "kind": "upstream",
+  "origin": "git+https://github.com/rbuckton/reflect-metadata.git",
+  "revision": "ca9650a46e3dfa32d0b384936eed539bd9109b12",
+  "archiveSha256": "33806ba54c4667347dc489c390e2564f5259cebf719d37364a13845b2e822fca",
+  "archiveUrl": "https://codeload.github.com/rbuckton/reflect-metadata/tar.gz/ca9650a46e3dfa32d0b384936eed539bd9109b12",
+  "localArchive": "reflect-metadata/source-0.2.2.tar.gz",
+  "licenses": {
+    "LICENSE": "c5217b0544ea9c91d010863582d6f6b35ec50e4146c34dee085ddcec5dd92def"
+  },
+  "npm": {
+    "reflect-metadata@0.2.2": {
+      "license": "Apache-2.0",
+      "integrity": "sha512-urBwgfrvVP/eAyXx4hluJivBKzuEbSQs9rKWCrCkbSxNv8mxPcUZKeuoF3Uy4mJl3Lwprp6yy5/39VWigZ4K6Q=="
+    }
+  }
+}

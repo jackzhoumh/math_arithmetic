@@ -1,0 +1,19 @@
+{
+  "name": "esprima",
+  "version": "4.0.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/jquery/esprima.git",
+  "revision": "0ed4b8afdf2abd416f738977672c6232836f410a",
+  "archiveSha256": "9ef65e6f1f338f74b1315234ad260cf66a4a327100514c54d8c1d959ffb0983d",
+  "archiveUrl": "https://codeload.github.com/jquery/esprima/tar.gz/0ed4b8afdf2abd416f738977672c6232836f410a",
+  "localArchive": "esprima/source-4.0.1.tar.gz",
+  "licenses": {
+    "LICENSE": "94bcb9959136723aa4fb36e1a6c4d5c662a2369978cfae344dabfb83ae619e79"
+  },
+  "npm": {
+    "esprima@4.0.1": {
+      "license": "BSD-2-Clause",
+      "integrity": "sha512-eGuFFw7Upda+g4p+QHvnW0RyTX/SVeJBDM/gCtMARO0cLuT2HcEKnTPvhjV6aGeqrCB/sbNop0Kszm0jsaWU4A=="
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/input-number",
+  "version": "1.8.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/input-number",
+  "revision": "868bd31d72de99a2ef0ec5a30f36324b044f6084",
+  "archiveSha256": "bd5a8ec12f1cc155183a423eed7205836f9ae673964c6a0f84f706779725ceb1",
+  "archiveUrl": "https://codeload.github.com/react-component/input-number/tar.gz/868bd31d72de99a2ef0ec5a30f36324b044f6084",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-input-number/react-component-input-number-868bd31d72de99a2ef0ec5a30f36324b044f6084.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/input-number@1.8.0": {
+      "license": "MIT",
+      "integrity": "sha512-6hyI17JGZ/P3LXEqDZ3fRmcdNVTAS6aBbZ/cvKu0xCz3v3IF5t8OxCddjy/oSCSBcu+iLh878BbHEgeqKBHQ3A=="
+    }
+  }
+}

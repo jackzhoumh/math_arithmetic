@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/drawer",
+  "version": "1.4.3",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/drawer",
+  "revision": "4694e48e16885d1f68425d0cadd0c0707a8eaed6",
+  "archiveSha256": "960cfd07811f44baf9409b0a45658f44ec9002c51590247f5fcd7b2c881e1726",
+  "archiveUrl": "https://codeload.github.com/react-component/drawer/tar.gz/4694e48e16885d1f68425d0cadd0c0707a8eaed6",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "rc-component-drawer/react-component-drawer-4694e48e16885d1f68425d0cadd0c0707a8eaed6.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "6db0a962e5898831124a7e7465d4cf3ad849d121f97a618046b7a7f41fd2b031"
+  },
+  "npm": {
+    "@rc-component/drawer@1.4.3": {
+      "license": "MIT",
+      "integrity": "sha512-7gqhmv9K4VQnpOR8JQfwBU2QxgjeRP/1MroKqXg7CDvrt8dghIpQ9ungD9JlrAlpyYmV4ziwRZeyc2ks++9L4g=="
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "is-node-process",
+  "version": "1.2.0",
+  "kind": "upstream",
+  "origin": "https://github.com/mswjs/is-node-process",
+  "revision": "8a6152c795d8705be97166bd5167e70ac6efc67c",
+  "archiveSha256": "27e20108d505b7a2b1f8743c57ef90db9a0946f46296f182bca9f75ead59c64a",
+  "archiveUrl": "https://codeload.github.com/mswjs/is-node-process/tar.gz/8a6152c795d8705be97166bd5167e70ac6efc67c",
+  "localArchive": "is-node-process/source-1.2.0.tar.gz",
+  "licenses": {
+    "LICENSE": "adc37366f403835c1470ab2df93d3837d4719372fc1ef8593d922e06f033f8b2"
+  },
+  "npm": {
+    "is-node-process@1.2.0": {
+      "license": "MIT",
+      "integrity": "sha512-Vg4o6/fqPxIjtxgUH5QLJhwZ7gW5diGCVlXpuUfELC62CuxM1iHcRe51f2W1FDy04Ai4KJkagKjx3XaqyfRKXw=="
+    }
+  }
+}

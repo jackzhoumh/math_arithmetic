@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/mini-decimal",
+  "version": "1.1.4",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/mini-decimal",
+  "revision": "53fc81e07e84067901253f165d1bc4d8345d632d",
+  "archiveSha256": "d983e7af1bdb9477608439ee18cbe9cc1bbf888366dd99eb9d1fb50a1cdf9e17",
+  "archiveUrl": "https://codeload.github.com/react-component/mini-decimal/tar.gz/53fc81e07e84067901253f165d1bc4d8345d632d",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-mini-decimal/react-component-mini-decimal-53fc81e07e84067901253f165d1bc4d8345d632d.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "8781f0ca192057330d7fbab763f8bcd3c8e671032f98e9cf1f8c82d6748e5654"
+  },
+  "npm": {
+    "@rc-component/mini-decimal@1.1.4": {
+      "license": "MIT",
+      "integrity": "sha512-xiuXcaCwyOWpD8a8scdExFl+bntNphAW8XeenL1ig2en0AAZY0Pcp4pC0dI22qJ+NvxKn9RoNIoRdqYU3BLH4w=="
+    }
+  }
+}

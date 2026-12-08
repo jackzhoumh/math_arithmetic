@@ -1,0 +1,21 @@
+{
+  "name": "@ant-design/colors",
+  "version": "8.0.1",
+  "kind": "upstream",
+  "origin": "https://github.com/ant-design/ant-design-colors",
+  "revision": "89b4a5b7e989b792610087abe855bf4a2fb1d322",
+  "archiveSha256": "ae0083a58d49874f5fb0d0fb5bf83a3d5f5ca6546f42691697b1ecdc4903ed65",
+  "archiveUrl": "https://codeload.github.com/ant-design/ant-design-colors/tar.gz/89b4a5b7e989b792610087abe855bf4a2fb1d322",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "ant-design-colors/ant-design-ant-design-colors-89b4a5b7e989b792610087abe855bf4a2fb1d322.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "5d367fb0a07340571542eb4ee8eb1add62d37b71bad6786a57c2e9a86bf76c70"
+  },
+  "npm": {
+    "@ant-design/colors@8.0.1": {
+      "license": "MIT",
+      "integrity": "sha512-foPVl0+SWIslGUtD/xBr1p9U4AKzPhNYEseXYRRo5QSzGACYZrQbe11AYJbYfAWnWSpGBx6JjBmSeugUsD9vqQ=="
+    }
+  }
+}

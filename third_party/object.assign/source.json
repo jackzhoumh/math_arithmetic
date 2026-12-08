@@ -1,0 +1,19 @@
+{
+  "name": "object.assign",
+  "version": "4.1.7",
+  "kind": "upstream",
+  "origin": "git://github.com/ljharb/object.assign.git",
+  "revision": "0aa92bc8f1d87c9cae87881cf2e9245093f39bda",
+  "archiveSha256": "80e665582300631a34317f6d65982e64f3239d5d2c3dc033cad6ae334b54eb26",
+  "archiveUrl": "https://codeload.github.com/ljharb/object.assign/tar.gz/0aa92bc8f1d87c9cae87881cf2e9245093f39bda",
+  "localArchive": "object.assign/source-4.1.7.tar.gz",
+  "licenses": {
+    "LICENSE": "a596744eec6b05682ed972bf93937668bbc8da2caed93fbf6510389de019b5c0"
+  },
+  "npm": {
+    "object.assign@4.1.7": {
+      "license": "MIT",
+      "integrity": "sha512-nK28WOo+QIjBkDduTINE4JkF/UJJKyf2EJxvJKfblDpyg0Q+pkOHNTL0Qwy6NP6FhE/EnzV73BxxqcJaXY9anw=="
+    }
+  }
+}

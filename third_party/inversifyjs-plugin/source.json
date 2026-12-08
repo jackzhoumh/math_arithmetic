@@ -1,0 +1,20 @@
+{
+  "name": "@inversifyjs/plugin",
+  "version": "0.2.0",
+  "kind": "upstream",
+  "origin": "https://github.com/inversify/monorepo",
+  "revision": "55f8b6d9dc130741c866656be20a4b90671ac66a",
+  "archiveSha256": "79582346ce3ab68accc58e15f54a77422862edb6f2cacd4a3fd60c9693ef1ca0",
+  "subdirectory": "packages/container/libraries/plugin",
+  "archiveUrl": "https://codeload.github.com/inversify/monorepo/tar.gz/55f8b6d9dc130741c866656be20a4b90671ac66a",
+  "localArchive": "inversifyjs-plugin/source-0.2.0.tar.gz",
+  "licenses": {
+    "LICENSE": "e7f118bca6d3c2ea16a30302f1e0062b6c7ba63bb1718a0602f969062b67ecbd"
+  },
+  "npm": {
+    "@inversifyjs/plugin@0.2.0": {
+      "license": "MIT",
+      "integrity": "sha512-R/JAdkTSD819pV1zi0HP54mWHyX+H2m8SxldXRgPQarS3ySV4KPyRdosWcfB8Se0JJZWZLHYiUNiS6JvMWSPjw=="
+    }
+  }
+}

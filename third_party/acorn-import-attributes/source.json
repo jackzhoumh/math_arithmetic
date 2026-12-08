@@ -1,0 +1,22 @@
+{
+  "name": "acorn-import-attributes",
+  "version": "1.9.5",
+  "kind": "upstream",
+  "origin": "https://github.com/xtuc/acorn-import-attributes",
+  "revision": "f53b2fffce03e39b6cdd5d1facfb741a56835d9d",
+  "archiveSha256": "e2a48599e4be4e96f540f51a78c20752513e40273ba85579a4f463d654ec3034",
+  "archiveUrl": "https://codeload.github.com/xtuc/acorn-import-attributes/tar.gz/f53b2fffce03e39b6cdd5d1facfb741a56835d9d",
+  "archiveSubdirectory": "",
+  "subdirectory": "",
+  "versionEvidence": "All original published src JavaScript files match this public commit. Its package.json reports 1.9.4; the 1.9.5 release metadata is pinned separately by npm SHA-512.",
+  "localArchive": "acorn-import-attributes/source-1.9.5.tar.gz",
+  "licenses": {
+    "LICENSE": "68d38391fb464a7ffdfd27f6f41c46700dc7c8e3a11bd91bc9d75e9e3706badd"
+  },
+  "npm": {
+    "acorn-import-attributes@1.9.5": {
+      "license": "MIT",
+      "integrity": "sha512-n02Vykv5uA3eHGM/Z2dQrcD56kL8TyDb2p1+0P83PClMnC/nc+anbQRhIOWnSq4Ke/KvDPrY3C9hDtC/A3eHnQ=="
+    }
+  }
+}

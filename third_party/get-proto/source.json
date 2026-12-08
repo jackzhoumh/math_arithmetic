@@ -1,0 +1,19 @@
+{
+  "name": "get-proto",
+  "version": "1.0.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/ljharb/get-proto.git",
+  "revision": "1b92a72e80c026d391589a807272c50469d37c43",
+  "archiveSha256": "b6ec7df180792eac1e5d6c35a944bd29090d49d2d6068a1137347b9c4f68485d",
+  "archiveUrl": "https://codeload.github.com/ljharb/get-proto/tar.gz/1b92a72e80c026d391589a807272c50469d37c43",
+  "localArchive": "get-proto/source-1.0.1.tar.gz",
+  "licenses": {
+    "LICENSE": "be46ce1e3b0479af9ce82d22b465a6d7d2ff084fca0aaf3d54172da2b5eb5781"
+  },
+  "npm": {
+    "get-proto@1.0.1": {
+      "license": "MIT",
+      "integrity": "sha512-sTSfBjoXBp89JvIKIefqw7U2CCebsc74kiY6awiGogKtoSGbgjYE/G/+l9sF3MWFPNc9IcoOC4ODfKHfxFmp0g=="
+    }
+  }
+}

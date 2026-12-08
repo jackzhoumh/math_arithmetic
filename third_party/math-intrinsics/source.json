@@ -1,0 +1,19 @@
+{
+  "name": "math-intrinsics",
+  "version": "1.1.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/es-shims/math-intrinsics.git",
+  "revision": "84ffc824e044a91da1b847bde30c0286519eabf1",
+  "archiveSha256": "c700d8a60814da0b911dc103e89ec47af448e9159e2142d1f7d2ed9e309eba36",
+  "archiveUrl": "https://codeload.github.com/es-shims/math-intrinsics/tar.gz/84ffc824e044a91da1b847bde30c0286519eabf1",
+  "localArchive": "math-intrinsics/source-1.1.0.tar.gz",
+  "licenses": {
+    "LICENSE": "2b770a704c15de238c3f622b01b0044ddd60b49ee30608ea6991ebf19db7a7a1"
+  },
+  "npm": {
+    "math-intrinsics@1.1.0": {
+      "license": "MIT",
+      "integrity": "sha512-/IXtbwEk5HTPyEwyKX6hGkYXxM9nbj64B+ilVJnC/R6B0pH5G4V3b0pVbL7DBj4tkhBAppbQUlf6F6Xl9LHu1g=="
+    }
+  }
+}

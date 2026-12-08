@@ -1,0 +1,19 @@
+{
+  "name": "available-typed-arrays",
+  "version": "1.0.7",
+  "kind": "upstream",
+  "origin": "git+https://github.com/inspect-js/available-typed-arrays.git",
+  "revision": "d72cd6154ce39482ca83bed2200ff3b56c76e8d8",
+  "archiveSha256": "40ff90d720c16722ec1b46aea28e3682d289324044eb51100b0addbd1e35fe6d",
+  "archiveUrl": "https://codeload.github.com/inspect-js/available-typed-arrays/tar.gz/d72cd6154ce39482ca83bed2200ff3b56c76e8d8",
+  "localArchive": "available-typed-arrays/source-1.0.7.tar.gz",
+  "licenses": {
+    "LICENSE": "6d0917530cf3b3dca12c1ab7798e4d38ad0a6798ecc1bd27849a3048ba91d265"
+  },
+  "npm": {
+    "available-typed-arrays@1.0.7": {
+      "license": "MIT",
+      "integrity": "sha512-wvUjBtSGN7+7SjNpq/9M2Tg350UZD3q62IFZLbRAR1bSMlCo1ZaeW+BJ+D090e4hIIZLBcTDWe4Mh4jvUDajzQ=="
+    }
+  }
+}

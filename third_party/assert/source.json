@@ -1,0 +1,19 @@
+{
+  "name": "assert",
+  "version": "2.1.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/browserify/commonjs-assert.git",
+  "revision": "fc65923fdbbc3ae72de1ddb15ee54088d201b4f9",
+  "archiveSha256": "83a525b5247d00731e8534403ced1f68ce07b0f5b86e96bd234741fff4183996",
+  "archiveUrl": "https://codeload.github.com/browserify/commonjs-assert/tar.gz/fc65923fdbbc3ae72de1ddb15ee54088d201b4f9",
+  "localArchive": "assert/source-2.1.0.tar.gz",
+  "licenses": {
+    "LICENSE": "6239c6144c31e58cf925c34483606969c555574d64ffa96518ab5d7f45c75d43"
+  },
+  "npm": {
+    "assert@2.1.0": {
+      "license": "MIT",
+      "integrity": "sha512-eLHpSK/Y4nhMJ07gDaAzoX/XAKS8PSaojml3M0DM4JpV1LAi5JOJ/p6H/XWrl8L+DzVEvVCW1z3vWAaB9oTsQw=="
+    }
+  }
+}

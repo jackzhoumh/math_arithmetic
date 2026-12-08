@@ -1,0 +1,19 @@
+{
+  "name": "define-data-property",
+  "version": "1.1.4",
+  "kind": "upstream",
+  "origin": "git+https://github.com/ljharb/define-data-property.git",
+  "revision": "e313da59d1f65e1549ac59539a7a8ac17632df60",
+  "archiveSha256": "c6e9e94086e9e4d24dae3c8884721cab90345beea9d027941039d7c97fb2f4fa",
+  "archiveUrl": "https://codeload.github.com/ljharb/define-data-property/tar.gz/e313da59d1f65e1549ac59539a7a8ac17632df60",
+  "localArchive": "define-data-property/source-1.1.4.tar.gz",
+  "licenses": {
+    "LICENSE": "b41d08bc3624d8c436fc80237d73ebb361985a67f4504bbcd703e5ca2b27254c"
+  },
+  "npm": {
+    "define-data-property@1.1.4": {
+      "license": "MIT",
+      "integrity": "sha512-rBMvIzlpA8v6E+SJZoo++HAYqsLrkg7MSfIinMPFhmkorw7X+dOXVJQs+QT69zGkzMyfDnIMN2Wid1+NbL3T+A=="
+    }
+  }
+}

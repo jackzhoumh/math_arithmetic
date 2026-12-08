@@ -1,0 +1,21 @@
+{
+  "name": "@ant-design/fast-color",
+  "version": "3.0.1",
+  "kind": "upstream",
+  "origin": "https://github.com/ant-design/fast-color",
+  "revision": "c8c556dda85401879815092ec5da865f246b9a9d",
+  "archiveSha256": "8567aeba73b864c2c0e69c42cc00ba9653a2952a49bc2aa6c0a29a846f7eb6ad",
+  "archiveUrl": "https://codeload.github.com/ant-design/fast-color/tar.gz/c8c556dda85401879815092ec5da865f246b9a9d",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "ant-design-fast-color/ant-design-fast-color-c8c556dda85401879815092ec5da865f246b9a9d.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "4973f756e858531bdae451f98054278dabd2ef50fc4d3dbccc084ee35964ad3d"
+  },
+  "npm": {
+    "@ant-design/fast-color@3.0.1": {
+      "license": "MIT",
+      "integrity": "sha512-esKJegpW4nckh0o6kV3Tkb7NPIZYbPnnFxmQDUmL08ukXZAvV85TZBr70eGuke/CIArLaP6aw8lt9KILjnWuOw=="
+    }
+  }
+}

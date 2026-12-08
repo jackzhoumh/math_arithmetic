@@ -1,0 +1,19 @@
+{
+  "name": "possible-typed-array-names",
+  "version": "1.1.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/ljharb/possible-typed-array-names.git",
+  "revision": "2f74e2d3a02309b48fa6d6d48f8fd3359681707f",
+  "archiveSha256": "86688173c742c84854d003652cb19dc2c514f1246b35baaa251f7f4f8d1bdf7f",
+  "archiveUrl": "https://codeload.github.com/ljharb/possible-typed-array-names/tar.gz/2f74e2d3a02309b48fa6d6d48f8fd3359681707f",
+  "localArchive": "possible-typed-array-names/source-1.1.0.tar.gz",
+  "licenses": {
+    "LICENSE": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
+  },
+  "npm": {
+    "possible-typed-array-names@1.1.0": {
+      "license": "MIT",
+      "integrity": "sha512-/+5VFTchJDoVj3bhoqi6UeymcD00DAwb1nJwamzPvHEszJ4FpF6SNNbUbOS8yI56qHzdV8eK0qEfOSiodkTdxg=="
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/tree-select",
+  "version": "1.19.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/tree-select",
+  "revision": "3e05e7270a1b083d2aebc92f3e2ecde619c438fb",
+  "archiveSha256": "8c48b8440bad96160a077cf02c5dfa5a365928ce1ba3f52f37738e072450de31",
+  "archiveUrl": "https://codeload.github.com/react-component/tree-select/tar.gz/3e05e7270a1b083d2aebc92f3e2ecde619c438fb",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "rc-component-tree-select/react-component-tree-select-3e05e7270a1b083d2aebc92f3e2ecde619c438fb.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/tree-select@1.19.0": {
+      "license": "MIT",
+      "integrity": "sha512-LlZTsnShZkSJpOJ7XuLmhSNUqyaYl1OUbdRzdgaqcyZyYydOyWb8GC0wxHMeyL3qau3kNg/r3fo6gqASHQ2uog=="
+    }
+  }
+}

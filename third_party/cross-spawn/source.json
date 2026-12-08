@@ -1,0 +1,20 @@
+{
+  "name": "cross-spawn",
+  "version": "7.1.2",
+  "kind": "upstream",
+  "origin": "git+ssh://git@github.com/moxystudio/node-cross-spawn.git",
+  "npm": {
+    "cross-spawn@7.1.2": {
+      "license": "MIT",
+      "integrity": "sha512-8BPK2r+sKWC8sDinRwLwrFMq2lXTBBwzYYEB9LiCznfMurOi4FOvQflq3XOLGG+HPdMSVpe+k/s96+AtDEOgPg=="
+    }
+  },
+  "localArchive": "cross-spawn/node-cross-spawn-9bfd202a902078177b7e80d5eed4514ee6efc2d0.tar.gz",
+  "archiveUrl": "https://codeload.github.com/moxystudio/node-cross-spawn/tar.gz/9bfd202a902078177b7e80d5eed4514ee6efc2d0",
+  "archiveSha256": "e26f5da14f431c06c55afd753c889e0b2d7fe03386f3e7f787eb5675fe314b46",
+  "revision": "9bfd202a902078177b7e80d5eed4514ee6efc2d0",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "aaa78451b6fecd1b9c4594c796c133c0e90cad100372ff8bc6de615e9ef9adf1"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "name": "four-operations-practice",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build/build.mjs",
+    "verify:release": "node tools/vendor/cli.mjs verify-release",
+    "check": "node tools/vendor/cli.mjs check",
+    "test": "node tools/vendor/cli.mjs test",
+    "deps:offline": "node tools/vendor/cli.mjs offline",
+    "deps:browser": "node tools/vendor/cli.mjs browser",
+    "vendor:verify": "node tools/vendor/cli.mjs verify",
+    "vendor:bundle": "node tools/vendor/cli.mjs bundle",
+    "serve": "python3 tools/serve.py"
+  },
+  "dependencies": {
+    "@ant-design/icons": "6.3.4",
+    "@noble/hashes": "2.4.0",
+    "antd": "6.7.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "xz-decompress": "0.2.3"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "acorn": "8.15.0",
+    "esbuild": "0.28.2",
+    "javascript-obfuscator": "5.10.1",
+    "lzma-native": "8.0.6",
+    "parse5": "7.3.0",
+    "postcss": "8.5.23",
+    "postcss-selector-parser": "7.1.6",
+    "typescript": "7.0.2"
+  },
+  "overrides": {
+    "@babel/runtime": "7.29.16",
+    "@vercel/cli-config": {
+      "zod": "4.6.7"
+    },
+    "is-buffer": "2.0.5",
+    "javascript-obfuscator": {
+      "minimatch": "11.0.11"
+    }
+  }
+}

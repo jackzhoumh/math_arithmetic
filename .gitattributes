@@ -1,0 +1,5 @@
+# Preserve the recorded bytes of source archives, licenses and source patches.
+third_party/** -text
+
+# Pages reuse checks the whole HTML byte for byte.
+/index.html -text

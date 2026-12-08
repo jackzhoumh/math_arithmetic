@@ -1,0 +1,19 @@
+{
+  "name": "color-convert",
+  "version": "2.0.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/Qix-/color-convert.git",
+  "revision": "e1cb7846258e1d7aa25873814684d4fbbbca53ed",
+  "archiveSha256": "c7f8271a187226b13da8100c2f7123f7b153557b551c9eca0a087d61024d121b",
+  "archiveUrl": "https://codeload.github.com/Qix-/color-convert/tar.gz/e1cb7846258e1d7aa25873814684d4fbbbca53ed",
+  "localArchive": "color-convert/source-2.0.1.tar.gz",
+  "licenses": {
+    "LICENSE": "693866fc419c6f61c8570438ec00659d156ec2b4d4a4d04091711f5f11a365d4"
+  },
+  "npm": {
+    "color-convert@2.0.1": {
+      "license": "MIT",
+      "integrity": "sha512-RRECPsj7iu/xb5oKYcsFHSppFNnsj/52OVTRKb4zP5onXwVF3zVmmToNcOfGC+CRDpfK/U584fMg38ZHCaElKQ=="
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/context",
+  "version": "2.0.2",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/context",
+  "revision": "3648da43b9fdec636325b4e00203e6c2083ec56f",
+  "archiveSha256": "c42aa6ca6e523b331bcb8a6b9d05d6474b948b998bbcb5750d84cca2d9728325",
+  "archiveUrl": "https://codeload.github.com/react-component/context/tar.gz/3648da43b9fdec636325b4e00203e6c2083ec56f",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-context/react-component-context-3648da43b9fdec636325b4e00203e6c2083ec56f.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "5d0427088e37071c4b942de990f6365d5c2d195f3e957ce925322d184784e2eb"
+  },
+  "npm": {
+    "@rc-component/context@2.0.2": {
+      "license": "MIT",
+      "integrity": "sha512-uiGpAlblCNlziHPwj4S4Iy/oemeuz/hR03mbiEjTCXwsqOIN3BOzsRMyDwpyO5Fm0vIEEJRUf9ZtbRLbhksuTA=="
+    }
+  }
+}

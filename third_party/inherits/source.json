@@ -1,0 +1,19 @@
+{
+  "name": "inherits",
+  "version": "2.0.4",
+  "kind": "upstream",
+  "origin": "git://github.com/isaacs/inherits.git",
+  "revision": "9a2c29400c6d491e0b7beefe0c32efa3b462545d",
+  "archiveSha256": "994c3812e99add5c3ecac78dddf986cd849d4c3737ee5f94ac3af16c945e9584",
+  "archiveUrl": "https://codeload.github.com/isaacs/inherits/tar.gz/9a2c29400c6d491e0b7beefe0c32efa3b462545d",
+  "localArchive": "inherits/source-2.0.4.tar.gz",
+  "licenses": {
+    "LICENSE": "5ffe28e7ade7d8f10d85d5337a73fd793dac5c462fb9a28fbf8c5046c7fbca3b"
+  },
+  "npm": {
+    "inherits@2.0.4": {
+      "license": "ISC",
+      "integrity": "sha512-k/vGaX4/Yla3WzyMCvTQOXYeIHvqOKtnqBduzTHpzpQZzAskKMhZ2K+EnBiSM9zGSoIFeMpXKxa4dYeZIQqewQ=="
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "is-regex",
+  "version": "1.2.1",
+  "kind": "upstream",
+  "origin": "git://github.com/inspect-js/is-regex.git",
+  "revision": "7c5a8cf9456d3cfe5e905bc620acb0e1bad61812",
+  "archiveSha256": "51d89de398e3438a591d07ed99e40ec6ffa71ca0c12f76aa8fe461734141d711",
+  "archiveUrl": "https://codeload.github.com/inspect-js/is-regex/tar.gz/7c5a8cf9456d3cfe5e905bc620acb0e1bad61812",
+  "localArchive": "is-regex/source-1.2.1.tar.gz",
+  "licenses": {
+    "LICENSE": "dc0fe5a22d9336f345ee984f9bf56f11f22877a3aa5fd16a1db9a8ca0e23a5d1"
+  },
+  "npm": {
+    "is-regex@1.2.1": {
+      "license": "MIT",
+      "integrity": "sha512-MjYsKHO5O7mCsmRGxWcLWheFqN9DJ/2TmngvjKXihe6efViPqc274+Fx/4fYj/r03+ESvBdTXK0V6tA3rgez1g=="
+    }
+  }
+}

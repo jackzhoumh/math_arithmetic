@@ -1,0 +1,20 @@
+{
+  "name": "complex.js",
+  "version": "2.4.2",
+  "kind": "upstream",
+  "origin": "git+ssh://git@github.com/rawify/Complex.js.git",
+  "npm": {
+    "complex.js@2.4.2": {
+      "license": "MIT",
+      "integrity": "sha512-qtx7HRhPGSCBtGiST4/WGHuW+zeaND/6Ld+db6PbrulIB1i2Ev/2UPiqcmpQNPSyfBKraC0EOvOKCB5dGZKt3g=="
+    }
+  },
+  "revision": "59b17a863cfc9b544dedfd6d0f9327b394ba5ee6",
+  "revisionEvidence": "publisher gitHead",
+  "localArchive": "complex.js/Complex.js-59b17a863cfc9b544dedfd6d0f9327b394ba5ee6.tar.gz",
+  "archiveUrl": "https://codeload.github.com/rawify/Complex.js/tar.gz/59b17a863cfc9b544dedfd6d0f9327b394ba5ee6",
+  "archiveSha256": "e862ce843cd762c067800c3941d468df3155df595eb769b77c75fd5f5645987d",
+  "licenses": {
+    "LICENSE": "87965240f584971c7d5f5e1b85bb6b08d619c8b88de180e7010d949a1d6cf1b2"
+  }
+}

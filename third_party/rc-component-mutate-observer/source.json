@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/mutate-observer",
+  "version": "2.0.2",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/mutate-observer",
+  "revision": "5968b33fc2c678448cde91ec5eafae718e1f0112",
+  "archiveSha256": "69cbac46cab60b7f899f3cce174641afb088fd9a76db81e0082ca6d2f7264f77",
+  "archiveUrl": "https://codeload.github.com/react-component/mutate-observer/tar.gz/5968b33fc2c678448cde91ec5eafae718e1f0112",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "rc-component-mutate-observer/react-component-mutate-observer-5968b33fc2c678448cde91ec5eafae718e1f0112.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "8781f0ca192057330d7fbab763f8bcd3c8e671032f98e9cf1f8c82d6748e5654"
+  },
+  "npm": {
+    "@rc-component/mutate-observer@2.0.2": {
+      "license": "MIT",
+      "integrity": "sha512-j1pZl4KViPS7pRbCj7fKf65H+SyiaE+5i1V7H+YwrF4wK3uTaxo/6PwOoOq1Qgcr0gyyyIR43f2SVyNw3eDHZQ=="
+    }
+  }
+}

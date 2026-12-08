@@ -1,0 +1,19 @@
+{
+  "name": "ansi-styles",
+  "version": "4.3.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/chalk/ansi-styles.git",
+  "revision": "2d02d5bd070f733179007f0904eb5fb41090395a",
+  "archiveSha256": "0777b7b9e009c7ef315949665d033d4406efbb2a9e4c32c76fb975559fa6564e",
+  "archiveUrl": "https://codeload.github.com/chalk/ansi-styles/tar.gz/2d02d5bd070f733179007f0904eb5fb41090395a",
+  "localArchive": "ansi-styles/source-4.3.0.tar.gz",
+  "licenses": {
+    "LICENSE": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+  },
+  "npm": {
+    "ansi-styles@4.3.0": {
+      "license": "MIT",
+      "integrity": "sha512-zbB9rCJAT1rbjiVDb2hqKFHNYLxgtk8NURxZ3IZwD3F6NtxbXZQCnnSi1Lkx+IDohdPlFp222wVALIheZJQSEg=="
+    }
+  }
+}

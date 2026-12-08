@@ -1,0 +1,19 @@
+{
+  "name": "os-paths",
+  "version": "4.4.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/rivy/js.os-paths.git",
+  "revision": "94280ad6e846e1abaa8569cca23841069e6d5eea",
+  "archiveSha256": "d66bbd81441462f81ac39dc4dd95d5897dc51293bd79469b466a3e9f8ece18a1",
+  "archiveUrl": "https://codeload.github.com/rivy/js.os-paths/tar.gz/94280ad6e846e1abaa8569cca23841069e6d5eea",
+  "localArchive": "os-paths/source-4.4.0.tar.gz",
+  "licenses": {
+    "LICENSE": "284ff307d5455fccaa8c79bdf28768934af711ef28bd7774180e906817c71455"
+  },
+  "npm": {
+    "os-paths@4.4.0": {
+      "license": "MIT",
+      "integrity": "sha512-wrAwOeXp1RRMFfQY8Sy7VaGVmPocaLwSFOYCGKSyo8qmJ+/yaafCl5BCA1IQZWqFSRBrKDYFeR9d/VyQzfH/jg=="
+    }
+  }
+}

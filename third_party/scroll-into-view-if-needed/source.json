@@ -1,0 +1,21 @@
+{
+  "name": "scroll-into-view-if-needed",
+  "version": "3.2.1",
+  "kind": "upstream",
+  "origin": "https://github.com/scroll-into-view/scroll-into-view-if-needed",
+  "revision": "7ea288788131c7a944e46ab04ab20061ce41d96e",
+  "archiveSha256": "e4015ee489811edce0024072bde3fe05f79e3464990dd114f354036bab1f3ce0",
+  "archiveUrl": "https://codeload.github.com/scroll-into-view/scroll-into-view-if-needed/tar.gz/7ea288788131c7a944e46ab04ab20061ce41d96e",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "scroll-into-view-if-needed/scroll-into-view-scroll-into-view-if-needed-7ea288788131c7a944e46ab04ab20061ce41d96e.tar.gz",
+  "revisionEvidence": "refs/tags/v3.2.1",
+  "licenses": {
+    "LICENSE": "62b9f69bb4ccf131e7e4cc8ce6ec5b4acf3d9848f0ac73c3c2f285d716ff1b5c"
+  },
+  "npm": {
+    "scroll-into-view-if-needed@3.2.1": {
+      "license": "MIT",
+      "integrity": "sha512-dgeJvJhSV9MY6hyhtsivbSxHoZVm+lumsWTObtUdAchJflwOGmKKHNkEpU8pVYMomZ8h/yrfzVQkcPlObQNDWQ=="
+    }
+  }
+}

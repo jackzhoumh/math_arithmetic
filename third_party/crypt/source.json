@@ -1,0 +1,19 @@
+{
+  "name": "crypt",
+  "version": "0.0.2",
+  "kind": "upstream",
+  "origin": "git://github.com/pvorb/node-crypt.git",
+  "revision": "b275e2cde03cab40206dbb2a551b781f51feca3f",
+  "archiveSha256": "6e1f65ce9aad7db4060c2fefebdd6a4514a10865baafb0dc8cd94c6848290b53",
+  "archiveUrl": "https://codeload.github.com/pvorb/node-crypt/tar.gz/b275e2cde03cab40206dbb2a551b781f51feca3f",
+  "localArchive": "crypt/source-0.0.2.tar.gz",
+  "licenses": {
+    "LICENSE": "74e116190bb682ea35c0632159c71801815c5554df4e01a9c9ba08662f61949f"
+  },
+  "npm": {
+    "crypt@0.0.2": {
+      "license": "BSD-3-Clause",
+      "integrity": "sha512-mCxBlsHFYh9C+HVpiEacem8FEBnMXgU9gy4zmNC+SXAZNB/1idgp/aulFJ4FgCi7GPEVbfyng092GqL2k2rmow=="
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "object-keys",
+  "version": "1.1.1",
+  "kind": "upstream",
+  "origin": "git://github.com/ljharb/object-keys.git",
+  "revision": "ba2c1989270c7de969aa8498fc3b7c8e677806f3",
+  "archiveSha256": "fb1a8097ca0b2f109171f115d7847d15babfa327abddce4381ff0da98903cc06",
+  "archiveUrl": "https://codeload.github.com/ljharb/object-keys/tar.gz/ba2c1989270c7de969aa8498fc3b7c8e677806f3",
+  "localArchive": "object-keys/source-1.1.1.tar.gz",
+  "licenses": {
+    "LICENSE": "5640e5cbe2e9f57f6ccfdd8dbfbeadb875495bdbcb69d2666ce3177ccd0942e4"
+  },
+  "npm": {
+    "object-keys@1.1.1": {
+      "license": "MIT",
+      "integrity": "sha512-NuAESUOUMrlIXOfHKzD6bpPu3tYt3xvjNdRIQ+FeT0lNb4K8WR70CaDxhuNguS2XG+GjkyMwOzsN5ZktImfhLA=="
+    }
+  }
+}

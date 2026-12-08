@@ -1,0 +1,19 @@
+{
+  "name": "readable-stream",
+  "version": "3.6.2",
+  "kind": "upstream",
+  "origin": "git://github.com/nodejs/readable-stream.git",
+  "revision": "6c32003bd8607da54f8ca1b096c4411778b060bc",
+  "archiveSha256": "28e74e65e57613b005b545908755edd548f79b2418808c8d580f27175880151f",
+  "archiveUrl": "https://codeload.github.com/nodejs/readable-stream/tar.gz/6c32003bd8607da54f8ca1b096c4411778b060bc",
+  "localArchive": "readable-stream/source-3.6.2.tar.gz",
+  "licenses": {
+    "LICENSE": "ec62dc96da0099b87f4511736c87309335527fb7031639493e06c95728dc8c54"
+  },
+  "npm": {
+    "readable-stream@3.6.2": {
+      "license": "MIT",
+      "integrity": "sha512-9u/sniCrY3D5WdsERHzHE4G2YCXqoG5FTHUiCC4SIbr6XcLZBY05ya9EKjYek9O5xOAwjGq+1JdGBAS7Q9ScoA=="
+    }
+  }
+}

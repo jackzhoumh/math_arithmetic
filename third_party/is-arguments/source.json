@@ -1,0 +1,19 @@
+{
+  "name": "is-arguments",
+  "version": "1.2.0",
+  "kind": "upstream",
+  "origin": "git://github.com/inspect-js/is-arguments.git",
+  "revision": "d81247609b56fa56571d9d74ffc97ed4a3780364",
+  "archiveSha256": "e821b54db3759b5295cf7f76cbe8bf572fbe02f725eb4d96653c34cfa7d11e4e",
+  "archiveUrl": "https://codeload.github.com/inspect-js/is-arguments/tar.gz/d81247609b56fa56571d9d74ffc97ed4a3780364",
+  "localArchive": "is-arguments/source-1.2.0.tar.gz",
+  "licenses": {
+    "LICENSE": "dc0fe5a22d9336f345ee984f9bf56f11f22877a3aa5fd16a1db9a8ca0e23a5d1"
+  },
+  "npm": {
+    "is-arguments@1.2.0": {
+      "license": "MIT",
+      "integrity": "sha512-7bVbi0huj/wrIAOzb8U1aszg9kdi3KN/CyU19CTI7tAoZYEZoL9yCDXpbXN+uPsuWnP02cyug1gleqq+TU+YCA=="
+    }
+  }
+}

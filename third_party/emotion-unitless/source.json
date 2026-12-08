@@ -1,0 +1,22 @@
+{
+  "name": "@emotion/unitless",
+  "version": "0.7.5",
+  "kind": "upstream",
+  "origin": "https://github.com/emotion-js/emotion",
+  "revision": "6dd425bd1b8db7ab5144cca81b592639a68af2cb",
+  "archiveSha256": "3f8eb86c8989b71b8db0d6c9bf92c7012f8496c810f2e46cf34fb99a8c634567",
+  "archiveUrl": "https://codeload.github.com/emotion-js/emotion/tar.gz/6dd425bd1b8db7ab5144cca81b592639a68af2cb",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "emotion-unitless/emotion-js-emotion-6dd425bd1b8db7ab5144cca81b592639a68af2cb.tar.gz",
+  "revisionEvidence": "refs/tags/@emotion/unitless@0.7.5",
+  "subdirectory": "packages/unitless",
+  "licenses": {
+    "LICENSE": "6e8d23763cf7cb707ad8f6677aa502ebeca1dda447e6d6e57f6549c1625b9c4a"
+  },
+  "npm": {
+    "@emotion/unitless@0.7.5": {
+      "license": "MIT",
+      "integrity": "sha512-OWORNpfjMsSSUBVrRBVGECkhWcULOAJz9ZW8uK9qgxD+87M7jHRcvh/A96XXNhXTLmKcoYSQtBEX7lHMO7YRwg=="
+    }
+  }
+}

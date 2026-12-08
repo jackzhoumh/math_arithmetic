@@ -1,0 +1,19 @@
+{
+  "name": "supports-color",
+  "version": "7.2.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/chalk/supports-color.git",
+  "revision": "c5edf46896d1fc1826cb1183a60d61eecb65d749",
+  "archiveSha256": "70c25c4bc7a2050d63e1205234feba83106b969bc81ffbd8dcded36e3140e793",
+  "archiveUrl": "https://codeload.github.com/chalk/supports-color/tar.gz/c5edf46896d1fc1826cb1183a60d61eecb65d749",
+  "localArchive": "supports-color/source-7.2.0.tar.gz",
+  "licenses": {
+    "LICENSE": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+  },
+  "npm": {
+    "supports-color@7.2.0": {
+      "license": "MIT",
+      "integrity": "sha512-qpCAvRl9stuOHveKsn7HncJRvv501qIacKzQlO/+Lwxc9+0q2wLyv4Dfvt80/DPn2pqOBsJdDiogXGR9+OvwRw=="
+    }
+  }
+}

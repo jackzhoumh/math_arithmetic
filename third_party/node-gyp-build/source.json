@@ -1,0 +1,19 @@
+{
+  "name": "node-gyp-build",
+  "version": "4.8.4",
+  "kind": "upstream",
+  "origin": "git+https://github.com/prebuild/node-gyp-build.git",
+  "revision": "6822ec52423a2b3ed48ef8960a9fe05902e9e1a3",
+  "archiveSha256": "f0b24cc2f9cb12f65694970cd75258ec78537b82f1452700916ebbb68e4a75c7",
+  "archiveUrl": "https://codeload.github.com/prebuild/node-gyp-build/tar.gz/6822ec52423a2b3ed48ef8960a9fe05902e9e1a3",
+  "localArchive": "node-gyp-build/source-4.8.4.tar.gz",
+  "licenses": {
+    "LICENSE": "7b3638496004b2daed183a91c4ba45d3ef6331db6c9d0eb1dd882a505630c172"
+  },
+  "npm": {
+    "node-gyp-build@4.8.4": {
+      "license": "MIT",
+      "integrity": "sha512-LA4ZjwlnUblHVgq0oBF3Jl/6h/Nvs5fzBLwdEF4nuxnFdsfajde4WfxtJr3CaiH+F6ewcIB/q4jQ4UzPyid+CQ=="
+    }
+  }
+}

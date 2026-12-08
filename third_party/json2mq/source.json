@@ -1,0 +1,21 @@
+{
+  "name": "json2mq",
+  "version": "0.2.0",
+  "kind": "upstream",
+  "origin": "https://github.com/akiran/json2mq",
+  "revision": "f7ac824a281a2ea5aeff3f220e8b3b73918822e7",
+  "archiveSha256": "ec131942a08d6d675749d375082e80bb4b1a5b7c3443c6c7e1c3db8657b247d6",
+  "archiveUrl": "https://codeload.github.com/akiran/json2mq/tar.gz/f7ac824a281a2ea5aeff3f220e8b3b73918822e7",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "json2mq/akiran-json2mq-f7ac824a281a2ea5aeff3f220e8b3b73918822e7.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "95d848d55392bb8239b53cb7a6405bf3914bdab56d1a0d26f3af5f7aced776eb"
+  },
+  "npm": {
+    "json2mq@0.2.0": {
+      "license": "MIT",
+      "integrity": "sha512-SzoRg7ux5DWTII9J2qkrZrqV1gt+rTaoufMxEzXbS26Uid0NwaJd123HcoB80TgubEppxxIGdNxCx50fEoEWQA=="
+    }
+  }
+}

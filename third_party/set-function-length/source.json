@@ -1,0 +1,19 @@
+{
+  "name": "set-function-length",
+  "version": "1.2.2",
+  "kind": "upstream",
+  "origin": "git+https://github.com/ljharb/set-function-length.git",
+  "revision": "85f4b57ec0560b9fd3ad75eb7b13c05c6af9f42d",
+  "archiveSha256": "5911dff53f8ee42c112e81fb1cb8a97fec560e818b1a4935f26d8db85cef5879",
+  "archiveUrl": "https://codeload.github.com/ljharb/set-function-length/tar.gz/85f4b57ec0560b9fd3ad75eb7b13c05c6af9f42d",
+  "localArchive": "set-function-length/source-1.2.2.tar.gz",
+  "licenses": {
+    "LICENSE": "bf9b0d665be2a689851eea667ca9f42066ea1d903b38349c51e6a44b2577680a"
+  },
+  "npm": {
+    "set-function-length@1.2.2": {
+      "license": "MIT",
+      "integrity": "sha512-pgRc4hJ4/sNjWCSS9AmnS40x3bNMDTknHgL5UaMBTMyJnU90EgWh1Rz+MC9eFu4BuN/UwZjKQuY/1v3rM7HMfg=="
+    }
+  }
+}

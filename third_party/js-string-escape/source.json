@@ -1,0 +1,19 @@
+{
+  "name": "js-string-escape",
+  "version": "1.0.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/joliss/js-string-escape.git",
+  "revision": "66d3aff579a45fae65c3d9f8740e44009cdbda26",
+  "archiveSha256": "148fdc88e9d4a22913421f5b6a807402f6c8ee5f085f6c74f2bc830ae59d3d85",
+  "archiveUrl": "https://codeload.github.com/joliss/js-string-escape/tar.gz/66d3aff579a45fae65c3d9f8740e44009cdbda26",
+  "localArchive": "js-string-escape/source-1.0.1.tar.gz",
+  "licenses": {
+    "LICENSE": "a883e20a0f4f5d3d5fc883ac9b725b05db26c3ea527a0a494770a92201b6b6ae"
+  },
+  "npm": {
+    "js-string-escape@1.0.1": {
+      "license": "MIT",
+      "integrity": "sha512-Smw4xcfIQ5LVjAOuJCvN/zIodzA/BBSsluuoSykP+lUvScIi4U6RJLfwHet5cxFnCswUjISV8oAXaqaJDY3chg=="
+    }
+  }
+}

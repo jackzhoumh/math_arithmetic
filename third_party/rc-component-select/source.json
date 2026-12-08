@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/select",
+  "version": "1.12.1",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/select",
+  "revision": "b596b870ded84be8cc2b2bb6e4d2975cfff34db2",
+  "archiveSha256": "8695f5a690b7d9a47b5500227c861ca1b43138e07b5035e6fdf5b317c1425365",
+  "archiveUrl": "https://codeload.github.com/react-component/select/tar.gz/b596b870ded84be8cc2b2bb6e4d2975cfff34db2",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-select/react-component-select-b596b870ded84be8cc2b2bb6e4d2975cfff34db2.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/select@1.12.1": {
+      "license": "MIT",
+      "integrity": "sha512-zI4wio/kg2PKonD2LZXlKX5grdAjU3ThpReuq3bseMUsEo2XXAAurGUNaXh5GYpoquGf8fJbQlNeB/ewXyQStQ=="
+    }
+  }
+}

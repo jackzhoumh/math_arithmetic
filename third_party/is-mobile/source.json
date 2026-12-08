@@ -1,0 +1,25 @@
+{
+  "name": "is-mobile",
+  "version": "5.0.0",
+  "kind": "upstream",
+  "origin": "https://github.com/juliangruber/is-mobile",
+  "revision": "2708dd8f07d91f354a46b8dff3053abb6b840067",
+  "archiveSha256": "7ea3e638406558ce3d6d9e9306eec01968c12e86e348190dc792ceddec4c6e02",
+  "archiveUrl": "https://codeload.github.com/juliangruber/is-mobile/tar.gz/2708dd8f07d91f354a46b8dff3053abb6b840067",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "licenseSource": {
+    "url": "https://registry.npmjs.org/is-mobile/-/is-mobile-5.0.0.tgz#README.md",
+    "sha256": "c355429bbdca68ca754a209b3064045b0844244de96768eb6596af8f2b850c40"
+  },
+  "localArchive": "is-mobile/juliangruber-is-mobile-2708dd8f07d91f354a46b8dff3053abb6b840067.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "c355429bbdca68ca754a209b3064045b0844244de96768eb6596af8f2b850c40"
+  },
+  "npm": {
+    "is-mobile@5.0.0": {
+      "license": "MIT",
+      "integrity": "sha512-Tz/yndySvLAEXh+Uk8liFCxOwVH6YutuR74utvOcu7I9Di+DwM0mtdPVZNaVvvBUM2OXxne/NhOs1zAO7riusQ=="
+    }
+  }
+}

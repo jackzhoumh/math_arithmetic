@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/dropdown",
+  "version": "2.0.1",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/dropdown",
+  "revision": "768e244a5620864343acf845061965c61261ba11",
+  "archiveSha256": "a6ff70ef69299627a717986b9a5e204eeba1f3d1006c66620a34614e2190eab9",
+  "archiveUrl": "https://codeload.github.com/react-component/dropdown/tar.gz/768e244a5620864343acf845061965c61261ba11",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-dropdown/react-component-dropdown-768e244a5620864343acf845061965c61261ba11.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "4973f756e858531bdae451f98054278dabd2ef50fc4d3dbccc084ee35964ad3d"
+  },
+  "npm": {
+    "@rc-component/dropdown@2.0.1": {
+      "license": "MIT",
+      "integrity": "sha512-ZZncN8mWNbC5U+YAUQUNXT/R5gOF7HxplEnK979CGjVVLvfp/ULb8IqE8sLU8bKVk7oWqv8cAt4DL0iGoGvNrA=="
+    }
+  }
+}

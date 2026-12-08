@@ -1,0 +1,19 @@
+{
+  "name": "type-check",
+  "version": "0.3.2",
+  "kind": "upstream",
+  "origin": "git://github.com/gkz/type-check.git",
+  "revision": "0ab04e7a660485d0cc3aa87e95f2f9a6464cf8e6",
+  "archiveSha256": "c024f177b2cfa8b3cef95ad0f93f1aed7c18faf7fe29cf0cd5eb3fccb463d665",
+  "archiveUrl": "https://codeload.github.com/gkz/type-check/tar.gz/0ab04e7a660485d0cc3aa87e95f2f9a6464cf8e6",
+  "localArchive": "type-check/source-0.3.2.tar.gz",
+  "licenses": {
+    "LICENSE": "b9eb082c39fe245e38793699074c394c43a722c51fce031c3c165cb92a31035c"
+  },
+  "npm": {
+    "type-check@0.3.2": {
+      "license": "MIT",
+      "integrity": "sha512-ZCmOJdvOWDBYJlzAoFkC+Q0+bUyEOS1ltgp1MGU03fqHG+dbi9tBFU2Rd9QKiDZFAYrhPh2JUf7rZRIuHRKtOg=="
+    }
+  }
+}

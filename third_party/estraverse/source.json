@@ -1,0 +1,19 @@
+{
+  "name": "estraverse",
+  "version": "5.3.0",
+  "kind": "upstream",
+  "origin": "git+ssh://git@github.com/estools/estraverse.git",
+  "revision": "ec3f900528eac270a51f7b079edeae086e7ebce4",
+  "archiveSha256": "98339b2017bd01c99402f8139b93a8af63679f488ca245d96e23876789f34551",
+  "archiveUrl": "https://codeload.github.com/estools/estraverse/tar.gz/ec3f900528eac270a51f7b079edeae086e7ebce4",
+  "localArchive": "estraverse/source-5.3.0.tar.gz",
+  "licenses": {
+    "LICENSE": "0e74697a68cebdcd61502c30fe80ab7f9e341d995dcd452023654d57133534b1"
+  },
+  "npm": {
+    "estraverse@5.3.0": {
+      "license": "BSD-2-Clause",
+      "integrity": "sha512-MMdARuVEQziNTeJD8DgMqmhwR11BRQ/cBP+pLtYdSTnf3MIO8fFeiINEbX36ZdNlfU/7A9f3gUw49B3oQsvwBA=="
+    }
+  }
+}
