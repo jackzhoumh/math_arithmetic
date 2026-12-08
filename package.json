@@ -31,7 +31,7 @@
     "lzma-native": "8.0.6",
     "parse5": "7.3.0",
     "postcss": "8.5.6",
-    "postcss-selector-parser": "7.1.0",
+    "postcss-selector-parser": "7.1.6",
     "typescript": "7.0.2"
   },
   "overrides": {
