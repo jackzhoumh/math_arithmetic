@@ -1,0 +1,19 @@
+{
+  "name": "process",
+  "version": "0.11.10",
+  "kind": "upstream",
+  "origin": "https://github.com/defunctzombie/node-process",
+  "revision": "557aa46f283caccce603dbb9c376b3d81067c510",
+  "archiveSha256": "440d0bd4a91e4497b4ceefc830ea71efd58d4e24f2c36af4cc0ddf971783d577",
+  "archiveUrl": "https://codeload.github.com/defunctzombie/node-process/tar.gz/557aa46f283caccce603dbb9c376b3d81067c510",
+  "localArchive": "process/source-0.11.10.tar.gz",
+  "licenses": {
+    "LICENSE": "59a400d04c5078579acc27ddd6452c1bdf763f9506e01364700935fbb1a7c91b"
+  },
+  "npm": {
+    "process@0.11.10": {
+      "license": "MIT",
+      "integrity": "sha512-cdGef/drWFoydD1JsMzuFf8100nZl+GT+yacc2bEced5f9Rjk4z+WtFUTBu9PhOi9j/jfmBPu0mMEY4wIdAF8A=="
+    }
+  }
+}

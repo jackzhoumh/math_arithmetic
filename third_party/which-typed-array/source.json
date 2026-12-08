@@ -1,0 +1,19 @@
+{
+  "name": "which-typed-array",
+  "version": "1.1.24",
+  "kind": "upstream",
+  "origin": "git://github.com/inspect-js/which-typed-array.git",
+  "revision": "1e359f025d1b38f37f993fcb772d6fe266399002",
+  "archiveSha256": "0b9dcb2eb341f540d7340cbae56db3e2cef1bae7471be83195c6cf7da02935b0",
+  "archiveUrl": "https://codeload.github.com/inspect-js/which-typed-array/tar.gz/1e359f025d1b38f37f993fcb772d6fe266399002",
+  "localArchive": "which-typed-array/source-1.1.24.tar.gz",
+  "licenses": {
+    "LICENSE": "c61652db3d2808f667b48af0a358f0d85fd07ad4a0d0b1a50882dec3b764c522"
+  },
+  "npm": {
+    "which-typed-array@1.1.24": {
+      "license": "MIT",
+      "integrity": "sha512-wk4Mf4pR5mRP7eYuuTBCIQ9d0ud2Fv2jRLQpfgnRjbOxAFHmjKFValgTpitVKzJJS8ajnYQV2Du1SZ8j6b/EUQ=="
+    }
+  }
+}

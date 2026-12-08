@@ -1,0 +1,20 @@
+deploy-pages:
+  stage: deploy
+  image: node:22.23.1-bookworm@sha256:175215a1f306ed5df592434b99cc2019f70624373fe49cb659240a618a846aed
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "web")'
+  resource_group: gitlab-pages
+  environment:
+    name: gitlab-pages
+    url: $CI_PAGES_URL
+  script:
+    - node tools/pages/release.mjs prepare
+    - |
+      tip=$(git ls-remote --exit-code --symref origin HEAD)
+      if ! printf '%s\n' "$tip" | grep -Fqx "$(printf 'ref: refs/heads/%s\tHEAD' "$CI_COMMIT_BRANCH")" ||
+         ! printf '%s\n' "$tip" | grep -Fqx "$(printf '%s\tHEAD' "$CI_COMMIT_SHA")"; then
+        printf 'The default branch changed after this pipeline started.\n' >&2
+        exit 1
+      fi
+  pages:
+    publish: out/pages

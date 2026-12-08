@@ -1,0 +1,19 @@
+{
+  "name": "postcss",
+  "version": "8.5.6",
+  "kind": "upstream",
+  "origin": "git+https://github.com/postcss/postcss.git",
+  "revision": "91d6eb5c3d1ca8acb4e8e3926005acf2b066c211",
+  "archiveSha256": "654044ce9fc797769c5257805a32ee04ac5740d1ce5673c173e66d73555e54a0",
+  "archiveUrl": "https://codeload.github.com/postcss/postcss/tar.gz/91d6eb5c3d1ca8acb4e8e3926005acf2b066c211",
+  "localArchive": "postcss/source-8.5.6.tar.gz",
+  "licenses": {
+    "LICENSE": "c4630ac8b89cb317ac5bdd60ac5e4e185eab9bd5151a0c7b3afa41aa83d7ec9b"
+  },
+  "npm": {
+    "postcss@8.5.6": {
+      "license": "MIT",
+      "integrity": "sha512-3Ybi1tAuwAP9s0r1UQ2J4n5Y0G05bJkpUIO0/bI9MhwmD70S5aTWbXGBwxHrelT+XM1k6dM0pk+SwNkpTRN7Pg=="
+    }
+  }
+}

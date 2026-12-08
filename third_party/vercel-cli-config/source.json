@@ -1,0 +1,39 @@
+{
+  "name": "@vercel/cli-config",
+  "version": "0.3.1",
+  "kind": "project-pinned-source",
+  "origin": "https://github.com/vercel/vercel",
+  "revision": "84878e532142f0ac584953695658b324eb9e5b80",
+  "publisherCommitVerified": false,
+  "upstreamPackageVersion": "0.3.4",
+  "distIntegrity": "sha512-sISbygqlFXYb8qfPu/+2Cf/A8IjrlAuZePdag3EDQr2PRA455s7UZtl9Ro674CWsB/saBRmz3jEkw0YsQs8OoQ==",
+  "localArchive": "vercel-cli-config/upstream-84878e532142.tar.gz",
+  "archiveSubdirectory": "packages/cli-config",
+  "archiveSha256": "79f5b3add5d226fa57db35e45267ea29c8718626c3c1ea86cde3698e831e9ef0",
+  "versionEvidence": "The original publisher commit is unknown. The recorded GitHub revision is the reproducible source base. The build applies [the 0.3.1 backport](patches/release-0.3.1.patch) to the archived 0.3.4 tree. It removes two later configuration fields and restores the two published declaration comments. All 14 emitted files must match the locked release. [GitHub package source](https://github.com/vercel/vercel/tree/84878e532142f0ac584953695658b324eb9e5b80/packages/cli-config)",
+  "vercelRelease": {
+    "sourceArchive": "upstream-84878e532142.tar.gz",
+    "archiveSha256": "79f5b3add5d226fa57db35e45267ea29c8718626c3c1ea86cde3698e831e9ef0",
+    "dependencies": {
+      "@vercel/style-guide": "4.0.2",
+      "xdg-app-paths": "5.1.0",
+      "os-paths": "4.4.0",
+      "xdg-portable": "7.3.0",
+      "zod": "4.1.11"
+    },
+    "patch": "patches/release-0.3.1.patch",
+    "patchSha256": "8aae272244490943cd221e8796235ae30841ed8146c671f96206ead1badbe9b5",
+    "uncompressedSha256": "8d90e065a828f88ac8c176e019118bb24f58829f8bd97cea6bd0ddda389fee65"
+  },
+  "originalTarSha256": "8d90e065a828f88ac8c176e019118bb24f58829f8bd97cea6bd0ddda389fee65",
+  "licenses": {
+    "LICENSE": "b070d77bfb2c52a1dd6996de0ce5f64c49a0ca55c889b163a963ddf5cb001ee2",
+    "publisher-license.txt": "b070d77bfb2c52a1dd6996de0ce5f64c49a0ca55c889b163a963ddf5cb001ee2"
+  },
+  "npm": {
+    "@vercel/cli-config@0.3.1": {
+      "license": "Apache-2.0",
+      "integrity": "sha512-sISbygqlFXYb8qfPu/+2Cf/A8IjrlAuZePdag3EDQr2PRA455s7UZtl9Ro674CWsB/saBRmz3jEkw0YsQs8OoQ=="
+    }
+  }
+}

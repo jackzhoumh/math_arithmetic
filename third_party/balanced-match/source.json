@@ -1,0 +1,19 @@
+{
+  "name": "balanced-match",
+  "version": "4.0.4",
+  "kind": "upstream",
+  "origin": "git://github.com/juliangruber/balanced-match.git",
+  "revision": "adf286f7c6142102f932c8d7c7066463741a0036",
+  "archiveSha256": "0bada29cb569d91561d8e2283646571c43e8cb5ff2eb068a43996e2f753030b2",
+  "archiveUrl": "https://codeload.github.com/juliangruber/balanced-match/tar.gz/adf286f7c6142102f932c8d7c7066463741a0036",
+  "localArchive": "balanced-match/source-4.0.4.tar.gz",
+  "licenses": {
+    "LICENSE": "d408f38ffa3355c5faec517153295338892eb0f1ea43f57874bb23c6075979b5"
+  },
+  "npm": {
+    "balanced-match@4.0.4": {
+      "license": "MIT",
+      "integrity": "sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA=="
+    }
+  }
+}

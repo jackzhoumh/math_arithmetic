@@ -403,7 +403,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--browser", required=True, choices=["chromium", "webkit"])
     parser.add_argument("--executable")
-    parser.add_argument("--base", default=(Path(__file__).resolve().parents[3] / "math.html").as_uri())
+    parser.add_argument("--base", default=(Path(__file__).resolve().parents[3] / "index.html").as_uri())
     args = parser.parse_args()
     with sync_playwright() as p:
         b = getattr(p, args.browser).launch(executable_path=args.executable)

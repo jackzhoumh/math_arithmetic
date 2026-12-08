@@ -1,0 +1,39 @@
+{
+  "name": "xz-decompress",
+  "version": "0.2.3",
+  "kind": "upstream",
+  "origin": "git+https://github.com/httptoolkit/xz-decompress.git",
+  "revision": "02e7ec3ee164de24cd3d1baf76911dd0be68a7c0",
+  "archiveSha256": "d84207bc04396c499448f0f2c82fba3e5ccaf911ca89fc98c185ee32a0d43566",
+  "archiveUrl": "https://codeload.github.com/httptoolkit/xz-decompress/tar.gz/02e7ec3ee164de24cd3d1baf76911dd0be68a7c0",
+  "submodules": [
+    "submodule.module/xz-embedded.path module/xz-embedded",
+    "submodule.module/walloc.path module/walloc"
+  ],
+  "submoduleSources": {
+    "module/walloc": {
+      "url": "https://github.com/wingo/walloc.git",
+      "revision": "a93409f5ebd49c875514c5fee30d3b151f7b0882",
+      "archiveUrl": "https://codeload.github.com/wingo/walloc/tar.gz/a93409f5ebd49c875514c5fee30d3b151f7b0882",
+      "sha256": "229503a5f21bb63784116cf18d3eaef0a97dbd86799ba05097db41618392fc1c",
+      "localArchive": "xz-decompress/submodule-module-walloc-a93409f5ebd49c875514c5fee30d3b151f7b0882.tar.gz"
+    },
+    "module/xz-embedded": {
+      "url": "https://github.com/tukaani-project/xz-embedded.git",
+      "revision": "6f0e0c41e3682254c2e0be245f275f77df821ffe",
+      "archiveUrl": "https://codeload.github.com/tukaani-project/xz-embedded/tar.gz/6f0e0c41e3682254c2e0be245f275f77df821ffe",
+      "sha256": "6035b5c80ebbb869a8a7141f253889ea6292718a91b8b22c43837a32b29f41a8",
+      "localArchive": "xz-decompress/submodule-module-xz-embedded-6f0e0c41e3682254c2e0be245f275f77df821ffe.tar.gz"
+    }
+  },
+  "localArchive": "xz-decompress/source-0.2.3.tar.gz",
+  "licenses": {
+    "LICENSE": "c1e424c716b484a0007705fffe83535d256730d573b1fc5054c98b6c01c9e9d0"
+  },
+  "npm": {
+    "xz-decompress@0.2.3": {
+      "license": "MIT",
+      "integrity": "sha512-O8v6HG8T0PrKBcpyWA13GkSYWFvncwzuzcLx5A7++l3HsE3atmoetXjIxrZ/JV/nbvSZ7WS4+3XvREZuVn+rEA=="
+    }
+  }
+}

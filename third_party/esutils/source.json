@@ -1,0 +1,19 @@
+{
+  "name": "esutils",
+  "version": "2.0.3",
+  "kind": "upstream",
+  "origin": "git+ssh://git@github.com/estools/esutils.git",
+  "revision": "8c2741c0154723fb92da137a0c97845b03b0943a",
+  "archiveSha256": "eb97fdbc782ad9f42df82427d54cfed10823b8e0ad0aabedfb059ecb05b41957",
+  "archiveUrl": "https://codeload.github.com/estools/esutils/tar.gz/8c2741c0154723fb92da137a0c97845b03b0943a",
+  "localArchive": "esutils/source-2.0.3.tar.gz",
+  "licenses": {
+    "LICENSE": "0e74697a68cebdcd61502c30fe80ab7f9e341d995dcd452023654d57133534b1"
+  },
+  "npm": {
+    "esutils@2.0.3": {
+      "license": "BSD-2-Clause",
+      "integrity": "sha512-kVscqXk4OCp68SZ0dkgEKVi6/8ij300KBWTJq32P/dYeWTSwK41WyTxalN1eRmA5Z9UU/LX9D7FWSmV9SAYx6g=="
+    }
+  }
+}

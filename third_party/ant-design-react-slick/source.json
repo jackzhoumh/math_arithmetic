@@ -1,0 +1,21 @@
+{
+  "name": "@ant-design/react-slick",
+  "version": "2.0.0",
+  "kind": "upstream",
+  "origin": "https://github.com/ant-design/react-slick",
+  "revision": "a662daf776ccdc6e7b7cb5a80cfe6536495b34c9",
+  "archiveSha256": "df994a463b2d271b8cdb3cbcd8f9351a103574bc5df78e59780b66ac9a7ba47f",
+  "archiveUrl": "https://codeload.github.com/ant-design/react-slick/tar.gz/a662daf776ccdc6e7b7cb5a80cfe6536495b34c9",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "ant-design-react-slick/ant-design-react-slick-a662daf776ccdc6e7b7cb5a80cfe6536495b34c9.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "95d848d55392bb8239b53cb7a6405bf3914bdab56d1a0d26f3af5f7aced776eb"
+  },
+  "npm": {
+    "@ant-design/react-slick@2.0.0": {
+      "license": "MIT",
+      "integrity": "sha512-HMS9sRoEmZey8LsE/Yo6+klhlzU12PisjrVcydW3So7RdklyEd2qehyU6a7Yp+OYN72mgsYs3NFCyP2lCPFVqg=="
+    }
+  }
+}

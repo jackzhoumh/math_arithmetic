@@ -7,7 +7,7 @@ import {fileURLToPath} from 'node:url';
 import {releaseShellDigests, shellAnchor, sha} from '../build/release.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const source = await readFile(path.join(root, 'math.html'), 'utf8');
+const source = await readFile(path.join(root, 'index.html'), 'utf8');
 const document = parse(source);
 const child = (parent, tag) => parent.childNodes.find(n => n.tagName === tag);
 const attr = (node, name) => node.attrs.find(a => a.name === name);

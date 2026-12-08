@@ -12,14 +12,6 @@ import lzma from 'lzma-native';
 import obfuscator from 'javascript-obfuscator';
 import { privateCSS, privateJS } from './private-dom.mjs';
 
-export async function webCryptoMode(args) {
-  const { webCrypto } = JSON.parse(await readFile('config/build-options.json', 'utf8'));
-  if (typeof webCrypto?.enabled !== 'boolean') throw new Error('webCrypto.enabled 必须为布尔值');
-  const valid = ['--with-web-crypto', '--no-web-crypto'];
-  if (args.some(flag => !valid.includes(flag)) || new Set(args).size > 1) throw new Error('请选择一个构建参数 ' + valid.join(' 或 '));
-  return args.length ? args[0] === valid[0] : webCrypto.enabled;
-}
-
 export function protectSources(root, native) {
   return { name: 'protect-owned-sources', setup(api) {
     if (!native) {

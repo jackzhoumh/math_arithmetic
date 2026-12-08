@@ -1,0 +1,20 @@
+{
+  "name": "brace-expansion",
+  "version": "5.1.2",
+  "kind": "upstream",
+  "origin": "git+https://github.com/juliangruber/brace-expansion.git",
+  "npm": {
+    "brace-expansion@5.1.2": {
+      "license": "MIT",
+      "integrity": "sha512-ELhY3JEerIBbhgW+rh0/8glkZAaMqn1x3BAvp3yTULSEGozMK/5PT6WTdBgsdvJqwwmv7MAQNOydfYbvK1Vgfw=="
+    }
+  },
+  "localArchive": "brace-expansion/brace-expansion-87aeda0d8e29806afeaa814e917410870bebbeea.tar.gz",
+  "archiveUrl": "https://codeload.github.com/juliangruber/brace-expansion/tar.gz/87aeda0d8e29806afeaa814e917410870bebbeea",
+  "archiveSha256": "144e192b6244a38de4b4189f3bc566e7ec017e1831a486b3946ea8a63dad7b4c",
+  "revision": "87aeda0d8e29806afeaa814e917410870bebbeea",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "9c63a23124d68cd30cd316a94a1a0bca34f032786df6df69fc4b5f136bac8d2e"
+  }
+}

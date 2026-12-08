@@ -1,0 +1,22 @@
+{
+  "name": "@rc-component/dialog",
+  "version": "1.10.0",
+  "kind": "published-distribution",
+  "origin": "git@github.com:react-component/dialog.git",
+  "revision": "1.10.0",
+  "sourceIssue": "The publisher commit returned HTTP 404. The tag @rc-component/dialog@1.10.0 points to 3ebf65ce693a3b5795b2b66c691493cc0c43b356, whose package manifest declares 1.9.0.",
+  "upstreamCheck": {
+    "repository": "https://github.com/react-component/dialog",
+    "publisherCommit": "c60ce22c65f6546f360f035d91dcba6b2f0352b3",
+    "result": "unverified"
+  },
+  "licenses": {
+    "LICENSE": "5d0427088e37071c4b942de990f6365d5c2d195f3e957ce925322d184784e2eb"
+  },
+  "npm": {
+    "@rc-component/dialog@1.10.0": {
+      "license": "MIT",
+      "integrity": "sha512-eDukNlz9vNszAGv7i3zKXdxEd3wgVmNxuJijYt8zvTh17QwTu8KK/bdURRd/lU4qaMzhO1HKKmMrwOnkaw0BvQ=="
+    }
+  }
+}

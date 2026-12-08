@@ -1,0 +1,65 @@
+{
+  "name": "Binaryen",
+  "version": "133",
+  "kind": "upstream",
+  "origin": "https://github.com/WebAssembly/binaryen",
+  "revision": "fba5005a132d85d578be5bd010e0487ed8e2ce3e",
+  "localArchive": "binaryen/binaryen-133.tar.gz",
+  "archiveUrl": "https://codeload.github.com/WebAssembly/binaryen/tar.gz/fba5005a132d85d578be5bd010e0487ed8e2ce3e",
+  "archiveSha256": "02ac4342e030c85a1849f3d0094c04cfa04c9ec11e5978f70349a588a659eac5",
+  "tools": {
+    "darwin-arm64": {
+      "url": "https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-arm64-macos.tar.gz",
+      "size": 7810532,
+      "sha256": "ad66da82ac13f163e424b1643f16c6dfcccc98b5966296b43e52d3cab04f84a8"
+    },
+    "darwin-x64": {
+      "url": "https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-x86_64-macos.tar.gz",
+      "size": 9276271,
+      "sha256": "13a9b90be775c6389ce3d1f879cb8627bea56708ba8c122983941d53a8199b95"
+    },
+    "linux-x64": {
+      "url": "https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-x86_64-linux.tar.gz",
+      "size": 111200018,
+      "sha256": "2dc9c7813f5375db93d96ead4b78222fcc3e2677bbb832297af4797782a37489"
+    },
+    "win32-x64": {
+      "url": "https://github.com/WebAssembly/binaryen/releases/download/version_133/binaryen-version_133-x86_64-windows.tar.gz",
+      "size": 111045528,
+      "sha256": "17a2cbeac6b5693c5fbafab3838d3c65fd9c1eb38b05f5baec6c657e8c84995b"
+    }
+  },
+  "licenses": {
+    "LICENSE": "64c0d02491e16eced74826440ecd2bcf7722d37fa586faf457b2494293afbffe"
+  },
+  "submoduleSources": {
+    "test/spec/testsuite": {
+      "url": "https://github.com/WebAssembly/testsuite.git",
+      "revision": "4b24564c844e3d34bf46dfcb3c774ee5163e31cc",
+      "archiveUrl": "https://codeload.github.com/WebAssembly/testsuite/tar.gz/4b24564c844e3d34bf46dfcb3c774ee5163e31cc",
+      "localArchive": "binaryen/submodule-test-spec-testsuite-4b24564c844e3d34bf46dfcb3c774ee5163e31cc.tar.gz",
+      "sha256": "eb0825d6f601b81c70db41aea3c3b35848dc1de7859ecbd01ac89807f8e14891"
+    },
+    "third_party/fuzztest": {
+      "url": "https://github.com/google/fuzztest.git",
+      "revision": "5bbbddfc241c8c87902d4a80cda5697dd8c20199",
+      "archiveUrl": "https://codeload.github.com/google/fuzztest/tar.gz/5bbbddfc241c8c87902d4a80cda5697dd8c20199",
+      "localArchive": "binaryen/submodule-third_party-fuzztest-5bbbddfc241c8c87902d4a80cda5697dd8c20199.tar.gz",
+      "sha256": "0d93b785662a35e190aa774599212f8b93f5570a063ed0c626055867f91b4b05"
+    },
+    "third_party/googletest": {
+      "url": "https://github.com/google/googletest.git",
+      "revision": "e2239ee6043f73722e7aa812a459f54a28552929",
+      "archiveUrl": "https://codeload.github.com/google/googletest/tar.gz/e2239ee6043f73722e7aa812a459f54a28552929",
+      "localArchive": "binaryen/submodule-third_party-googletest-e2239ee6043f73722e7aa812a459f54a28552929.tar.gz",
+      "sha256": "2765fbfaa978e90d1c8477bc2f2b9705be65b1b562bb215dbfaa76567d508fe1"
+    },
+    "third_party/mimalloc": {
+      "url": "https://github.com/microsoft/mimalloc.git",
+      "revision": "fbd8b99c2b828428947d70fdc046bb55609be93e",
+      "archiveUrl": "https://codeload.github.com/microsoft/mimalloc/tar.gz/fbd8b99c2b828428947d70fdc046bb55609be93e",
+      "localArchive": "binaryen/submodule-third_party-mimalloc-fbd8b99c2b828428947d70fdc046bb55609be93e.tar.gz",
+      "sha256": "083ea3a867ce85d0f552b2333f3629c10f86e29edfdaa944c35e3e0051375b99"
+    }
+  }
+}

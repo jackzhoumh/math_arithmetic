@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/table",
+  "version": "1.12.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/table",
+  "revision": "7977f2b45a501728dddf0853466c1a013a7190dc",
+  "archiveSha256": "994b8aae00ce736bb42031083eadc9bc24e68eb36fb4768b0ae1c5a4ecb27096",
+  "archiveUrl": "https://codeload.github.com/react-component/table/tar.gz/7977f2b45a501728dddf0853466c1a013a7190dc",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-table/react-component-table-7977f2b45a501728dddf0853466c1a013a7190dc.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/table@1.12.0": {
+      "license": "MIT",
+      "integrity": "sha512-uyrnUDucOKR7BeXRtw3v2CM/LkuXjbvFhM1+HFdUc11Vkfc4aEXgHjPXvi6jKK8NuS3Yt4wMgBuLVIRTPJoqwQ=="
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "escape-latex",
+  "version": "1.2.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/dangmai/escape-latex.git",
+  "npm": {
+    "escape-latex@1.2.0": {
+      "license": "MIT",
+      "integrity": "sha512-nV5aVWW1K0wEiUIEdZ4erkGGH8mDxGyxSeqPzRNtWP7ataw+/olFObw7hujFWlVjNsaDFw5VZ5NzVSIqRgfTiw=="
+    }
+  },
+  "revision": "15cc5ef8572ba0fe7e0d96ec4339ceec549c8d6b",
+  "revisionEvidence": "publisher gitHead",
+  "localArchive": "escape-latex/escape-latex-15cc5ef8572ba0fe7e0d96ec4339ceec549c8d6b.tar.gz",
+  "archiveUrl": "https://codeload.github.com/dangmai/escape-latex/tar.gz/15cc5ef8572ba0fe7e0d96ec4339ceec549c8d6b",
+  "archiveSha256": "d8617cfe9784c297e8240a59329a2ba79dde36fdfbc803894be3158b12549d9b",
+  "licenses": {
+    "LICENSE.md": "8672a18c18ded3d723172d9af1b6b99fce4882b4518dfbb80c9a97da9abb7ccb"
+  }
+}

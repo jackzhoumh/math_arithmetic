@@ -1,0 +1,19 @@
+{
+  "name": "execa",
+  "version": "5.1.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/sindresorhus/execa.git",
+  "revision": "9216ec8035f55a3ddcbf07de8667f9d9d5c40c84",
+  "archiveSha256": "a42a980b8d3a00953c7d39ca663fe30563c774c1eb1c31976e3fd48cd8d27ba7",
+  "archiveUrl": "https://codeload.github.com/sindresorhus/execa/tar.gz/9216ec8035f55a3ddcbf07de8667f9d9d5c40c84",
+  "localArchive": "execa/source-5.1.1.tar.gz",
+  "licenses": {
+    "LICENSE": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  },
+  "npm": {
+    "execa@5.1.1": {
+      "license": "MIT",
+      "integrity": "sha512-8uSpZZocAZRBAPIEINJj3Lo9HyGitllczc27Eh5YYojjMFMn8yHMDMaUHE2Jqfq05D/wucwI4JGURyXt1vchyg=="
+    }
+  }
+}

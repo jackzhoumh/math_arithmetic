@@ -1,0 +1,20 @@
+{
+  "name": "@isaacs/nonrecursive-glob-match",
+  "version": "1.1.0",
+  "kind": "upstream",
+  "origin": "https://github.com/isaacs/nonrecursive-glob-match",
+  "revision": "0ac7bea32e2be9613ca4eab38bbf108ef8f6f9fe",
+  "archiveSha256": "4631384895117e903d1c0cbedec3fc98ee19e89642092b7c00f43d211fa48730",
+  "subdirectory": "",
+  "archiveUrl": "https://codeload.github.com/isaacs/nonrecursive-glob-match/tar.gz/0ac7bea32e2be9613ca4eab38bbf108ef8f6f9fe",
+  "localArchive": "isaacs-nonrecursive-glob-match/source-1.1.0.tar.gz",
+  "licenses": {
+    "LICENSE": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+  },
+  "npm": {
+    "@isaacs/nonrecursive-glob-match@1.1.0": {
+      "license": "BlueOak-1.0.0",
+      "integrity": "sha512-GPm/Dbvk5RLmhRnxXIa7nTpK0xtl4E0wj0MslsuNiJ1FIROU+2+9lgUC/dgF7Ey4QCWhfEsgxilMRMCdHPfDfw=="
+    }
+  }
+}

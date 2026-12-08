@@ -1,8 +1,17 @@
 # 发布文件和构建输出
-/math.html
 /dist/
 /out/
 /coverage/
+
+# Git 网页预览入口
+!/index.html
+
+# 第三方展开源码、发行件和预构建文件
+/third_party/*/src/
+/third_party/*/distfiles/
+/third_party/*/prebuilt/
+/third_party/*/generated/
+/third_party/**/*.whl
 
 # 本地依赖和缓存
 node_modules/

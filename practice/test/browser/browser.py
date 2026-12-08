@@ -166,7 +166,12 @@ def save(page, fresh=False):
 
 
 def setting_tab(page, label):
-    page.get_by_role("tab", name=label).click()
+    drawer = page.get_by_role("dialog", name="练习设置")
+    # The tab bar moves with the drawer wrapper during its opening animation.
+    settle_dialog(drawer.locator(".."))
+    tab = drawer.get_by_role("tab", name=label, exact=True)
+    tab.click()
+    expect(tab).to_have_attribute("aria-selected", "true")
 
 
 def change_scheme(page, pin, label, gain=None, loss=None):
@@ -449,7 +454,7 @@ def upgrade_points(browser, previous):
         first.locator("input").fill(str(value)); first.locator("input").press("Enter")
         scores(page, "1/10", "1/10")
         old = page.evaluate("k => localStorage.getItem(k)", KEY)
-        current[0] = (ROOT / "math.html").read_bytes()
+        current[0] = (ROOT / "index.html").read_bytes()
         page.reload(wait_until="networkidle")
         scores(page, "1/10", "1/10"); points(page, "0")
         assert page.evaluate("k => localStorage.getItem(k)", KEY) == old
@@ -1142,13 +1147,15 @@ def main():
         log_events_during_restore(browser, args.base)
         log_events_during_restore(browser, args.base, fail_local_write=True)
         print(args.browser, "first-grade points, cross-tab reset, settings draft, timings and bounded log history: OK", flush=True)
-        product, dist, legacy = [ROOT / name for name in ("math.html", "dist/math.html", "index.html")]
-        assert product.read_bytes() == dist.read_bytes() == legacy.read_bytes()
+        product, dist, named = [ROOT / name for name in ("index.html", "dist/index.html", "dist/math_arithmetic.html")]
+        assert product.read_bytes() == dist.read_bytes() == named.read_bytes()
         with tempfile.TemporaryDirectory(prefix="math-standalone-") as tmp:
             isolated = Path(tmp) / "offline.html"
-            shutil.copyfile(dist, isolated)
-            for label, url in [("root", product.as_uri()), ("dist", dist.as_uri()), ("legacy index", legacy.as_uri()),
-                               ("isolated renamed copy", isolated.as_uri()), ("LAN", args.base)]:
+            shutil.copyfile(named, isolated)
+            for label, url in [
+                ("root", product.as_uri()), ("dist", dist.as_uri()), ("project-named copy", named.as_uri()),
+                ("isolated renamed copy", isolated.as_uri()), ("LAN", args.base),
+            ]:
                 verify_entry(browser, url, pin)
                 print(args.browser, label, "grading, password, calculator, no secondary files: OK", flush=True)
         for name, w, h in [("iPhone 13", 320, 568), ("Pixel 5", 393, 830), ("iPad (gen 7)", 768, 1024)]:

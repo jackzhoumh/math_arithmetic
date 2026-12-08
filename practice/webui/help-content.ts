@@ -6,7 +6,7 @@ type Row = [key: string, title: string, tip: string, detail?: string];
 interface Chapter { key: string; title: string; rows: Row[] }
 const practice: Chapter[] = [
   { key: 'start', title: '快速入门与作答', rows: [
-    ['start','开始练习','选中答案栏填写结果，统一批改时点“检查答案”。','首次打开使用标准档，共 20 题。电脑可直接双击 math.html。手机可在同一 Wi-Fi 下打开电脑运行 python3 serve.py 后显示的局域网地址。'],
+    ['start','开始练习','选中答案栏填写结果，统一批改时点“检查答案”。','首次打开使用标准档，共 20 题。电脑可直接双击 index.html。手机可在同一 Wi-Fi 下打开电脑运行 python3 serve.py 后显示的局域网地址。'],
     ['help','查看帮助','打开使用帮助，按章节浏览或搜索控件名称。','鼠标悬停或触屏长按超过设定时间就会显示说明，默认 1.0 秒。可在“设置 → 显示与工具”调整两者共用的阈值。松手后仍可阅读，点空白或滚动即可收起。键盘可用 Tab 聚焦控件，用 Esc 收起说明。'],
     ['searchHelp','搜索帮助','输入功能名称、按键或关键词。点结果查看原文，回车打开第一条结果。'],
     ['contents','帮助目录','选择章节查看用法，手机使用章节下拉框。'],

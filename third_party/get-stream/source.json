@@ -1,0 +1,19 @@
+{
+  "name": "get-stream",
+  "version": "6.0.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/sindresorhus/get-stream.git",
+  "revision": "c17901233590aa49675a7fd0f42d70b9bed1c580",
+  "archiveSha256": "2cbff34e43f5b1523030d44d82ea8b9dd2a0037d1d29a19f6b435fa9d86b8e3e",
+  "archiveUrl": "https://codeload.github.com/sindresorhus/get-stream/tar.gz/c17901233590aa49675a7fd0f42d70b9bed1c580",
+  "localArchive": "get-stream/source-6.0.1.tar.gz",
+  "licenses": {
+    "LICENSE": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  },
+  "npm": {
+    "get-stream@6.0.1": {
+      "license": "MIT",
+      "integrity": "sha512-ts6Wi+2j3jQjqi70w5AlN8DFnkSwC+MqmxEzdEALB2qXZYV3X/b1CTfgPLGJNMeAWxdPfU8FO1ms3NUfaHCPYg=="
+    }
+  }
+}

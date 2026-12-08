@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/tour",
+  "version": "2.4.1",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/tour",
+  "revision": "cc41501097c6a137294620bcfce6136bc42edd5f",
+  "archiveSha256": "168d09afe911334e87141e3a1fd773f9ac451b20da3d853ff66d652e075195d5",
+  "archiveUrl": "https://codeload.github.com/react-component/tour/tar.gz/cc41501097c6a137294620bcfce6136bc42edd5f",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "rc-component-tour/react-component-tour-cc41501097c6a137294620bcfce6136bc42edd5f.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "8781f0ca192057330d7fbab763f8bcd3c8e671032f98e9cf1f8c82d6748e5654"
+  },
+  "npm": {
+    "@rc-component/tour@2.4.1": {
+      "license": "MIT",
+      "integrity": "sha512-E+4eLtT48an4wZaBHftLx277z4GHAyKn+XsfkEmSD2nFKk4lJdQBayYlsxwCpj4RAIbOx9BBikEI5Bf+K4LlCw=="
+    }
+  }
+}

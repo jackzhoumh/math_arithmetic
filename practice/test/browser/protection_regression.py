@@ -13,7 +13,7 @@ from browser import answer_of, first_use_password_flow, open_password_editor, sa
 from release_helpers import KEY, dom, install_practice_fixture, saved
 from preview_fixtures import KDOCS_COMMENT, PreviewHead, feishu_fixture, kdocs_fixture
 
-URL = "http://localhost:8243/math.html"
+URL = "http://localhost:8243/index.html"
 PASSWORD = "four-operations.settings-password.v1"
 BACKUP = "four-operations.backup.v1"
 AUDIT = """(() => {

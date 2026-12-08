@@ -1,0 +1,19 @@
+{
+  "name": "path-key",
+  "version": "3.1.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/sindresorhus/path-key.git",
+  "revision": "caea269db3a5eb0c09c793f4be5435312971d2fa",
+  "archiveSha256": "75a5c14d4d8847cf1bbb83a29a18807dbc95eb0754e6eed20f41c612bf7e2dca",
+  "archiveUrl": "https://codeload.github.com/sindresorhus/path-key/tar.gz/caea269db3a5eb0c09c793f4be5435312971d2fa",
+  "localArchive": "path-key/source-3.1.1.tar.gz",
+  "licenses": {
+    "LICENSE": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+  },
+  "npm": {
+    "path-key@3.1.1": {
+      "license": "MIT",
+      "integrity": "sha512-ojmeN0qd+y0jszEtoY48r0Peq5dwMEkIlCOu6Q5f41lfkswXuKtYrhgoTpLnyIcHm24Uhqx+5Tqm2InSwLhE6Q=="
+    }
+  }
+}

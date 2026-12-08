@@ -1,24 +1,36 @@
 """Serve the built exercise page to browsers on the same LAN."""
 import argparse
 import json
+import re
 import socket
 import subprocess
 from functools import partial
+from html import unescape
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from io import BytesIO
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-RELEASE = "math.html"
+RELEASE = "index.html"
+DIST_RELEASE = "dist/index.html"
 PUBLIC_FILES = {
     "/": RELEASE,
     "/index.html": RELEASE,
-    "/" + RELEASE: RELEASE,
-    "/dist/" + RELEASE: "dist/" + RELEASE,
+    "/dist/index.html": DIST_RELEASE,
+    "/dist/math_arithmetic.html": "dist/math_arithmetic.html",
+    "/math.html": RELEASE,
+    "/dist/math.html": DIST_RELEASE,
 }
 # Previously opened split-file pages may still request these resources.
-for asset in ("app.css", "app.js", "calculator/index.html", "THIRD-PARTY-NOTICES.txt"):
-    PUBLIC_FILES["/assets/" + asset] = "out/web/" + asset
+LEGACY_ASSETS = {
+    "/assets/app.js": ("text/javascript", "location.replace('/math.html');\n"),
+    "/assets/app.css": ("text/css", "/* Styles are embedded in index.html. */\n"),
+    "/assets/calculator/index.html": (
+        "text/html", '<!doctype html><meta charset="utf-8">'
+        '<a href="/math.html" target="_top">打开四则运算</a>',
+    ),
+}
 
 
 def lan_addresses():
@@ -43,11 +55,28 @@ class PracticeFiles(SimpleHTTPRequestHandler):
     def send_head(self):
         requested = unquote(urlsplit(self.path).path)
         target = PUBLIC_FILES.get(requested)
-        if target is None:
+        if target is not None:
+            self.path = "/" + target
+            return super().send_head()
+        asset = LEGACY_ASSETS.get(requested)
+        if requested == "/assets/THIRD-PARTY-NOTICES.txt":
+            try:
+                source = (Path(self.directory) / RELEASE).read_bytes().decode("utf-8")
+            except (OSError, UnicodeError):
+                source = ""
+            notices = re.search(r'<template id="[^"]+"><pre>(.*?)</pre></template>', source, re.DOTALL)
+            if notices:
+                asset = ("text/plain", unescape(notices[1]))
+        if asset is None:
             self.send_error(404)
             return None
-        self.path = "/" + target
-        return super().send_head()
+        media_type, text = asset
+        content = text.encode("utf-8")
+        self.send_response(200)
+        self.send_header("Content-Type", media_type + "; charset=utf-8")
+        self.send_header("Content-Length", str(len(content)))
+        self.end_headers()
+        return BytesIO(content)
 
 
 def main():

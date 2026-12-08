@@ -1,5 +1,5 @@
 /** XZ/CRC32 section reader for the two implementations of xz-decompress's context ABI. */
-type Decoder = typeof import('../../third_party/xz-decoder/decoder.generated.js');
+type Decoder = typeof import('./xz-abi.js');
 type Bytes = Uint8Array<ArrayBuffer>;
 declare const __XZ_WASM__: string;
 
@@ -65,7 +65,7 @@ async function selectDecoder(): Promise<Decoder> {
     return checked(instance.exports as unknown as Decoder);
   } catch {
     // This single known input also detects hosts exposing instantiate but rejecting compilation.
-    return checked(await import('../../third_party/xz-decoder/decoder.generated.js'));
+    return checked(await import('../../out/vendor-cache/generated/xz-decoder/decoder.generated.js'));
   }
 }
 

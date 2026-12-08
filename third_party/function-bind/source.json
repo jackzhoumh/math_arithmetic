@@ -1,0 +1,19 @@
+{
+  "name": "function-bind",
+  "version": "1.1.2",
+  "kind": "upstream",
+  "origin": "git+https://github.com/Raynos/function-bind.git",
+  "revision": "40197beb5f4cf89dd005f0b268256c1e4716ea81",
+  "archiveSha256": "d8fcd3b2d5292f1539d2d4f8e030be1e2e2fded06098af24e09645544443a9d1",
+  "archiveUrl": "https://codeload.github.com/Raynos/function-bind/tar.gz/40197beb5f4cf89dd005f0b268256c1e4716ea81",
+  "localArchive": "function-bind/source-1.1.2.tar.gz",
+  "licenses": {
+    "LICENSE": "773e131a7684726005a7e4688a80b4620033bc08499bc1404dd1a1eb3bca725e"
+  },
+  "npm": {
+    "function-bind@1.1.2": {
+      "license": "MIT",
+      "integrity": "sha512-7XHNxH7qX9xG5mIwxkhumTox/MIRNcOgDrxWsMt2pAr23WHp6MrRlN7FBSFpCpr+oVO0F744iUgR82nJMfG2SA=="
+    }
+  }
+}

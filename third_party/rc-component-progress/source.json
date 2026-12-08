@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/progress",
+  "version": "1.1.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/progress",
+  "revision": "8efdfd5b5fda84c5030f284c2c1ec2da0a1dd25e",
+  "archiveSha256": "b7e24dbb7d2cf74658742cb2c5a73d45c1e3fd73d48e31708f008bb67d410326",
+  "archiveUrl": "https://codeload.github.com/react-component/progress/tar.gz/8efdfd5b5fda84c5030f284c2c1ec2da0a1dd25e",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-progress/react-component-progress-8efdfd5b5fda84c5030f284c2c1ec2da0a1dd25e.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/progress@1.1.0": {
+      "license": "MIT",
+      "integrity": "sha512-4IjvlwckYBxp6kauIkjSGNNXKIpuU5PoBnAIME4fYoQABBt0HAzyM0Sz0EEnaJiifRu3wTOwE5GFy4hzJthBxA=="
+    }
+  }
+}

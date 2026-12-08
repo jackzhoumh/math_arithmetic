@@ -1,0 +1,19 @@
+{
+  "name": "validator",
+  "version": "13.15.35",
+  "kind": "upstream",
+  "origin": "git+https://github.com/validatorjs/validator.js.git",
+  "revision": "7a8079709cd4cb27b2a1846e6f6508d68c9d928f",
+  "archiveSha256": "a3b2685135d5c5de4dd725a084bcefb93b82940eb9d14a27ceabdd5ccfbecd78",
+  "archiveUrl": "https://codeload.github.com/validatorjs/validator.js/tar.gz/7a8079709cd4cb27b2a1846e6f6508d68c9d928f",
+  "localArchive": "validator/source-13.15.35.tar.gz",
+  "licenses": {
+    "LICENSE": "683b3c34623e01daad41cb2a3d0a93578c590f8d0206cbd8b0b579fb7def2603"
+  },
+  "npm": {
+    "validator@13.15.35": {
+      "license": "MIT",
+      "integrity": "sha512-TQ5pAGhd5whStmqWvYF4OjQROlmv9SMFVt37qoCBdqRffuuklWYQlCNnEs2ZaIBD1kZRNnikiZOS1eqgkar0iw=="
+    }
+  }
+}

@@ -6,6 +6,7 @@ import {fileURLToPath} from 'node:url';
 import {parse} from 'parse5';
 import lzma from 'lzma-native';
 import {readShellAnchor, shellOrder} from '../base/release-shell.ts';
+import {releaseFiles} from './publish.mjs';
 import {releaseShellDigests, sha} from './release.mjs';
 
 const attr = (node, key) => node.attrs.find(a => a.name === key)?.value;
@@ -60,7 +61,7 @@ async function verifiedText(block, row, name) {
   return utf8.decode(raw);
 }
 
-export async function verifyRelease(bytes, {manifestHash, rootId, noticesId} = {}) {
+export async function verifyRelease(bytes, {manifestHash, rootId, noticesId, webCrypto} = {}) {
   const html = utf8.decode(bytes);
   const nodes = [...elements(parse(html))];
   const anchor = one(nodes.filter(n => n.tagName === 'meta' && attr(n, 'name') === 'math-integrity'), '外壳摘要槽');
@@ -89,6 +90,7 @@ export async function verifyRelease(bytes, {manifestHash, rootId, noticesId} = {
   const blocks = scripts.filter(n => attr(n, 'type') === 'application/octet-stream');
   if (manifest.version !== 1 || manifest.codec !== 'xz-lzma2-6-crc32' || !Array.isArray(manifest.sections) ||
       blocks.length !== sectionNames.length || manifest.sections.length !== blocks.length) throw Error('资源清单格式无效');
+  if (webCrypto !== undefined && manifest.webCrypto !== webCrypto) throw Error('成品 Web Crypto 模式与构建配置不一致');
   const [, app, calculator] = await Promise.all(blocks.map((block, i) => verifiedText(block, manifest.sections[i], sectionNames[i])));
   const calcNodes = [...elements(parse(calculator))];
   const calcScript = inlineScript(calcNodes, '计算器脚本');
@@ -98,10 +100,9 @@ export async function verifyRelease(bytes, {manifestHash, rootId, noticesId} = {
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const files = ['../math.html', '../index.html', '../dist/math.html'];
-  const [main, ...copies] = await Promise.all(files.map(file => readFile(new URL(file, import.meta.url))));
-  if (copies.some(copy => !copy.equals(main))) throw Error('三个发布入口的文件内容不一致');
+  const [main, ...copies] = await Promise.all(releaseFiles.map(file => readFile(new URL('../' + file, import.meta.url))));
+  if (copies.some(copy => !copy.equals(main))) throw Error('发布入口的文件内容不一致');
   const digests = await verifyRelease(main);
   for (const shell of shellOrder) console.log(shell + ' SHA-512 ' + digests[shell]);
-  console.log('三个发布入口校验通过，整文件 SHA-512 ' + sha(main));
+  console.log(releaseFiles.length + ' 个发布入口校验通过，整文件 SHA-512 ' + sha(main));
 }

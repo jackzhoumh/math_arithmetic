@@ -1,0 +1,19 @@
+{
+  "name": "onetime",
+  "version": "5.1.2",
+  "kind": "upstream",
+  "origin": "git+https://github.com/sindresorhus/onetime.git",
+  "revision": "4fa3c9a40798476514fec36a1720dc85b897cc04",
+  "archiveSha256": "b03764ac733a791091fafd4d9f75174f44b7f027f3d354476f7506df07e5908f",
+  "archiveUrl": "https://codeload.github.com/sindresorhus/onetime/tar.gz/4fa3c9a40798476514fec36a1720dc85b897cc04",
+  "localArchive": "onetime/source-5.1.2.tar.gz",
+  "licenses": {
+    "LICENSE": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  },
+  "npm": {
+    "onetime@5.1.2": {
+      "license": "MIT",
+      "integrity": "sha512-kbpaSSGJTWdAY5KPVeMOKXSrPtr8C8C7wodJbcsd51jRnmD+GZu8Y0VoU6Dm5Z4vWr0Ig/1NKuWRKf7j5aaYSg=="
+    }
+  }
+}

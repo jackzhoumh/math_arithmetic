@@ -1,0 +1,19 @@
+{
+  "name": "string-template",
+  "version": "1.0.0",
+  "kind": "upstream",
+  "origin": "git://github.com/Matt-Esch/string-template.git",
+  "revision": "1a936280d4c9569035f9ac6a9808df564d413b30",
+  "archiveSha256": "1529a8332dbf7303346aeacb56550240fa05513bfd3be8017ea09974aa3bdbd2",
+  "archiveUrl": "https://codeload.github.com/Matt-Esch/string-template/tar.gz/1a936280d4c9569035f9ac6a9808df564d413b30",
+  "localArchive": "string-template/source-1.0.0.tar.gz",
+  "licenses": {
+    "LICENSE": "d00af6e8d7ada9dcb93756d371a887ed0dd3e0d94062b104ee824151377253a4"
+  },
+  "npm": {
+    "string-template@1.0.0": {
+      "license": "MIT",
+      "integrity": "sha512-SLqR3GBUXuoPP5MmYtD7ompvXiG87QjT6lzOszyXjTM86Uu7At7vNnt2xgyTLq5o9T4IxTYFyGxcULqpsmsfdg=="
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "mathjs",
+  "version": "13.2.3",
+  "kind": "upstream",
+  "origin": "https://github.com/josdejong/mathjs",
+  "revision": "v13.2.3",
+  "localArchive": "mathjs/mathjs-13.2.3.tar.gz",
+  "archiveUrl": "https://codeload.github.com/josdejong/mathjs/tar.gz/refs/tags/v13.2.3",
+  "archiveSha256": "e80418b0dc1ebcae0483422834ed03b3cbf277ebba3556c58201b85bf25146dd",
+  "licenses": {
+    "LICENSE": "3b0f65a9308588e12b619b2f05c788b4a5f41220006ce563b826b0feb489fd26",
+    "NOTICE": "8a044664f5a08a4c05cc10a9ef4ddb0d4029775ea2bd09b83af820c618aec852"
+  },
+  "browserDistribution": {
+    "url": "https://registry.npmjs.org/mathjs/-/mathjs-13.2.3.tgz",
+    "integrity": "sha512-I67Op0JU7gGykFK64bJexkSAmX498x0oybxfVXn1rroEMZTmfxppORhnk8mEUnPrbTfabDKCqvm18vJKMk2UJQ==",
+    "path": "lib/browser/math.js",
+    "sha256": "36d0ee2f33c9251b20d098b4e0a3cbb70f12f50fab56c71e80ffc65bccaa75a6",
+    "upstreamLockSha256": "97eb73e3d676680b07c9783711720bc95905e9ce42167a60a9771bc057d43cf2"
+  },
+  "runtimeSources": {
+    "@babel/runtime@7.26.0": "mathjs/bundled-babel-runtime-7.26.0.source.json",
+    "complex.js@2.4.2": "complex.js/source.json",
+    "decimal.js@10.4.3": "decimal.js/source.json",
+    "escape-latex@1.2.0": "escape-latex/source.json",
+    "fraction.js@4.3.7": "fraction.js/source.json",
+    "javascript-natural-sort@0.7.1": "javascript-natural-sort/source.json",
+    "regenerator-runtime@0.14.1": "regenerator-runtime/source.json",
+    "seedrandom@3.0.5": "seedrandom/source.json",
+    "tiny-emitter@2.1.0": "tiny-emitter/source.json",
+    "typed-function@4.2.1": "typed-function/source.json"
+  }
+}

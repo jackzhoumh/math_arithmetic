@@ -51,7 +51,7 @@ async function releaseFixture(id) {
     programs.map(program => "'sha256-" + sha(program, 'sha256', 'base64') + "'").join(' ') + '">';
   const calculator = '<html><head>' + policyFor([calc]) + '</head><body><script>' + calc + '</script></body></html>';
   const parts = await Promise.all(['.' + id + '{}', app, calculator].map(section));
-  const manifest = JSON.stringify({version: 1, codec: 'xz-lzma2-6-crc32', sections: parts.map(p => p.info)});
+  const manifest = JSON.stringify({version: 1, webCrypto: true, codec: 'xz-lzma2-6-crc32', sections: parts.map(p => p.info)});
   const source = draft.replace(policy, () => policyFor([loader, app, calc])).replace('<body></body>', () =>
     '<body><div id="' + id + '"></div><script type="application/json">' + manifest + '</script>' +
     parts.map(p => '<script type="application/octet-stream">' + p.data + '</script>').join('') +
@@ -75,6 +75,8 @@ test('release rotation refreshes each named slot and rejects one stale slot on t
   }
   await assert.rejects(verifyRelease(Buffer.from(current.html), {manifestHash: old.manifestHash}), /资源清单与本次编译/);
   await assert.rejects(verifyRelease(Buffer.from(current.html), {rootId: 'old-private-id'}), /本版练习挂载节点/);
+  await assert.doesNotReject(verifyRelease(Buffer.from(current.html), {webCrypto: true}));
+  await assert.rejects(verifyRelease(Buffer.from(current.html), {webCrypto: false}), /Web Crypto 模式/);
 });
 
 test('a valid shell cannot publish a CSP for an old loader or an inconsistent resource', async () => {

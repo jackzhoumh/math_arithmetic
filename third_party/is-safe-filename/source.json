@@ -1,0 +1,19 @@
+{
+  "name": "is-safe-filename",
+  "version": "0.1.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/sindresorhus/is-safe-filename.git",
+  "revision": "fd3603768a6bcae949f9e1df102abdd05bd4bdfe",
+  "archiveSha256": "55938275f871e3fa240bcd26b1951e2aed552636f08255d2d2236c2152cf2f8d",
+  "archiveUrl": "https://codeload.github.com/sindresorhus/is-safe-filename/tar.gz/fd3603768a6bcae949f9e1df102abdd05bd4bdfe",
+  "localArchive": "is-safe-filename/source-0.1.1.tar.gz",
+  "licenses": {
+    "LICENSE": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  },
+  "npm": {
+    "is-safe-filename@0.1.1": {
+      "license": "MIT",
+      "integrity": "sha512-4SrR7AdnY11LHfDKTZY1u6Ga3RuxZdl3YKWWShO5iyuG5h8QS4GD2tOb04peBJ5I7pXbR+CGBNEhTcwK+FzN3g=="
+    }
+  }
+}

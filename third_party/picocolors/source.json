@@ -1,0 +1,19 @@
+{
+  "name": "picocolors",
+  "version": "1.1.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/alexeyraspopov/picocolors.git",
+  "revision": "6f0a4638348ed20633d623ee973f9c9a96f65104",
+  "archiveSha256": "87646ed7f9b372d94da80ec298ef4ec6fc0c2a56bb60e0b325a9705037408c7c",
+  "archiveUrl": "https://codeload.github.com/alexeyraspopov/picocolors/tar.gz/6f0a4638348ed20633d623ee973f9c9a96f65104",
+  "localArchive": "picocolors/source-1.1.1.tar.gz",
+  "licenses": {
+    "LICENSE": "6582629e2979466878f6014313dcc2f3756c9616148682227ce3063dde310750"
+  },
+  "npm": {
+    "picocolors@1.1.1": {
+      "license": "ISC",
+      "integrity": "sha512-xceH2snhtb5M9liqDsmEw56le376mTZkEX/jEb/RxNFyegNul7eNslCXP9FDj/Lcu0X8KEyMceP2ntpaHrDEVA=="
+    }
+  }
+}

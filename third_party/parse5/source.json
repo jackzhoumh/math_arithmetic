@@ -1,0 +1,39 @@
+{
+  "name": "parse5",
+  "version": "7.3.0",
+  "kind": "upstream",
+  "origin": "git://github.com/inikulin/parse5.git",
+  "revision": "d34155ca54783a382f6b5ecc1803c770553c19e6",
+  "archiveSha256": "a5056ba9f06675d4c0a681d4e3971d2ecea0a7cb21cfeba1721fb04a3e548695",
+  "archiveUrl": "https://codeload.github.com/inikulin/parse5/tar.gz/d34155ca54783a382f6b5ecc1803c770553c19e6",
+  "submodules": [
+    "submodule.html5lib-tests-fork.path test/data/html5lib-tests-fork",
+    "submodule.html5lib-tests.path test/data/html5lib-tests"
+  ],
+  "submoduleSources": {
+    "test/data/html5lib-tests": {
+      "url": "https://github.com/html5lib/html5lib-tests.git",
+      "revision": "a9f44960a9fedf265093d22b2aa3c7ca123727b9",
+      "archiveUrl": "https://codeload.github.com/html5lib/html5lib-tests/tar.gz/a9f44960a9fedf265093d22b2aa3c7ca123727b9",
+      "sha256": "994861f2d480a81f5a9a8cc76e180754aa9c0d61107b47618966da526f1b148d",
+      "localArchive": "parse5/submodule-test-data-html5lib-tests-a9f44960a9fedf265093d22b2aa3c7ca123727b9.tar.gz"
+    },
+    "test/data/html5lib-tests-fork": {
+      "url": "https://github.com/HTMLParseErrorWG/html5lib-tests",
+      "revision": "11c3216c8ec790dbda1494a84f580e0ea41d55a1",
+      "archiveUrl": "https://codeload.github.com/HTMLParseErrorWG/html5lib-tests/tar.gz/11c3216c8ec790dbda1494a84f580e0ea41d55a1",
+      "sha256": "ce058f691ab32b8e448c016f81d0732bbcaceef52954a5399efd505256f590e0",
+      "localArchive": "parse5/submodule-test-data-html5lib-tests-fork-11c3216c8ec790dbda1494a84f580e0ea41d55a1.tar.gz"
+    }
+  },
+  "localArchive": "parse5/source-7.3.0.tar.gz",
+  "licenses": {
+    "LICENSE": "8c535800331e1e4439835555b3f9edc7fe9dee2fab0d8bbbd5a982e8b8343d4d"
+  },
+  "npm": {
+    "parse5@7.3.0": {
+      "license": "MIT",
+      "integrity": "sha512-IInvU7fabl34qmi9gY8XOVxhYyMyuH2xUNpb2q8/Y+7552KlejkRvqvD19nMoUW/uQGGbqNpA6Tufu5FL5BZgw=="
+    }
+  }
+}

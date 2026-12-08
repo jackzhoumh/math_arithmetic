@@ -1,0 +1,20 @@
+{
+  "name": "regenerator-runtime",
+  "version": "0.14.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/facebook/regenerator.git#main",
+  "npm": {
+    "regenerator-runtime@0.14.1": {
+      "license": "MIT",
+      "integrity": "sha512-dYnhHh0nJoMfnkZs6GmmhFknAGRrLznOu5nc9ML+EJxGvrx6H7teuevqVqCuPcPK//3eDrrjQhehXVx9cnkGdw=="
+    }
+  },
+  "revision": "6be1e6295ce1577142c44863175d5180d91f8f00",
+  "revisionEvidence": "publisher gitHead",
+  "localArchive": "regenerator-runtime/regenerator-6be1e6295ce1577142c44863175d5180d91f8f00.tar.gz",
+  "archiveUrl": "https://codeload.github.com/facebook/regenerator/tar.gz/6be1e6295ce1577142c44863175d5180d91f8f00",
+  "archiveSha256": "3beef0d75170087008a6b2fabbc3bd19ed98cbc448603c36c4ec2052d286aefa",
+  "licenses": {
+    "LICENSE": "51887a3d47051ac2fce1210562e5b9fe0830a8a8fabeb272c2d586eeb18a05fd"
+  }
+}

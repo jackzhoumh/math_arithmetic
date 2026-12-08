@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/input",
+  "version": "1.4.2",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/input",
+  "revision": "655b47cbb859e084d1afeb69bab80cfb1f6cd186",
+  "archiveSha256": "2988f9ce08afb1b8a26d9108d72c813afc119f5c0ff1833b32d59451b3c05fbd",
+  "archiveUrl": "https://codeload.github.com/react-component/input/tar.gz/655b47cbb859e084d1afeb69bab80cfb1f6cd186",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-input/react-component-input-655b47cbb859e084d1afeb69bab80cfb1f6cd186.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/input@1.4.2": {
+      "license": "MIT",
+      "integrity": "sha512-aB6sGF9uWqSi+C9us/Fk5KG5dOiQbA+5xqGHIO7bDF/FuwZjOa3/P1Xyk255dRnzEJS3qYXa/LJV8ARvgJmNHw=="
+    }
+  }
+}

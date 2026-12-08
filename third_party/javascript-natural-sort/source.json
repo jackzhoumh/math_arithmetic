@@ -1,0 +1,14 @@
+{
+  "name": "javascript-natural-sort",
+  "version": "0.7.1",
+  "kind": "published-distribution",
+  "origin": "https://github.com/Bill4Time/javascript-natural-sort.git",
+  "sourceIssue": "The publisher does not attest an available matching source snapshot.",
+  "npm": {
+    "javascript-natural-sort@0.7.1": {
+      "license": "MIT",
+      "integrity": "sha512-nO6jcEfZWQXDhOiBtG2KvKyEptz7RVbpGP4vTD2hLBdmNQSsCiicO2Ioinv6UI4y9ukqnBpy+XZ9H6uLNgJTlw=="
+    }
+  },
+  "licenses": {}
+}

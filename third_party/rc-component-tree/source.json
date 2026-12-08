@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/tree",
+  "version": "1.5.3",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/tree",
+  "revision": "b31625a1c219c980056d473fe189dfa4334c2712",
+  "archiveSha256": "baeed3fd050c90af164a1d78ab214ccd5de512ddbf2cb004751d1f6c9f7caad0",
+  "archiveUrl": "https://codeload.github.com/react-component/tree/tar.gz/b31625a1c219c980056d473fe189dfa4334c2712",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-tree/react-component-tree-b31625a1c219c980056d473fe189dfa4334c2712.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/tree@1.5.3": {
+      "license": "MIT",
+      "integrity": "sha512-Uk4AFu3FQg+WfeFa+KtfQtuQmgV6Wc+ZQdeJeOpsJyu65bcGAp43PiHlx9xhW06BS+OUyzUc0pvwM9PqFZvB+Q=="
+    }
+  }
+}

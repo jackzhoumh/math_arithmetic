@@ -1,0 +1,20 @@
+{
+  "name": "tiny-emitter",
+  "version": "2.1.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/scottcorgan/tiny-emitter.git",
+  "npm": {
+    "tiny-emitter@2.1.0": {
+      "license": "MIT",
+      "integrity": "sha512-NB6Dk1A9xgQPMoGqC5CVXn123gWyte215ONT5Pp5a0yt4nlEoO1ZWeCwpncaekPHXO60i47ihFnZPiRPjRMq4Q=="
+    }
+  },
+  "revision": "a6026cc94da5d2d164104dd30586eee6bb4fb29c",
+  "revisionEvidence": "publisher gitHead",
+  "localArchive": "tiny-emitter/tiny-emitter-a6026cc94da5d2d164104dd30586eee6bb4fb29c.tar.gz",
+  "archiveUrl": "https://codeload.github.com/scottcorgan/tiny-emitter/tar.gz/a6026cc94da5d2d164104dd30586eee6bb4fb29c",
+  "archiveSha256": "17c344f3d642770ddc6c4ab4eddc74e6fd0b7ac2a2e80bdfdf879d37d4ae3803",
+  "licenses": {
+    "LICENSE": "aada4c7da6a5be46beadf9d4f40d7dba9e222e57180d46289b2bb9112e65daae"
+  }
+}

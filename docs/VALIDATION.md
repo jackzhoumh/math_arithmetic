@@ -1,6 +1,89 @@
 # 四则运算交付验收
 
-2026-12-04，Linux。根目录与 `dist/` 的发布文件来自同一次构建。根目录 `index.html` 在原地址打开同一内容。[根目录成品](../math.html) · [发布副本](../dist/math.html) · [兼容入口](../index.html)
+## 2026-12-07 GitHub Pages 与 GitLab Pages
+
+在 Linux x64、Node.js 22.23.1 和 npm 10.9.8 上，从缺少发布清单和依赖缓存的隔离检出执行 Pages 准备。标准构建使用 215 个锁定输入，生成的首页与工作区现有成品逐字节一致。每份为 **742,550 字节**，整文件 SHA-512 为 `9f59c53c17f099e653c73355af577b6cf6ae75023c9830452c410e6395b7851ebee90c3e442d8ae5984dedefa62deda12c4010dcf031010cc59a3ca47e00841a`。[首发清单](../deploy/pages/manifest.json)
+
+在另一次干净检出中，只提供 Git 和 Node.js 就复用了登记成品，输出目录仅有 `index.html`。用 `core.autocrlf=true` 另行检出首页，字节仍一致。通过离线包从空 npm 安装准备校验工具后重新登记，生成同一清单。模拟缺少离线包的回退构建，任务返回失败，先前准备的 HTML 保持原样。[发布准备回归](../tools/pages/release.test.mjs)
+
+`npm run check`、57 项单测和 `npm run verify:release` 均通过。两份流水线配置通过各自的 YAML schema 校验，发布前检查在本地模拟中接受远端默认分支的最新提交，并拒绝过时提交与原默认分支的任务。[GitHub 工作流](../.github/workflows/pages.yml) · [GitLab 流水线](../.gitlab-ci.yml)
+
+复用和重建页从回环 HTTP 项目子路径与显式 `index.html` 下载时返回相同字节。Chromium 159.0.8154.6 和 WebKit 27.2 均完成两份页面的作答、批改、刷新恢复、帮助、密码和科学计算器回归，未请求其他 HTTP 资源。Chromium 另通过根目录、两个 `dist/` 副本、空目录独立副本和局域网服务入口回归。局域网服务的六个正式及兼容 URL 返回相同字节。[浏览器回归](../practice/test/browser/browser.py)
+
+两站的 HTTPS 地址、部署提交和线上回归结果在远端 Pages 首发时记录。[启用与回退](../README.md#静态站点托管)
+
+## 2026-12-07 第三方目录迁移与 Binaryen 133
+
+在 Linux x64、Node.js 22.23.1、npm 10.9.8 和 CPython 3.12.3 上验收。工作区含 226 份源码归档，共 355,247,430 字节。最大的是 `@vercel/blob@2.9.0` 的源码包（90,341,663 字节）。工作区及 Git 索引均低于 90 MiB 的单包门槛。`vendor:verify` 核对 258 个 npm 包、Math.js 发行件的 10 个内嵌依赖，以及 459 个归档、补丁和许可文件。安装树里的 `@babel/runtime` 和 `is-buffer` 分别统一为 7.29.16 和 2.0.5。[第三方清单](../third_party/manifest.json)
+
+| 场景 | 实测结果 |
+| --- | --- |
+| 空缓存联网首构 | 从锁定地址取得 215 个输入（含 Binaryen 133），从工程归档取得 Calc。安装 214 个 npm 包，生成默认单文件成品。首构 67.96 秒。 |
+| 断网离线首构 | 在带中文和空格的路径使用外置离线包。临时安装锁使用相对发行件路径。离线包补齐 Calc 源码并安装 Python wheel，默认成品与联网版本逐字节一致。准备及构建用时 17 秒。 |
+| 断网复用旧离线包 | 旧包单独使用时报告缺少 Binaryen 133。补齐该工具后，默认联网入口在断网容器尝试下载，再从旧包取得 214 个 npm 发行件，生成相同成品。构建用时 7 秒。 |
+| 断网缓存复用 | 仅使用已准备的缓存，2 秒生成软件密码学版。另行损坏 Calc 源码缓存后，以已校验归档重新展开，默认成品摘要一致。 |
+
+Linux x64 离线包包含 218 个锁定输入（含 Calc 和浏览器 wheel），共 209,592,658 字节，SHA-256 为 `9f00c057c0d8a716d3d9689c6864ebfcebea271d030604dbb9314bf790911cb3`。Linux x64 实际生成的 XZ JavaScript 解码器 SHA-256 为 `aba57bca4a6f83056e43d1cc6cbd539082a5bb765dc1b2d025b7086c108c121d`。Windows x64 及 macOS x64、arm64 核对了官方发行件摘要，端到端构建实测在 Linux x64。[离线包](../out/vendor-inputs.tar.gz) · [Binaryen 来源记录](../third_party/binaryen/source.json) · [解码器收据](../third_party/xz-decompress/decoder.json)
+
+类型检查及 48 项单测通过，覆盖缺件、下载回退、摘要错误、达到 90 MiB 的主归档和子模块、重复版本及过期安装树。两种 Web Crypto 模式各自的三个发布副本逐字节一致，均通过独立成品校验。当前工作区同步默认版。[发布核验](../build/verify-release.mjs)
+
+Chromium 159.0.8154.6 与 WebKit 27.2 通过 XZ 纯 JavaScript 回退、计算器延迟解压、资源完整性检查，以及旧版、默认版和软件密码学版在飞书及金山采样外壳下的同址换版回放。两种引擎均验证了旧摘要拒绝及作答、密码和积分恢复。隔离目录完成预览诊断附件生成。[成品保护回归](../practice/test/browser/protection_regression.py)
+
+两个浏览器均通过完整界面回归，从根目录、两个发布副本、空目录中的改名副本及局域网入口完成作答、批改、密码和计算器验收。局域网六个正式及兼容 HTML 地址的响应与默认成品逐字节一致。旧版和本版均在 WebKit 复现窄屏设置抽屉动效期间的测试点击超时。测试等待抽屉停止移动并检查选中状态后，两版的字号回归均通过。[浏览器回归](../practice/test/browser/browser.py)
+
+| 构建 | 每份成品字节数 | 整文件 SHA-512 |
+| --- | ---: | --- |
+| 默认 Web Crypto 版 | 742,550 | `9f59c53c17f099e653c73355af577b6cf6ae75023c9830452c410e6395b7851ebee90c3e442d8ae5984dedefa62deda12c4010dcf031010cc59a3ca47e00841a` |
+| 软件密码学版 | 742,502 | `1d4983e87617dd2d7f2fae1ebb432e8a49335501bbafafc72117f02006808cb9b2bb75ad39ae4eeeee90a230cb860e6390d73b58ae64de82533eab10f5167d9d` |
+
+## 2026-12-07 项目同名发布副本
+
+`npm run build` 同步生成根目录 `index.html`、`dist/index.html` 和 `dist/math_arithmetic.html`。两种 Web Crypto 构建均通过 `npm run verify:release`，每种构建的三份成品逐字节一致。当前同步默认版，每份 742,586 字节。软件密码学版每份 742,538 字节。整文件 SHA-512 与双入口发布的对应版本相同。[项目同名副本](../dist/math_arithmetic.html) · [成品摘要](#2026-12-07-双入口发布)
+
+类型检查、43 项单测和新增副本首次发布的回滚复验通过。Edge 158 从根目录、两个发布副本、空目录中的独立同名副本和局域网 `/dist/math_arithmetic.html` 完成作答、批改、密码及计算器回归。三个成品地址和原有兼容地址的响应均与成品逐字节一致。[发布入口回归](../practice/test/browser/browser.py)
+
+## 2026-12-07 双入口发布
+
+`npm run build` 同步根目录 `index.html` 和 `dist/index.html`。已从上一版产物布局完成迁移，旧文件名和 `out/web/` 下原分拆页面文件都已清理。临时目录复验了迁移、失败回滚和重复发布。[兼容入口](../index.html) · [发布副本](../dist/index.html)
+
+| 构建 | 每份成品字节数 | 整文件 SHA-512 |
+| --- | ---: | --- |
+| 默认 Web Crypto 版 | 742,586 | `7b0f838d61d123304cb629a35df4b02a5bf1e5bab45dae79f353f97c9b9ed496a518a0b13bf38d986aa26e81ef4d560bd43fd08adeddc4003e2933f78e21c0d8` |
+| 软件密码学版 | 742,538 | `2a3c2433d5bde83b774e376c6e9f765e2c155574b4dbe39522d0430619d6908c9be1606dfd45217008abd2d99c314c811d0224a70a16f7384d6ca94c8263c62b` |
+
+两种构建均在离线依赖模式下完成。`npm run verify:release` 核对了各自的两份成品、三个外壳摘要及内嵌资源，工程当前同步默认版。类型检查、43 项单测和预览诊断附件生成通过。[发布核验](../build/verify-release.mjs)
+
+局域网服务在回环地址上实测 `/`、`/index.html`、`/dist/index.html`、`/math.html` 和 `/dist/math.html`，五个响应均与成品逐字节一致。旧 `/assets/` 四个地址通过 GET 与 HEAD 检查，许可正文与原发布文件逐字节一致。[局域网服务](../tools/serve.py)
+
+Edge 158 在根目录、发布目录、空目录中的离线副本和局域网入口完成作答、批改、密码及计算器回归。按原 `index.html` 文件地址换版后，已填答案与认证记录正常恢复，帮助搜索能找到新文件名。飞书和金山的浏览器回放覆盖改名前版本、新默认版和新软件密码学版，三版同址更新及旧摘要拒绝通过。[发布入口回归](../practice/test/browser/browser.py) · [连续换版回归](../practice/test/browser/protection_regression.py)
+
+## 2026-12-07 外部依赖归档与首次构建
+
+验收使用 Linux x64、Node.js 22.23.1、npm 10.9.8 与 CPython 3.12.3。联网首构使用独立临时检出、空依赖目录和空项目缓存。离线首构和重复构建使用 Docker `--network none`。以下为本次实测。[首次构建说明](../README.md#首次构建与离线包)
+
+| 场景 | 结果 |
+| --- | --- |
+| 空缓存联网首构 | 取得 217 个锁定输入，离线安装 218 个 npm 包，48.93 秒 |
+| 外置离线包首构 | 从包中导入同一批发布输入，6.79 秒。成品与联网首构逐字节相同 |
+| 断网复用缓存 | 移除离线包配置后生成软件密码学版，1.90 秒 |
+| 同目录并发构建 | 两次发布均成功，三个入口及成品清单复核通过 |
+
+`npm run vendor:verify` 核对了 260 个 npm 锁定项、Calc 内嵌 Math.js 的 10 个运行时依赖，以及 460 个归档、补丁和许可文件。其中 225 份源码包共 360,174,589 字节。`@rc-component/dialog@1.10.0`、`@rc-component/steps@1.2.5`、`@types/validator@13.15.11` 和 `javascript-natural-sort@0.7.1` 按锁定发行件登记，来源文件列出了各自的源码缺项。候选提交清单中的展开源码、安装包、预构建工具和中间缓存条目为零，根目录 `index.html` 按发布例外检查。[第三方清单](../third_party/manifest.json) · [Git 忽略规则](../.gitignore)
+
+Linux x64 离线包含 219 个锁定输入，共 149,624,845 字节，SHA-256 为 `0c214fb2a093a6aedd27fe0328fcb0f3ad8fdc57dcad0054292597289ccc3353`。CPython 3.12 隔离环境断网安装 Playwright 1.65.3 和 greenlet 3.5.5，`pip check` 通过。[离线包](../out/vendor-inputs.tar.gz)
+
+类型检查、43 项测试、两种 Web Crypto 构建的发布核验和预览诊断附件生成通过。依赖测试覆盖归档缺件、摘要错误、重复成员和中断后的锁恢复。Edge 158 通过练习全流程、五种入口及完整性回归。Playwright WebKit 27.2 通过原版和本次两种密码学版本在飞书、金山外壳下的同址换版回放。macOS 与 Windows 已登记对应平台发行件，本次仅用 Linux x64 完成端到端验收。
+
+| 成品 | 字节数 | SHA-512 |
+| --- | ---: | --- |
+| 默认 Web Crypto 版 | 742,586 | `dad668f6ffc4cad80c8acf0cd632df78a21a57b86b510b9f3654046dadc74c1b68db92a3e9b518ad7ca549eba6f394dc74c67a5e5155278a0227309ebff6b5c3` |
+| 软件密码学版 | 742,474 | `8ba2e6552eccee2c5fb0a435e9fdd4788c7b6bbd4b64e6bcd9fcfa889390de2d57b0630e6c616ee83d95e4c212e6ed8f3988eabdb9def508d12d77a6e36ca57c` |
+
+该次验收后，工程的三个旧入口已同步当时的默认版。
+
+## 2026-12-04 发布成品
+
+该次 Linux 构建同步根目录、`dist/` 和兼容入口。下表保存当时的发布指纹。
 
 | 构建 | 字节数 | 整文件 SHA-512 |
 | --- | ---: | --- |
@@ -179,7 +262,7 @@ Chromium 和 WebKit 按实测 CSP 和权限脚本重放飞书网页预览，均�
 | 真机采样页 | `71e03b6b50a5691714141bf10d8d7154a65acb5ae6df7f03aa60328b1e3282b51a3664fb69c81d1fa837a7b4e2144df2ad1e4185691ce937c6b04b30dc4da668` | `f719400da4e2910da1ef38e6c2733c5c737ff76a09fa003c3d31d6bd3583ef60fb04146976928c697089c82963b967749b60d89e7552a6f944048b2dab0f9e7b` |
 | 金山双基线版本的正式页面 | `1980c7ebbb464f2a451961ab54a0f751d78dd37248581a9d20ebe4c31b847ad53befe836d7c562d6bf8b5e254e866cba315369b9a590f471728ad3c74d783943` | `4fe286a263d07abb946d5029ce9cb47ee32ce410357c61cd15161c6c749142b29897e18c556f415aeab05a3fea7c9c3aff87a7e2aa6d12d5321d496519640470` |
 
-Linux、Node.js 22.23.1，类型检查及 26 项测试通过。三份正式入口逐字节相同。显式启用 Web Crypto 与默认构建的成品逐字节相同，同时指定相反编译参数在发布前被拒绝。独立 Python lzma 解压正式版和软件密码后端版的全部资源，压缩／原始长度和 SHA-512 均与清单相符。固定 Binaryen 110 重编纯 JS 解码器，生成文件 SHA-256 与归档收据一致。[解码器来源](../third_party/xz-decoder/source.json)
+Linux、Node.js 22.23.1，类型检查及 26 项测试通过。三份正式入口逐字节相同。显式启用 Web Crypto 与默认构建的成品逐字节相同，同时指定相反编译参数在发布前被拒绝。独立 Python lzma 解压正式版和软件密码后端版的全部资源，压缩／原始长度和 SHA-512 均与清单相符。当时使用 Binaryen 修订 `590f63782b9ee6307a2bc0e21917001a66ba16ba` 重编纯 JS 解码器，生成文件 SHA-256 为 `766c39d60f3efdc5dbd37ea1e69d33d70f57362a2b13704c92464f0590593324`。[现行解码器收据](../third_party/xz-decompress/decoder.json)
 
 WebKit 27.2 和 Edge 157.0.4341.60 在正式成品回归中验证原版、已登记金山外壳及六种应拒绝的改写。命中金山外壳即显示常驻、可供屏幕阅读器播报的黄色警告，同时每次加载发出一条控制台警告；原版零预览警告。两端在模拟金山时，已完成作答、批改、设密、刷新恢复与首次打开科学计算器。仅去掉 CSP、改变注释空格、额外注释、修改根属性、增加脚本或对调摘要均在本应用读写存储和尝试 XZ 解码前停止。WASM 接口存在但实际拒绝编译时每页只尝试一次，缺少 WASM 接口时内嵌 JavaScript 后端也可进入练习。[成品保护回归](../practice/test/browser/protection_regression.py) · [数据损坏与输出边界](../components/compression/xz.test.ts)
 
@@ -283,5 +366,5 @@ WebKit 27.2 和 Edge 157.0.4341.60 在正式成品回归中验证原版、已登
 | 检查项 | 实测结果 |
 | --- | --- |
 | Git 忽略规则 | 临时仓库通过 27 个样例路径的检查。发布文件、构建输出、依赖、缓存和临时文件均匹配忽略规则。HTML 母版、锁文件、预览采样、归档解码器和开发文档均纳入源码快照。 |
-| 干净检出构建 | 用 Node.js 22.23.1 在源码快照中执行 `npm ci`、`npm run build` 和 `npm run verify:release`。三份 HTML 各为 742,577 字节，整文件 SHA-512 与本页首表中的默认 Web Crypto 版一致。构建后的 Git 检查未发现新增的可见文件。 |
+| 干净检出构建 | 用 Node.js 22.23.1 在源码快照中执行 `npm ci`、`npm run build` 和 `npm run verify:release`。三份 HTML 各为 742,577 字节，整文件 SHA-512 与 [2026-12-04 发布成品](#2026-12-04-发布成品)中的默认 Web Crypto 版一致。构建后的 Git 检查未发现新增的可见文件。 |
 | 改名后复查 | 从 `math_arithmetic/` 运行 `npm run verify:release`，现有三份 HTML 的 SHA-512 与改名前一致。130 个文档本地链接目标和两个根目录文档符号链接均可解析。 |

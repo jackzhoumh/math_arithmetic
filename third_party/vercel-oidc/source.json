@@ -1,0 +1,37 @@
+{
+  "name": "@vercel/oidc",
+  "version": "3.8.10",
+  "kind": "project-pinned-source",
+  "origin": "https://github.com/vercel/vercel",
+  "revision": "c628be7835e03a965b93e9cf9e2bd5ac2acbf5eb",
+  "publisherCommitVerified": false,
+  "upstreamPackageVersion": "3.8.5",
+  "distIntegrity": "sha512-sPw1kIfQEA6/2dB+zlAJHnhhNBRJ8t/t4HfFvKO+g0EPBA7NbCKyGovuhgAV6Mnl865ka7HqCEguIy596czdAw==",
+  "localArchive": "vercel-oidc/upstream-c628be7835e0.tar.gz",
+  "archiveSubdirectory": "packages/oidc",
+  "archiveSha256": "5a3ca2c174b62f02c889ffa152621d63824ae6f47b6b25be1e268309fd62ad66",
+  "versionEvidence": "The original publisher commit is unknown. The recorded GitHub revision is the reproducible source base. The unchanged 3.8.5 implementation is compiled with the release version used by the upstream version.ts generator. All 42 emitted files must match the locked release. [GitHub package source](https://github.com/vercel/vercel/tree/c628be7835e03a965b93e9cf9e2bd5ac2acbf5eb/packages/oidc)",
+  "vercelRelease": {
+    "sourceArchive": "upstream-c628be7835e0.tar.gz",
+    "archiveSha256": "5a3ca2c174b62f02c889ffa152621d63824ae6f47b6b25be1e268309fd62ad66",
+    "dependencies": {
+      "@vercel/style-guide": "4.0.2",
+      "jose": "5.10.0",
+      "@vercel/cli-config": "0.3.1",
+      "@vercel/cli-exec": "1.0.1",
+      "@types/node": "26.6.6"
+    },
+    "uncompressedSha256": "71319c3ea9206059f9b97a447720e5b24cb786856721c5b68f71386db1ac4a3c"
+  },
+  "originalTarSha256": "71319c3ea9206059f9b97a447720e5b24cb786856721c5b68f71386db1ac4a3c",
+  "licenses": {
+    "LICENSE": "b070d77bfb2c52a1dd6996de0ce5f64c49a0ca55c889b163a963ddf5cb001ee2",
+    "publisher-license.txt": "b070d77bfb2c52a1dd6996de0ce5f64c49a0ca55c889b163a963ddf5cb001ee2"
+  },
+  "npm": {
+    "@vercel/oidc@3.8.10": {
+      "license": "Apache-2.0",
+      "integrity": "sha512-sPw1kIfQEA6/2dB+zlAJHnhhNBRJ8t/t4HfFvKO+g0EPBA7NbCKyGovuhgAV6Mnl865ka7HqCEguIy596czdAw=="
+    }
+  }
+}

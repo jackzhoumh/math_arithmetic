@@ -1,0 +1,19 @@
+{
+  "name": "class-validator",
+  "version": "0.14.3",
+  "kind": "upstream",
+  "origin": "git+https://github.com/typestack/class-validator.git",
+  "revision": "a9b56023f2d8ecafa725954a6d39a2bdc4342afe",
+  "archiveSha256": "613f2d33b2698577f4e4bd3105e1be3c93876fa847e806d0829856969b35d78a",
+  "archiveUrl": "https://codeload.github.com/typestack/class-validator/tar.gz/a9b56023f2d8ecafa725954a6d39a2bdc4342afe",
+  "localArchive": "class-validator/source-0.14.3.tar.gz",
+  "licenses": {
+    "LICENSE": "ef7c4bc854ad6f0ee0ea4bdae8dee790ed65edd22713d2806d423b8e0727328a"
+  },
+  "npm": {
+    "class-validator@0.14.3": {
+      "license": "MIT",
+      "integrity": "sha512-rXXekcjofVN1LTOSw+u4u9WXVEUvNBVjORW154q/IdmYWy1nMbOU9aNtZB0t8m+FJQ9q91jlr2f9CwwUFdFMRA=="
+    }
+  }
+}

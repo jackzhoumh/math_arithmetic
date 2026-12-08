@@ -1,0 +1,20 @@
+{
+  "name": "string_decoder",
+  "version": "1.4.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/nodejs/string_decoder.git",
+  "npm": {
+    "string_decoder@1.4.0": {
+      "license": "MIT",
+      "integrity": "sha512-r8azg21Y67ckRmeG0hHol5CeDXMs4ZFkFT6eXMO39hX7khvJcopBcYTCeWZ0rQXkMoPh8lVdbjmsOMGL8krxRQ=="
+    }
+  },
+  "localArchive": "string_decoder/string_decoder-ffd1eebf893d7597b8a6f08404b968b9e05e9e44.tar.gz",
+  "archiveUrl": "https://codeload.github.com/nodejs/string_decoder/tar.gz/ffd1eebf893d7597b8a6f08404b968b9e05e9e44",
+  "archiveSha256": "8642df9d36c1f4814803bc5442b447a4400ea1badca9c1e458c94f3e232fb7a4",
+  "revision": "ffd1eebf893d7597b8a6f08404b968b9e05e9e44",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "11f2aafb37d06b3ee5bdaf06e9811141d0da05263c316f3d627f45c20d43261b"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "libphonenumber-js",
+  "version": "1.13.17",
+  "kind": "upstream",
+  "origin": "git+https://gitlab.com/catamphetamine/libphonenumber-js.git",
+  "revision": "87d736459c8f43aff7832392a9d857fe98971ae9",
+  "archiveSha256": "479d15cb3fd1ad03a204b489be6c353b15ac1cdc3113fc7294245f69a73a402f",
+  "archiveUrl": "https://gitlab.com/api/v4/projects/catamphetamine%2Flibphonenumber-js/repository/archive.tar.gz?sha=87d736459c8f43aff7832392a9d857fe98971ae9",
+  "localArchive": "libphonenumber-js/source-1.13.17.tar.gz",
+  "licenses": {
+    "LICENSE": "ea6fc5fe0f905c5fdedd8f160f1dd73ce739004fc5f35656b35258aea126dbde"
+  },
+  "npm": {
+    "libphonenumber-js@1.13.17": {
+      "license": "MIT",
+      "integrity": "sha512-V92dxRHhYTsHF5B6IjR8rtKW6qL7xKuERPFFqZt7XQl8A+NikbwEzjhxGpM+R6JnWjaL7/wokWSdTG/eyYAscQ=="
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "minimatch",
+  "version": "11.0.4",
+  "kind": "upstream",
+  "origin": "git+ssh://git@github.com/isaacs/minimatch.git",
+  "revision": "f24eba95d759c794f9f2529a650b6f9418544228",
+  "archiveSha256": "983df13596ce44cd34daca81487614233e4db28d90e6752848ea9a4942bb65a6",
+  "archiveUrl": "https://codeload.github.com/isaacs/minimatch/tar.gz/f24eba95d759c794f9f2529a650b6f9418544228",
+  "localArchive": "minimatch/source-11.0.4.tar.gz",
+  "licenses": {
+    "LICENSE": "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901"
+  },
+  "npm": {
+    "minimatch@11.0.4": {
+      "license": "BlueOak-1.0.0",
+      "integrity": "sha512-/UJ1dEoVQTjPNDh6SGlUo+ueLMmoHTas4q+8yaAR/5t6nLAIiBDJtoYUh20IYleix7ehiQkgczb84PE3uzHkxg=="
+    }
+  }
+}

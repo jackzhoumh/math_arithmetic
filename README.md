@@ -1,16 +1,36 @@
 # 数学_四则运算
 
-从 Git 检出源码后，在 `math_arithmetic/` 运行 `npm ci` 和 `npm run build` 生成网页。根目录的 `math.html` 是完整的离线练习网页，包含题目生成器、批改、Ant Design 界面、科学计算器和开源许可。[打开四则运算](math.html)
+从 Git 检出源码后，在 `math_arithmetic/` 运行 `npm run build`。首次构建会准备锁定的依赖并生成网页。根目录的 `index.html` 是完整的离线练习网页，包含题目生成器、批改、Ant Design 界面、科学计算器和开源许可。[打开四则运算](index.html)
 
 ## 打开网页
 
-- **电脑**可直接双击根目录的 `math.html`，也可只复制这一个文件到其他位置使用。`dist/math.html` 是同一版本的发布副本。继续使用原 `index.html` 文件地址可沿用该地址下的练习记录。[发布副本](dist/math.html) · [兼容入口](index.html)
-- **腾讯文档小程序**中，单独导入 `math.html`，再直接打开刚导入的文件，即可正常运行练习。如果带编辑工具栏的页面一直显示启动提示，请回到文件列表，打开单独导入的文件。[手机实测记录](docs/VALIDATION.md#2026-12-04-腾讯文档小程序的启动等待提示)
+- **电脑**可直接双击根目录的 `index.html`，继续使用原文件地址可沿用该地址下的练习记录。需要分发时，可单独复制 `dist/math_arithmetic.html` 或 `dist/index.html`。[兼容入口](index.html) · [项目同名副本](dist/math_arithmetic.html) · [发布目录入口](dist/index.html)
+- **腾讯文档小程序**中，单独导入发布副本 `index.html`，再直接打开刚导入的文件。如果带编辑工具栏的页面一直显示启动提示，请回到文件列表，打开单独导入的文件。[手机实测记录](docs/VALIDATION.md#2026-12-04-腾讯文档小程序的启动等待提示)
 - **通过局域网打开**时，让手机或平板与电脑连接同一 Wi-Fi。在本目录运行下面的命令，再用手机浏览器打开终端列出的局域网地址。保持终端运行，按 Ctrl+C 停止服务。可用 `--port` 指定其他端口。
 
 ```sh
 python3 serve.py
 ```
+
+## 静态站点托管
+
+GitHub Pages 和 GitLab Pages 优先原样发布 Git 中已登记的根目录 `index.html`。流水线先核对构建输入 SHA-256 和 HTML SHA-512，缺少匹配成品时执行标准构建。发布目录 `out/pages/` 只包含首页。两端使用 Linux x64、Node.js 22.23.1 和本工程的锁定依赖。[发布清单](deploy/pages/manifest.json) · [发布脚本](tools/pages/release.mjs)
+
+- **GitHub Pages**　将仓库的 **Settings → Pages → Source** 设为 **GitHub Actions**。默认分支推送后自动发布，也可在 **Actions → Deploy GitHub Pages** 选择默认分支手动运行。上线地址显示在 `github-pages` 部署环境。[GitHub 工作流](.github/workflows/pages.yml)
+- **GitLab Pages**　在项目启用 Pages，并使用支持 Docker 镜像的 Linux x64 Runner。适用 GitLab.com 和已启用 Pages 的 GitLab 17.10 及以上自管实例。默认分支推送后自动发布，也可在 **Build → Pipelines** 选择默认分支运行，随后从 **Deploy → Pages** 打开站点。[GitLab 流水线](.gitlab-ci.yml)
+
+先将本次发布的构建输入加入 Git 暂存区，确认工作树中的这些输入与索引一致，再构建并登记成品。已有可追溯到这组输入的成品时，从暂存 `index.html` 开始。登记会按现有依赖锁准备校验工具。
+
+```sh
+npm run build
+git add -- index.html
+node tools/pages/release.mjs register
+git add -- deploy/pages/manifest.json
+```
+
+将构建输入、成品和清单随同一提交送入两个仓库各自的默认分支。仅修改根目录 README、`docs/`、测试或流水线时可沿用原清单。可在临时检出中运行 `node tools/pages/release.mjs prepare`，用 `out/pages/` 预演发布。回退构建会在该检出中生成标准发布副本。[离线构建](#首次构建与离线包)
+
+上线后从各自的站点下载首页，用 `sha512sum` 核对对应流水线记录的整文件 SHA-512。若线上验收失败，用默认分支上的新提交恢复上次通过验收的构建输入及配套成品和清单，然后让两端重新发布。上次版本由 CI 重建时，使用恢复后的输入重新生成。[交付验收](docs/VALIDATION.md)
 
 ## 练习与设置
 
@@ -98,16 +118,32 @@ python3 serve.py
 
 ## 构建与验证
 
-源码使用 TypeScript、React 19 和 Ant Design 6。重新构建使用 Node.js 22.18 或更高版本。
+源码使用 TypeScript、React 19 和 Ant Design 6。发布构建使用 Node.js 22.18 或更高版本、npm 和系统 `tar`。
 
 ```sh
-npm ci
+npm run build
+npm run vendor:verify
 npm run check
 npm test
-npm run build
+npm run verify:release
 ```
 
-Git 忽略发布文件、构建输出、本地依赖和临时文件。[Git 忽略规则](.gitignore)
+Git 保留根目录 `index.html` 作为检出时可打开的兼容入口。`dist/` 中的两个发布副本、依赖缓存和中间输出均由 Git 忽略。[Git 忽略规则](.gitignore)
+
+### 首次构建与离线包
+
+源码归档、许可和来源记录直接放在 `third_party/<库>/`，版本或修订写入归档名和来源记录。达到 90 MiB 的归档通过锁定的 HTTPS 地址获取，来源记录登记归档名、字节数及 SHA-256，下载文件放在 `out/vendor-cache/`。工程管理的同名 npm 包统一解析到一个版本，发行件由锁定 URL 和 SHA-512 定位。Calc 内嵌 Math.js 的运行时依赖按其上游锁文件登记。`npm run vendor:verify` 核对目录、版本、归档及许可摘要，并获取来源清单中需要验证的下载归档。[第三方清单](third_party/manifest.json)
+
+`npm run build` 先使用已校验缓存和工程内的源码包，缺件时尝试锁定下载。网络或 HTTP 请求失败后，从离线包补齐下载失败的输入。离线包默认查找 `out/vendor-inputs.tar.gz`，也可由 `MATH_DEPS_BUNDLE` 指定。缺件或摘要不符时错误中会列出对应的库和文件。npm 从校验过的本地发行件安装，Calc 源码和 JavaScript XZ 解码器按需准备到 `out/vendor-cache/`。[依赖准备入口](tools/vendor/prepare.mjs)
+
+在联网机器上运行 `npm run vendor:bundle`，导出当前宿主的 Calc 源码、npm 发行件和 Binaryen 工具。需要同时准备浏览器验收环境时，运行 `npm run vendor:bundle -- --browser` 加入 Python wheel。将归档复制到目标工程的 `out/vendor-inputs.tar.gz` 后运行下列命令。给 `deps:offline` 加 `-- --browser` 可同时准备浏览器测试解释器。旧包按文件摘要复用，本版首次离线构建需补齐当前宿主的 Binaryen 133 发行件。
+
+```sh
+npm run deps:offline
+MATH_DEPS_OFFLINE=1 npm run build
+```
+
+官方 Binaryen 133 的发行件按宿主锁定摘要，覆盖 Linux x64、Windows x64 和 macOS x64、arm64。浏览器回归另用 CPython 3.12、宿主已有的 Chromium 或 WebKit 和相应系统库。`npm run deps:browser` 会按摘要安装 Playwright 与 greenlet，并打印隔离环境的解释器路径。使用它执行下文的 Python 脚本，可用 `--executable` 指向已有浏览器。[Binaryen 来源记录](third_party/binaryen/source.json)
 
 ### Web Crypto 构建开关
 
@@ -122,21 +158,21 @@ Git 忽略发布文件、构建输出、本地依赖和临时文件。[Git 忽�
 
 ### 单文件发布与校验
 
-同一份 `math.html` 登记了原版、金山文档小程序和已采样的飞书网页附件三种外壳。启动器对实际完整 DOM 计算一次 SHA-512，匹配本次发布登记的对应外壳后加载练习。金山预览用固定注释替换 CSP 标签。飞书调整 CSP 与节点顺序，加入权限脚本和两段样式。脚本全文、样式、属性、空格和位置都参与外壳校验。匹配任一预览外壳时，常驻黄色提示说明宿主限制。[完整外壳校验](practice/app/bootstrap.ts) · [采样与验收](docs/VALIDATION.md)
+同一份 `index.html` 登记了原版、金山文档小程序和已采样的飞书网页附件三种外壳。启动器对实际完整 DOM 计算一次 SHA-512，匹配本次发布登记的对应外壳后加载练习。金山预览用固定注释替换 CSP 标签。飞书调整 CSP 与节点顺序，加入权限脚本和两段样式。脚本全文、样式、属性、空格和位置都参与外壳校验。匹配任一预览外壳时，常驻黄色提示说明宿主限制。[完整外壳校验](practice/app/bootstrap.ts) · [采样与验收](docs/VALIDATION.md)
 
-**在飞书中使用**时，将旧附件替换为本次构建的 `math.html`，重新打开即可练习。复制、打印等权限由飞书管理。飞书预览限制嵌入子页面，需要科学计算器时，从附件工具栏下载原 HTML 并用系统浏览器打开。若预览限制持久存储，设置面板会说明当前练习可保留多久。[飞书的 HTML 附件操作说明](https://www.feishu.cn/hc/zh-CN/articles/052565607602)
+**在飞书中使用**时，将旧附件替换为本次构建的发布副本 `dist/index.html`，重新打开即可练习。复制、打印等权限由飞书管理。飞书预览限制嵌入子页面，需要科学计算器时，从附件工具栏下载原 HTML 并用系统浏览器打开。若预览限制持久存储，设置面板会说明当前练习可保留多久。[飞书的 HTML 附件操作说明](https://www.feishu.cn/hc/zh-CN/articles/052565607602)
 
-**更换网页版本**时，运行 `npm run build`，用生成的 `math.html` 替换飞书或金山中的旧附件。每次构建都从本版的脚本、样式、私有 DOM 名称和资源清单生成三份外壳摘要，然后从最终 HTML 重新核对摘要槽、挂载节点、清单、压缩前后的 SHA-512 和主页面、计算器的 CSP 脚本指纹。通过后才同步三个发布入口。网页内容或混淆指纹变化时可以沿用已核对的宿主采样。运行 `npm run verify:release` 可复查磁盘上的三份成品，并打印整文件与三个外壳的 SHA-512。[发布核验](build/verify-release.mjs)
+**更换网页版本**时，运行 `npm run build`，用 `dist/` 中的任一发布副本替换飞书或金山中的旧附件。每次构建都从本版的脚本、样式、私有 DOM 名称和资源清单生成三份外壳摘要，然后从最终 HTML 重新核对摘要槽、挂载节点、清单、压缩前后的 SHA-512 和主页面、计算器的 CSP 脚本指纹。通过后同步根目录 `index.html` 与 `dist/` 中的两个发布副本。网页内容或混淆指纹变化时可以沿用已核对的宿主采样。运行 `npm run verify:release` 可复查磁盘上的三份成品，并打印整文件与三个外壳的 SHA-512。[发布核验](build/verify-release.mjs)
 
 排查预览停在等待文字，或提示“网页结构与已登记外壳不匹配”时，可运行 `node tools/build-preview-sample.mjs`，在同一设备上按原来的方式打开生成的 `out/diagnostics/math-preview-sample.html`。出现“附件预览诊断结果”时，截取包含资源段计数和结构差异的结果页。如果一直显示“正在生成附件预览诊断”，回报“诊断未启动”即可。宿主实际改写规则发生变化时，核对新样本并更新登记后重新构建。[诊断生成器](tools/build-preview-sample.mjs)
 
-样式、练习应用和计算器各内嵌一份 XZ/LZMA2 6 级数据。通过整壳校验后，核对清单与全部压缩段的长度和 SHA-512，再用固定的 XZ/CRC32 小样本实际探测解码能力。WASM 不可用或实例化报错时自动选用内嵌纯 JavaScript 解码器。解压阶段核对 CRC32、输出长度和原文 SHA-512，首次打开计算器才解压计算器。解码器选择独立于 Web Crypto 配置。[XZ 读取器](components/compression/xz.ts) · [解码器来源](third_party/xz-decoder/README.md)
+样式、练习应用和计算器各内嵌一份 XZ/LZMA2 6 级数据。通过整壳校验后，核对清单与全部压缩段的长度和 SHA-512，再用固定的 XZ/CRC32 小样本实际探测解码能力。WASM 不可用或实例化报错时自动选用内嵌纯 JavaScript 解码器。解压阶段核对 CRC32、输出长度和原文 SHA-512，首次打开计算器才解压计算器。解码器选择独立于 Web Crypto 配置。[XZ 读取器](components/compression/xz.ts) · [解码器来源](third_party/xz-decompress/README.md)
 
 金山基线只证明启动时观察到的文档结构与本次发布登记的结构相同。在该结构中，原 HTML 的 CSP 标签已经缺失，宿主实际施加的脚本、表单、网络和框架策略由宿主决定。摘要不认证宿主身份，设置仍执行原有密码规则。已获同源执行权限的代码可能接触本次输入或影响显示的成绩。需要项目方控制 CSP 时，可通过受控网页入口下发策略响应头。[CSP 交付规范](https://www.w3.org/TR/CSP3/#policy-delivery)
 
-构建会同步根目录 `math.html`、`index.html` 和 `dist/math.html`，打印字节数和整文件 SHA-512。`out/web/` 保存旧分拆页面的兼容入口和许可。完整替换网页的情况可用独立取得的发行摘要核对，命令为 `sha512sum math.html`。本机 HMAC 用于发现练习或密码记录被单独修改，能同时改写密钥和所有副本的人仍可替换记录。[本版验收记录](docs/VALIDATION.md)
+构建会打印成品的字节数和整文件 SHA-512。可运行 `sha512sum index.html dist/index.html dist/math_arithmetic.html`，并与独立取得的发行摘要对照。局域网服务提供这三个文件，将 `/math.html` 和 `/dist/math.html` 分别映射到根目录和 `dist/` 下的 `index.html`，并提供旧分拆页面的兼容资源。本机 HMAC 用于发现练习或密码记录被单独修改，能同时改写密钥和所有副本的人仍可替换记录。[本版验收记录](docs/VALIDATION.md)
 
-浏览器回归脚本使用 Python Playwright，在独立浏览器配置中自动测试免密进入、首次设密和改密。在已安装 Playwright 及对应浏览器、且局域网服务已启动的环境中运行下列命令。
+浏览器回归脚本使用 Python Playwright，在独立浏览器配置中自动测试免密进入、首次设密和改密。局域网服务启动后，用 `npm run deps:browser` 打印的解释器替换命令中的 `python3`。
 
 ```sh
 python3 practice/test/browser/browser.py --browser webkit
@@ -155,21 +191,21 @@ python3 practice/test/browser/help_regression.py --browser webkit
 对比优化前后的两个正式文件时，性能脚本会交错打开两个版本，测量首题显示、带 1,000 条日志的恢复、10 题和 60 题的输入保存，以及复杂换组的题面可见时间和最长计算片段。默认每版采样 7 次冷启动和换组，每种题量采样 30 次输入。可将 `--browser` 换成 `webkit`。[性能对照脚本](practice/test/browser/performance.py)
 
 ```sh
-python3 practice/test/browser/performance.py --browser chromium --before /tmp/previous/math.html --after math.html
+python3 practice/test/browser/performance.py --browser chromium --before /tmp/previous/index.html --after index.html
 ```
 
 保护功能的浏览器回归接受旧版、原生优先版和纯 JavaScript 版的三个独立 HTML 路径。附加 `--measure` 会在全新离线浏览器上下文中分别测量五次首题显示和首次打开计算器的耗时。
 
 ```sh
 python3 practice/test/browser/protection_regression.py --browser chromium \
-  --baseline /tmp/old/math.html --native /tmp/native/math.html --software /tmp/software/math.html
+  --baseline /tmp/old/index.html --native /tmp/native/index.html --software /tmp/software/index.html
 ```
 
 检查连续换版可将两份或更多支持三种外壳的成品按发布时间传给同一脚本。回归在同一地址依次加载它们，覆盖飞书隔离内嵌、金山缺少 WASM、旧摘要拒绝，以及可用存储下的作答、积分和设置密码恢复。
 
 ```sh
-python3 practice/test/browser/protection_regression.py --browser chromium --preview-update /tmp/previous/math.html math.html
-python3 practice/test/browser/protection_regression.py --browser webkit --preview-update /tmp/previous/math.html math.html
+python3 practice/test/browser/protection_regression.py --browser chromium --preview-update /tmp/previous/index.html index.html
+python3 practice/test/browser/protection_regression.py --browser webkit --preview-update /tmp/previous/index.html index.html
 ```
 
 ## 工程目录
@@ -178,8 +214,8 @@ python3 practice/test/browser/protection_regression.py --browser webkit --previe
 | --- | --- |
 | `practice/` | 网页装配、练习会话、作答和设置界面，以及浏览器回归 |
 | `base/`、`components/` | 精确数值运算、出题与批改组件、组件单测、设置密码验证、计算器中文适配 |
-| `third_party/` | 按固定修订归档的 Calc 源码、math.js 和第三方许可证 |
+| `third_party/` | 按库登记的原始源码包、版本与来源记录、摘要和许可证 |
 | `build/`、`tools/` | 单文件混淆、压缩、完整性校验与发布、局域网服务 |
 | `docs/`、`dist/` | 工程开发说明、验收记录、可独立分发的成品 |
 
-根目录的 `AGENTS.md` 和 `agent.md` 指向同一份开发说明。计算器打开时才启动，来源和固定版本可在工程内查阅。[开发说明](docs/AGENTS.md) · [Calc 来源记录](third_party/calc/source.json)
+根目录的 `AGENTS.md` 指向开发说明。计算器打开时才启动，来源和固定修订可在工程内查阅。[开发说明](docs/AGENTS.md) · [Calc 来源记录](third_party/calc/source.json)

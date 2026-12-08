@@ -1,0 +1,19 @@
+{
+  "name": "source-map",
+  "version": "0.6.1",
+  "kind": "upstream",
+  "origin": "git+ssh://git@github.com/mozilla/source-map.git",
+  "revision": "ac518d2f21818146f3310557bd51c13d8cff2ba8",
+  "archiveSha256": "e5c18f8a03918baba4dd4340544231ad93cd7121c33e8b287836286a259a4bfe",
+  "archiveUrl": "https://codeload.github.com/mozilla/source-map/tar.gz/ac518d2f21818146f3310557bd51c13d8cff2ba8",
+  "localArchive": "source-map/source-0.6.1.tar.gz",
+  "licenses": {
+    "LICENSE": "6cb0631f71c7749763fd3dd1d5bee52dd1070ec17f2edc1710079ad070bd2fbd"
+  },
+  "npm": {
+    "source-map@0.6.1": {
+      "license": "BSD-3-Clause",
+      "integrity": "sha512-UjgapumWlbMhkBgzT7Ykc5YXUT46F0iKu8SGXq0bcwP5dz/h0Plj6enJqjz1Zbq2l5WaqYnrVbwWOWMyF3F47g=="
+    }
+  }
+}
