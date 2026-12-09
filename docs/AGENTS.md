@@ -1,8 +1,12 @@
 # 四则运算工程开发说明
 
-本说明适用于 `math_arithmetic/`。根目录的 `AGENTS.md` 指向本文件。目录组织参考 Chromium 源码仓库，按产品、可复用组件、第三方源码、构建与测试职责划分。[Chromium 源码仓库](https://github.com/chromium/chromium) · [使用说明](../README.md) · [交付验收](VALIDATION.md)
+本说明适用于 `math_arithmetic/`。目录组织参考 Chromium 源码仓库，按产品、可复用组件、第三方源码、构建与测试职责划分。[Chromium 源码仓库](https://github.com/chromium/chromium) · [工程部署与基本使用](../README.md) · [功能文档索引](features/README.md) · [构建与发布指南](BUILD.md) · [交付验收](VALIDATION.md)
 
 ## 按职责定位代码
+
+练习网页、会话、界面和浏览器回归在 `practice/`。精确数值运算和浏览器存储在 `base/`，出题、批改、密码验证和计算器适配在 `components/`。`third_party/` 按库保存源码包、版本、来源和许可证。[Calc 来源记录](../third_party/calc/source.json)
+
+`build/` 负责单文件构建、压缩、混淆与校验，`tools/` 提供依赖准备、Pages 发布和局域网服务。`docs/` 保存功能、构建、开发与验收文档，`dist/` 保存构建时生成的两个分发副本。
 
 | 要修改的内容 | 源码入口 |
 | --- | --- |
@@ -46,10 +50,10 @@
 - 常规本地存储沿用原有两个 v1 键。读写受限时依次选择 IndexedDB、标签页缓存和内存。切换时携带可读取的练习和密码验证值，设置或解锁窗口使用黄色警告说明保留期限。显式保存设置待缓存写入完成后关闭面板，恢复常规存储时核对备用记录对应的原值。浏览器测试要覆盖写入配额不足、独立标签页、实际重启与原密码保护。
 - 在设置内可创建或更改密码，长度按 Unicode 码点计为 1～10，输入与确认须一致。解锁和设密在表单提交时读取实际输入值，逐字符精确校验并支持自动填充。保存沿用原存储键、随机盐及 PBKDF2-SHA-256 验证格式，使旧版自定义密码直接生效。
 - 使用 `npm run build` 同步根目录 `index.html` 和 `dist/index.html`、`dist/math_arithmetic.html` 两个发布副本。Git 跟踪根目录的兼容入口，`dist/`、展开源码、npm 发行件、wheel、预构建工具和缓存按忽略规则管理。发布成功时清理旧文件名和分拆页面产物。局域网服务通过现有成品继续响应旧地址。发行 HTML 内嵌脚本、样式、计算器与许可，复制单个文件即可运行。计算器脚本在用户打开计算器时执行。[Git 忽略规则](../.gitignore)
-- Pages 登记使用同一组已暂存的构建输入和根目录成品。流水线按 Git 索引和整文件 SHA-512 判断是否复用，回退调用标准构建。两端只上传 `out/pages/index.html`，从默认分支自动发布或手动发起，并在提交发布前检查远端默认分支的最新提交。[托管流程](../README.md#静态站点托管)
-- 发布入口在加载编译器前用 Node.js、npm 和系统 `tar` 准备依赖，依次使用已校验缓存、工程内的源码包和锁定下载，网络或 HTTP 请求失败时从离线包读缺件。离线包导出和读取共用 `MATH_DEPS_BUNDLE`，相对路径以仓库根目录为基准，默认使用 `out/vendor-inputs.tar.gz`，也可指定服务器挂载文件的绝对路径。类型检查、单测和发布核验按各自所需准备输入。`npm run vendor:verify` 核对源码档案，`npm run deps:offline` 禁用联网，`npm run vendor:bundle` 导出本宿主发行输入。CPython 3.12 的验收环境可单独准备。[首次构建](../README.md#首次构建与离线包)
+- Pages 登记使用同一组已暂存的构建输入和根目录成品。流水线按 Git 索引和整文件 SHA-512 判断是否复用，回退调用标准构建。两端只上传 `out/pages/index.html`，从默认分支自动发布或手动发起，并在提交发布前检查远端默认分支的最新提交。[托管流程](BUILD.md#pages-发布与回退)
+- 发布入口在加载编译器前用 Node.js、npm 和系统 `tar` 准备依赖，依次使用已校验缓存、工程内的源码包和锁定下载，网络或 HTTP 请求失败时从离线包读缺件。离线包导出和读取共用 `MATH_DEPS_BUNDLE`，相对路径以仓库根目录为基准，默认使用 `out/vendor-inputs.tar.gz`，也可指定服务器挂载文件的绝对路径。类型检查、单测和发布核验按各自所需准备输入。`npm run vendor:verify` 核对源码档案，`npm run deps:offline` 禁用联网，`npm run vendor:bundle` 导出本宿主发行输入。CPython 3.12 的验收环境可单独准备。[首次构建](BUILD.md#首次构建与离线包)
 - 调整路径或发布形式时，同时核对导入、npm 命令、旧入口和文档链接。类型检查和组件单测分别使用 `npm run check` 与 `npm test`。发布改动用根目录、`dist/`、空目录中的独立副本和局域网入口运行浏览器回归，并核对各份成品的字节数和 SHA-512。
-- 使用方法和工程路径更新到 README 与本说明，实际执行过的验收及成品摘要写入验收记录。
+- 根 README 只维护工程部署和基本使用。功能变化时更新对应专题，功能新增或改名时同步更新索引。构建、发布和回归命令维护在构建指南，源码路径维护在本说明，实测结果和成品摘要写入验收记录。[功能文档索引](features/README.md) · [构建与发布指南](BUILD.md) · [验收记录](VALIDATION.md)
 
 - 构建默认读取 `config/build-options.json` 的 `webCrypto.enabled`。`--with-web-crypto` 和 `--no-web-crypto` 互斥。禁用版本在打包时替换原生模块，两个版本共用 SHA-512、HMAC-SHA-256、8 万轮 PBKDF2-SHA-256 和安全随机数格式。
 - 自有代码、私有 DOM 名称在构建时转换，第三方接口、可访问名称、表单关联和存储键保持兼容。测试通过 `out/dom-names.json` 定位私有节点。发布后的 HTML 自检必须先于应用执行和存储访问。资源段使用 XZ 6、CRC32 和压缩前后双重 SHA-512，计算器延迟解压。
