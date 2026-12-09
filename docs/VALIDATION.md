@@ -1,12 +1,20 @@
 # 四则运算交付验收
 
+## 2026-12-09 首页与功能文档
+
+根 README 仅有「工程部署」和「基本使用」两个章节。已逐格比对五档难度表，核对原 README 中的全部 shell 示例、七篇专题的索引入口，以及首页和 `docs/` 下各文档的相对链接和标题锚点。[基本使用](../README.md#基本使用) · [功能文档索引](features/README.md) · [构建与发布指南](BUILD.md)
+
+Edge 158.0.4370.61 在离线浏览器会话中直接打开根目录的 `index.html`。标准档 20 题分 3 页，实体键盘和数字键盘均可作答。首次检查时答对 19 题、漏答 1 题，成绩为 19/20，累计积分为 18。补答后最新成绩为 20/20，首次成绩仍为 19/20。刷新后成绩恢复，换组后答案为空、得分显示「— / 20」、积分仍为 18。随后切换到入门档生成 10 题，在离线帮助中搜索「漏答」「商余」「MR」均能跳到相应说明。
+
+局域网服务在本机回环地址提供的首页、同名发布副本和两个旧 HTML 地址均与对应成品逐字节一致。类型检查、59 项测试和三个发布入口的校验通过。
+
 ## 2026-12-08 依赖更新、归档路径和 PR 校验
 
 在 Linux x64、Node.js 22.23.1 和 npm 10.9.8 上验收。安装树解析为 PostCSS 8.5.23、PostCSS Selector Parser 7.1.6、minimatch 11.0.11 和 Zod 4.6.7。`npm audit` 报告 0 项漏洞。`vendor:verify` 校验 258 个 npm 锁定项及 459 个源码、补丁和许可文件，类型检查、59 项测试和三个发布入口校验均通过。两个 GitHub 工作流和 GitLab Pages 配置通过 schema 校验。[第三方清单](../third_party/manifest.json) · [PR 检查](../.github/workflows/ci.yml)
 
 从干净检出复用登记成品。将检出移动到含中文和空格的目录后，从项目外启动发布准备，使用只读挂载文件回退到离线冷构建。另用自定义仓库相对路径导出并在第二个干净检出中读回归档。复用和两次重建均生成 **742,550 字节**的首页，SHA-512 为 `9f59c53c17f099e653c73355af577b6cf6ae75023c9830452c410e6395b7851ebee90c3e442d8ae5984dedefa62deda12c4010dcf031010cc59a3ca47e00841a`。[发布清单](../deploy/pages/manifest.json)
 
-默认位置的 Linux x64 离线包（带浏览器测试依赖）含 218 个锁定输入，共 210,124,386 字节，SHA-256 为 `a5f3d2cce230c6227402228a689fc5306962fae7e7e82f519dce31cb30dbd278`。从该包离线安装浏览器测试依赖通过。软件密码学模式的三个发布入口也通过校验。[首次构建与离线包](../README.md#首次构建与离线包)
+默认位置的 Linux x64 离线包（带浏览器测试依赖）含 218 个锁定输入，共 210,124,386 字节，SHA-256 为 `a5f3d2cce230c6227402228a689fc5306962fae7e7e82f519dce31cb30dbd278`。从该包离线安装浏览器测试依赖通过。软件密码学模式的三个发布入口也通过校验。[首次构建与离线包](BUILD.md#首次构建与离线包)
 
 Chromium 159.0.8154.6 和 WebKit 27.2 通过根目录、两个 `dist/` 副本、独立文件、局域网入口和本地 HTTP Pages 项目子路径的作答、批改、记录恢复、密码和科学计算器回归。[浏览器回归](../practice/test/browser/browser.py)
 
@@ -20,7 +28,7 @@ Chromium 159.0.8154.6 和 WebKit 27.2 通过根目录、两个 `dist/` 副本、
 
 复用和重建页从回环 HTTP 项目子路径与显式 `index.html` 下载时返回相同字节。Chromium 159.0.8154.6 和 WebKit 27.2 均完成两份页面的作答、批改、刷新恢复、帮助、密码和科学计算器回归，未请求其他 HTTP 资源。Chromium 另通过根目录、两个 `dist/` 副本、空目录独立副本和局域网服务入口回归。局域网服务的六个正式及兼容 URL 返回相同字节。[浏览器回归](../practice/test/browser/browser.py)
 
-两站的 HTTPS 地址、部署提交和线上回归结果在远端 Pages 首发时记录。[启用与回退](../README.md#静态站点托管)
+两站的 HTTPS 地址、部署提交和线上回归结果在远端 Pages 首发时记录。[启用与回退](BUILD.md#pages-发布与回退)
 
 ## 2026-12-07 第三方目录迁移与 Binaryen 133
 
@@ -33,7 +41,7 @@ Chromium 159.0.8154.6 和 WebKit 27.2 通过根目录、两个 `dist/` 副本、
 | 断网复用旧离线包 | 旧包单独使用时报告缺少 Binaryen 133。补齐该工具后，默认联网入口在断网容器尝试下载，再从旧包取得 214 个 npm 发行件，生成相同成品。构建用时 7 秒。 |
 | 断网缓存复用 | 仅使用已准备的缓存，2 秒生成软件密码学版。另行损坏 Calc 源码缓存后，以已校验归档重新展开，默认成品摘要一致。 |
 
-Linux x64 离线包包含 218 个锁定输入（含 Calc 和浏览器 wheel），共 209,592,658 字节，SHA-256 为 `9f00c057c0d8a716d3d9689c6864ebfcebea271d030604dbb9314bf790911cb3`。Linux x64 实际生成的 XZ JavaScript 解码器 SHA-256 为 `aba57bca4a6f83056e43d1cc6cbd539082a5bb765dc1b2d025b7086c108c121d`。Windows x64 及 macOS x64、arm64 核对了官方发行件摘要，端到端构建实测在 Linux x64。[离线包](../out/vendor-inputs.tar.gz) · [Binaryen 来源记录](../third_party/binaryen/source.json) · [解码器收据](../third_party/xz-decompress/decoder.json)
+Linux x64 离线包包含 218 个锁定输入（含 Calc 和浏览器 wheel），共 209,592,658 字节，SHA-256 为 `9f00c057c0d8a716d3d9689c6864ebfcebea271d030604dbb9314bf790911cb3`。Linux x64 实际生成的 XZ JavaScript 解码器 SHA-256 为 `aba57bca4a6f83056e43d1cc6cbd539082a5bb765dc1b2d025b7086c108c121d`。Windows x64 及 macOS x64、arm64 核对了官方发行件摘要，端到端构建实测在 Linux x64。当次离线包生成在 `out/vendor-inputs.tar.gz`。[Binaryen 来源记录](../third_party/binaryen/source.json) · [解码器收据](../third_party/xz-decompress/decoder.json)
 
 类型检查及 48 项单测通过，覆盖缺件、下载回退、摘要错误、达到 90 MiB 的主归档和子模块、重复版本及过期安装树。两种 Web Crypto 模式各自的三个发布副本逐字节一致，均通过独立成品校验。当前工作区同步默认版。[发布核验](../build/verify-release.mjs)
 
@@ -48,13 +56,13 @@ Chromium 159.0.8154.6 与 WebKit 27.2 通过 XZ 纯 JavaScript 回退、计算�
 
 ## 2026-12-07 项目同名发布副本
 
-`npm run build` 同步生成根目录 `index.html`、`dist/index.html` 和 `dist/math_arithmetic.html`。两种 Web Crypto 构建均通过 `npm run verify:release`，每种构建的三份成品逐字节一致。当前同步默认版，每份 742,586 字节。软件密码学版每份 742,538 字节。整文件 SHA-512 与双入口发布的对应版本相同。[项目同名副本](../dist/math_arithmetic.html) · [成品摘要](#2026-12-07-双入口发布)
+`npm run build` 同步生成根目录 `index.html`、`dist/index.html` 和 `dist/math_arithmetic.html`。两种 Web Crypto 构建均通过 `npm run verify:release`，每种构建的三份成品逐字节一致。当前同步默认版，每份 742,586 字节。软件密码学版每份 742,538 字节。整文件 SHA-512 与双入口发布的对应版本相同。[成品摘要](#2026-12-07-双入口发布)
 
 类型检查、43 项单测和新增副本首次发布的回滚复验通过。Edge 158 从根目录、两个发布副本、空目录中的独立同名副本和局域网 `/dist/math_arithmetic.html` 完成作答、批改、密码及计算器回归。三个成品地址和原有兼容地址的响应均与成品逐字节一致。[发布入口回归](../practice/test/browser/browser.py)
 
 ## 2026-12-07 双入口发布
 
-`npm run build` 同步根目录 `index.html` 和 `dist/index.html`。已从上一版产物布局完成迁移，旧文件名和 `out/web/` 下原分拆页面文件都已清理。临时目录复验了迁移、失败回滚和重复发布。[兼容入口](../index.html) · [发布副本](../dist/index.html)
+`npm run build` 同步根目录 `index.html` 和 `dist/index.html`。已从上一版产物布局完成迁移，旧文件名和 `out/web/` 下原分拆页面文件都已清理。临时目录复验了迁移、失败回滚和重复发布。[兼容入口](../index.html)
 
 | 构建 | 每份成品字节数 | 整文件 SHA-512 |
 | --- | ---: | --- |
@@ -69,7 +77,7 @@ Edge 158 在根目录、发布目录、空目录中的离线副本和局域网�
 
 ## 2026-12-07 外部依赖归档与首次构建
 
-验收使用 Linux x64、Node.js 22.23.1、npm 10.9.8 与 CPython 3.12.3。联网首构使用独立临时检出、空依赖目录和空项目缓存。离线首构和重复构建使用 Docker `--network none`。以下为本次实测。[首次构建说明](../README.md#首次构建与离线包)
+验收使用 Linux x64、Node.js 22.23.1、npm 10.9.8 与 CPython 3.12.3。联网首构使用独立临时检出、空依赖目录和空项目缓存。离线首构和重复构建使用 Docker `--network none`。以下为本次实测。[首次构建说明](BUILD.md#首次构建与离线包)
 
 | 场景 | 结果 |
 | --- | --- |
@@ -80,7 +88,7 @@ Edge 158 在根目录、发布目录、空目录中的离线副本和局域网�
 
 `npm run vendor:verify` 核对了 260 个 npm 锁定项、Calc 内嵌 Math.js 的 10 个运行时依赖，以及 460 个归档、补丁和许可文件。其中 225 份源码包共 360,174,589 字节。`@rc-component/dialog@1.10.0`、`@rc-component/steps@1.2.5`、`@types/validator@13.15.11` 和 `javascript-natural-sort@0.7.1` 按锁定发行件登记，来源文件列出了各自的源码缺项。候选提交清单中的展开源码、安装包、预构建工具和中间缓存条目为零，根目录 `index.html` 按发布例外检查。[第三方清单](../third_party/manifest.json) · [Git 忽略规则](../.gitignore)
 
-Linux x64 离线包含 219 个锁定输入，共 149,624,845 字节，SHA-256 为 `0c214fb2a093a6aedd27fe0328fcb0f3ad8fdc57dcad0054292597289ccc3353`。CPython 3.12 隔离环境断网安装 Playwright 1.65.3 和 greenlet 3.5.5，`pip check` 通过。[离线包](../out/vendor-inputs.tar.gz)
+Linux x64 离线包含 219 个锁定输入，共 149,624,845 字节，SHA-256 为 `0c214fb2a093a6aedd27fe0328fcb0f3ad8fdc57dcad0054292597289ccc3353`。CPython 3.12 隔离环境断网安装 Playwright 1.65.3 和 greenlet 3.5.5，`pip check` 通过。当次离线包生成在 `out/vendor-inputs.tar.gz`。
 
 类型检查、43 项测试、两种 Web Crypto 构建的发布核验和预览诊断附件生成通过。依赖测试覆盖归档缺件、摘要错误、重复成员和中断后的锁恢复。Edge 158 通过练习全流程、五种入口及完整性回归。Playwright WebKit 27.2 通过原版和本次两种密码学版本在飞书、金山外壳下的同址换版回放。macOS 与 Windows 已登记对应平台发行件，本次仅用 Linux x64 完成端到端验收。
 
@@ -369,7 +377,7 @@ WebKit 27.2 和 Edge 157.0.4341.60 在正式成品回归中验证原版、已登
 | 局域网入口 | 实际请求 `/`、`/math.html`、`/dist/math.html`、`/index.html` 均返回完整成品。原 `/assets/` 下的四个资源地址仍能通过本地服务读取。 |
 | 小屏和横竖屏 | 两种浏览器引擎在 iPhone、Android 和 iPad 模拟视口通过分页、虚拟键盘及旋转保留答案回归。在 320 × 568 的 WebKit 视口通过局域网地址完成整套改密流程。移动端证据来自浏览器模拟。 |
 
-复现命令和浏览器依赖见使用说明。[构建与验证](../README.md#构建与验证)
+复现命令和浏览器依赖见构建指南。[浏览器回归](BUILD.md#浏览器回归)
 
 ## 2026-12-07 项目目录与 Git 忽略规则
 
