@@ -1,0 +1,37 @@
+{
+  "name": "playwright",
+  "version": "1.65.3",
+  "kind": "upstream",
+  "origin": "https://pypi.org/project/playwright/1.65.3/",
+  "requiresDist": [
+    "greenlet<4.0.0,>=3.1.1"
+  ],
+  "localArchive": "python-playwright/playwright-1.65.3.tar.gz",
+  "archiveUrl": "https://files.pythonhosted.org/packages/57/e5/a02f83086bdc1d3737f6600d32002677dd5ac9bccd7780c7d4acc2680233/playwright-1.65.3.tar.gz",
+  "archiveSha256": "fbe0fd38372d3ca749f5d0b9fabfc4d7219312e22221d2f3c89bd0ba4ad144bf",
+  "wheels": {
+    "linux-x64": {
+      "url": "https://files.pythonhosted.org/packages/83/c3/a8f0cdfb74f3f003cef75d542043a051927ba13d9d32d1d4852601bff53e/playwright-1.65.3-py3-none-manylinux1_x86_64.whl",
+      "size": 54398060,
+      "sha256": "e1615b0858acfc20ca2b81bfdb74a0792a5e614889f296300d222446a55a77bf"
+    },
+    "darwin-arm64": {
+      "url": "https://files.pythonhosted.org/packages/1e/f7/72b7ba0e8b7ce85e8648fb5292ebbd8f9981d87dbd081dcb071d3eb9c8e6/playwright-1.65.3-py3-none-macosx_11_0_arm64.whl",
+      "size": 48759625,
+      "sha256": "eace3b4f17ff65d44c2460b1abdbc01e8722b0680527ef6c0055ef2175b8947e"
+    },
+    "darwin-x64": {
+      "url": "https://files.pythonhosted.org/packages/48/7f/4c23d00929596f5c89f1b52b4bcc0dfdf1438f9ef0d3b500e1c951cc146d/playwright-1.65.3-py3-none-macosx_10_13_x86_64.whl",
+      "size": 50303241,
+      "sha256": "2456d6192714c6ac74157beb1db37e37d760b7da087ccdd9cdd265fda3000542"
+    },
+    "win32-x64": {
+      "url": "https://files.pythonhosted.org/packages/f1/20/903370e136597096197c6a1516a51da837667f73e3a138514178cd85e62d/playwright-1.65.3-py3-none-win_amd64.whl",
+      "size": 42583562,
+      "sha256": "679ef01e2b5af0d46338945614abb1d9243bba6c89a541ea1683140f25582cb4"
+    }
+  },
+  "licenses": {
+    "LICENSE": "7fab1461b41970ff376f1c9303a637076bfaaeb71cd12dd3a1c44aaf59a1a2b9"
+  }
+}

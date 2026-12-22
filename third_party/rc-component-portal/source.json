@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/portal",
+  "version": "2.2.1",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/portal",
+  "revision": "e6e5bc0a7ed167f35fc7cddb2618390f73062e5d",
+  "archiveSha256": "5d75aaa5ecafe0dc743b694e17c94439f35395fba57624e670b32a38b39beede",
+  "archiveUrl": "https://codeload.github.com/react-component/portal/tar.gz/e6e5bc0a7ed167f35fc7cddb2618390f73062e5d",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-portal/react-component-portal-e6e5bc0a7ed167f35fc7cddb2618390f73062e5d.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "8781f0ca192057330d7fbab763f8bcd3c8e671032f98e9cf1f8c82d6748e5654"
+  },
+  "npm": {
+    "@rc-component/portal@2.2.1": {
+      "license": "MIT",
+      "integrity": "sha512-ck+r1kW/JSv0wxPji3KN2ss9K6Z0qqwusw/mf/0JobXhZ8hC2ejZwCJObW/SvDi0uhA0VzmCnx0CaCci95tcmA=="
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "charenc",
+  "version": "0.0.2",
+  "kind": "upstream",
+  "origin": "git://github.com/pvorb/node-charenc.git",
+  "revision": "01d66efb429d0cb242b2dd5af2ce338554fd3e54",
+  "archiveSha256": "631b2c023f5e962c9e353d012a6e4de5d019ec138acf33e541eca336764d7273",
+  "archiveUrl": "https://codeload.github.com/pvorb/node-charenc/tar.gz/01d66efb429d0cb242b2dd5af2ce338554fd3e54",
+  "localArchive": "charenc/source-0.0.2.tar.gz",
+  "licenses": {
+    "LICENSE": "74e116190bb682ea35c0632159c71801815c5554df4e01a9c9ba08662f61949f"
+  },
+  "npm": {
+    "charenc@0.0.2": {
+      "license": "BSD-3-Clause",
+      "integrity": "sha512-yrLQ/yVUFXkzg7EDQsPieE/53+0RlaWTs+wBrvW36cyilJ2SaDWfl4Yj7MtLTXleV9uEKefbAGUPv2/iWSooRA=="
+    }
+  }
+}

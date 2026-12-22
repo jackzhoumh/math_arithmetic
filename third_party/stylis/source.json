@@ -1,0 +1,21 @@
+{
+  "name": "stylis",
+  "version": "4.4.0",
+  "kind": "upstream",
+  "origin": "https://github.com/thysultan/stylis.js",
+  "revision": "6ff0e46fa370c714d7c46e1e48076cb65891f1b8",
+  "archiveSha256": "26b22f8563812cf0ee6908c3cf8bf5ff60120e23de4de09cbda437b383cd7aa7",
+  "archiveUrl": "https://codeload.github.com/thysultan/stylis.js/tar.gz/6ff0e46fa370c714d7c46e1e48076cb65891f1b8",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "stylis/thysultan-stylis.js-6ff0e46fa370c714d7c46e1e48076cb65891f1b8.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "88c579c6ee44b41137a21321190d177982e5b17d4fa1b83a4a2e3ea325a8fc9a"
+  },
+  "npm": {
+    "stylis@4.4.0": {
+      "license": "MIT",
+      "integrity": "sha512-5Z9ZpRzfuH6l/UAvCPAPUo3665Nk2wLaZU3x+TLHKVzIz33+sbJqbtrYoC3KD4/uVOr2Zp+L0LySezP9OHV9yA=="
+    }
+  }
+}

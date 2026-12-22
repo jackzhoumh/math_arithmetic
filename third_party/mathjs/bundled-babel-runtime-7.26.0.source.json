@@ -1,0 +1,21 @@
+{
+  "name": "@babel/runtime",
+  "version": "7.26.0",
+  "kind": "upstream",
+  "origin": "https://github.com/babel/babel.git",
+  "npm": {
+    "@babel/runtime@7.26.0": {
+      "license": "MIT",
+      "integrity": "sha512-FDSOghenHTiToteC/QRlv2q3DhPZ/oOXTBoirfWNx1Cx3TMVcGWQtMMmQcSvb/JjpNeGzx8Pq/b4fKEJuWm1sw=="
+    }
+  },
+  "licenses": {
+    "babel-runtime-7.26.0.LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+  },
+  "revision": "refs/tags/v7.26.0",
+  "revisionEvidence": "upstream release tag and matching package version",
+  "localArchive": "mathjs/babel-v7.26.0.tar.gz",
+  "archiveUrl": "https://codeload.github.com/babel/babel/tar.gz/refs/tags/v7.26.0",
+  "archiveSha256": "fb575f5c62a9d33a6a1d0564a6489f90b00eacf414d3e08e9966fecd6dbff7fe",
+  "subdirectory": "packages/babel-runtime"
+}

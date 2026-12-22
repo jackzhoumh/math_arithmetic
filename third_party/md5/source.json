@@ -1,0 +1,19 @@
+{
+  "name": "md5",
+  "version": "2.3.0",
+  "kind": "upstream",
+  "origin": "git://github.com/pvorb/node-md5.git",
+  "revision": "2788bbf53f29d9f7df822c1bb08c74184b50f147",
+  "archiveSha256": "12ec12892f9e47c1dc87d14178e0c632ac15ec92ec2bc390f8f68bb50963f5ad",
+  "archiveUrl": "https://codeload.github.com/pvorb/node-md5/tar.gz/2788bbf53f29d9f7df822c1bb08c74184b50f147",
+  "localArchive": "md5/source-2.3.0.tar.gz",
+  "licenses": {
+    "LICENSE": "b08b42c21289534dc6dab871be541faec551ea584349370c5081e00e5d58f0b4"
+  },
+  "npm": {
+    "md5@2.3.0": {
+      "license": "BSD-3-Clause",
+      "integrity": "sha512-T1GITYmFaKuO91vxyoQMFETst+O71VUPEU3ze5GNzDm0OWdP8v1ziTaAEPUr/3kLsY3Sftgz242A1SetQiDL7g=="
+    }
+  }
+}

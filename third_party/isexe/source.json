@@ -1,0 +1,19 @@
+{
+  "name": "isexe",
+  "version": "2.0.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/isaacs/isexe.git",
+  "revision": "10f8be491aab2e158c7e20df64a7f90ab5b5475c",
+  "archiveSha256": "b85e6f1e18dcd7827ca10de809a6163b40a588f72e90ade54b12e6f8d5f70ab6",
+  "archiveUrl": "https://codeload.github.com/isaacs/isexe/tar.gz/10f8be491aab2e158c7e20df64a7f90ab5b5475c",
+  "localArchive": "isexe/source-2.0.0.tar.gz",
+  "licenses": {
+    "LICENSE": "4ec3d4c66cd87f5c8d8ad911b10f99bf27cb00cdfcff82621956e379186b016b"
+  },
+  "npm": {
+    "isexe@2.0.0": {
+      "license": "ISC",
+      "integrity": "sha512-RHxMLp9lnKHGHRng9QFhRCMbYAcVpn69smSGcq3f36xjgVVWThj4qqLbTLlq7Ssj8B+fIQ1EuCEGI2lKsyQeIw=="
+    }
+  }
+}

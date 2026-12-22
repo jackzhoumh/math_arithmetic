@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/mentions",
+  "version": "1.14.1",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/mentions",
+  "revision": "f62b71a601d6065184d4a654870083bbf596ab56",
+  "archiveSha256": "6597954cbb24b315a9b6b62e39f52f3eae4a38b01f6a24c3e8ffab9712d53d8e",
+  "archiveUrl": "https://codeload.github.com/react-component/mentions/tar.gz/f62b71a601d6065184d4a654870083bbf596ab56",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "rc-component-mentions/react-component-mentions-f62b71a601d6065184d4a654870083bbf596ab56.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/mentions@1.14.1": {
+      "license": "MIT",
+      "integrity": "sha512-Ra4462KKaiAkwRklJpYZPznWssCf0LjFKIhHaxuha1rwdrTY1UBeYSzfqj7ux7S2/AqjR9k60U5PijFToNma/Q=="
+    }
+  }
+}

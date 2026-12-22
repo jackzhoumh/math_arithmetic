@@ -1,0 +1,19 @@
+{
+  "name": "@javascript-obfuscator/escodegen",
+  "version": "2.4.2",
+  "kind": "upstream",
+  "origin": "git+ssh://git@github.com/estools/escodegen.git",
+  "revision": "f4429e98bc2e3356c9a9adffe40c222948d2711a",
+  "archiveSha256": "548fecbf16a42ae99e6242a5e6b9386ff4019b1ae9b7948d3d3924429bea910e",
+  "archiveUrl": "https://codeload.github.com/estools/escodegen/tar.gz/f4429e98bc2e3356c9a9adffe40c222948d2711a",
+  "localArchive": "javascript-obfuscator-escodegen/source-2.4.2.tar.gz",
+  "licenses": {
+    "LICENSE": "d5d62471a28a9920416c7d37d387a3bf55f32cb768590f605f84990b76aee5de"
+  },
+  "npm": {
+    "@javascript-obfuscator/escodegen@2.4.2": {
+      "license": "BSD-2-Clause",
+      "integrity": "sha512-3N7EUdYxuldwvtOtZIlAxNwPW1qTUFwWt3PxNkik6hB1uSSXLXj9JMlSyUbTCXK3Osjn0Nu0s/aa4mbvkGouXQ=="
+    }
+  }
+}

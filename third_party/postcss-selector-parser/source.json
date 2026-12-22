@@ -1,0 +1,19 @@
+{
+  "name": "postcss-selector-parser",
+  "version": "7.1.6",
+  "kind": "upstream",
+  "origin": "git+https://github.com/postcss/postcss-selector-parser.git",
+  "revision": "4eb3468e754f9f94d2092d103767bae98aa41438",
+  "archiveSha256": "267be481dcca3b9e867710d71aa2e97913ed65b06a6a833fa06690e93af1d663",
+  "archiveUrl": "https://codeload.github.com/postcss/postcss-selector-parser/tar.gz/4eb3468e754f9f94d2092d103767bae98aa41438",
+  "localArchive": "postcss-selector-parser/source-7.1.6.tar.gz",
+  "licenses": {
+    "LICENSE": "2998094b38f7ace25f141fb36f334d8338f65a1812978d618b1161f4d77ae10e"
+  },
+  "npm": {
+    "postcss-selector-parser@7.1.6": {
+      "license": "MIT",
+      "integrity": "sha512-7qASPzhKF2l2KLboRZux8CCTRMdGiV08vWmyKzPz22qZ7ZjQBOeY7rNzNoCLSUiftJ7HUq0GERHmxw/t0dCdMw=="
+    }
+  }
+}

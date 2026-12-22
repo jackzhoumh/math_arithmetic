@@ -1,0 +1,19 @@
+{
+  "name": "esrecurse",
+  "version": "4.3.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/estools/esrecurse.git",
+  "revision": "8ceb63797813d9ac69572a671b95cf58ffdf35b6",
+  "archiveSha256": "e4dbd1a4d7ec08f148ba439f2875c268083f6ac6c69392b1c59c5505bf832c03",
+  "archiveUrl": "https://codeload.github.com/estools/esrecurse/tar.gz/8ceb63797813d9ac69572a671b95cf58ffdf35b6",
+  "localArchive": "esrecurse/source-4.3.0.tar.gz",
+  "licenses": {
+    "LICENSE": "14b0f639e3cf08f948b4a06d4780070db9bfaa89e9449e94f0aa5a0c51289162"
+  },
+  "npm": {
+    "esrecurse@4.3.0": {
+      "license": "BSD-2-Clause",
+      "integrity": "sha512-KmfKL3b6G+RXvP8N1vr3Tq1kL/oCFgn2NYXEtqP8/L3pKapUA4G8cFVaoF3SU323CD4XypR/ffioHmkti6/Tag=="
+    }
+  }
+}

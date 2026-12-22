@@ -1,0 +1,19 @@
+{
+  "name": "for-each",
+  "version": "0.3.5",
+  "kind": "upstream",
+  "origin": "git+https://github.com/Raynos/for-each.git",
+  "revision": "45229651ed893773058ba9ccc42af8999014409f",
+  "archiveSha256": "40218ff0f84a854552295eb775c241170f00a0db9b2f0deaabfd5b5530fe0834",
+  "archiveUrl": "https://codeload.github.com/Raynos/for-each/tar.gz/45229651ed893773058ba9ccc42af8999014409f",
+  "localArchive": "for-each/source-0.3.5.tar.gz",
+  "licenses": {
+    "LICENSE": "d07913d776eef217a95d7ee3ee83577fc3c365b9c870f5a3411f785b81090614"
+  },
+  "npm": {
+    "for-each@0.3.5": {
+      "license": "MIT",
+      "integrity": "sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg=="
+    }
+  }
+}

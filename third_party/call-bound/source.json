@@ -1,0 +1,19 @@
+{
+  "name": "call-bound",
+  "version": "1.0.4",
+  "kind": "upstream",
+  "origin": "git+https://github.com/ljharb/call-bound.git",
+  "revision": "75d922c1f92a3de1ff9ab94453f45b5f64b50041",
+  "archiveSha256": "4e4ff6c822deafa4543a7e2132e25435bf07cee3e874e5d1b4f6d33fffa7ff3b",
+  "archiveUrl": "https://codeload.github.com/ljharb/call-bound/tar.gz/75d922c1f92a3de1ff9ab94453f45b5f64b50041",
+  "localArchive": "call-bound/source-1.0.4.tar.gz",
+  "licenses": {
+    "LICENSE": "5e325595b4ea8cfec3802f545b1def5d7b73e4a5b8e9ba63e32a320f67732292"
+  },
+  "npm": {
+    "call-bound@1.0.4": {
+      "license": "MIT",
+      "integrity": "sha512-+ys997U96po4Kx/ABpBCqhA9EuxJaQWDQg7295H4hBphv3IZg0boBKuwYpt4YXp6MZ5AmZQnU/tyMTlRpaSejg=="
+    }
+  }
+}

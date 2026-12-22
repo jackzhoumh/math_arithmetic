@@ -1,0 +1,19 @@
+{
+  "name": "has-property-descriptors",
+  "version": "1.0.2",
+  "kind": "upstream",
+  "origin": "git+https://github.com/inspect-js/has-property-descriptors.git",
+  "revision": "69037fc06a4ec7a5a14e66ea029f2769e243c454",
+  "archiveSha256": "68cef514f7b1afbb35f1f6c7e079879575c5eb2a959d91cb0e1d7db5e025e4d1",
+  "archiveUrl": "https://codeload.github.com/inspect-js/has-property-descriptors/tar.gz/69037fc06a4ec7a5a14e66ea029f2769e243c454",
+  "localArchive": "has-property-descriptors/source-1.0.2.tar.gz",
+  "licenses": {
+    "LICENSE": "0f0ca96f50793990031ebc488a38f7292ff70bce8ab6a8e5eeda674abc32ccdf"
+  },
+  "npm": {
+    "has-property-descriptors@1.0.2": {
+      "license": "MIT",
+      "integrity": "sha512-55JNKuIW+vq4Ke1BjOTjM2YctQIvCT7GFzHwmfZPGo5wnrgkid0YQtnAleFSqumZm4az3n2BS+erby5ipJdgrg=="
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "merge-stream",
+  "version": "2.0.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/grncdr/merge-stream.git",
+  "revision": "cf3b957fe7937f09c0c95f714b6076436f8516b3",
+  "archiveSha256": "d664b61b71f96e768af186defd74bbcb87cc348a15c7c1997e2fd7c5e8314e58",
+  "archiveUrl": "https://codeload.github.com/grncdr/merge-stream/tar.gz/cf3b957fe7937f09c0c95f714b6076436f8516b3",
+  "localArchive": "merge-stream/source-2.0.0.tar.gz",
+  "licenses": {
+    "LICENSE": "2cee71bf4612fc2efe1c6261e3f2b21f3c7259ef8a4f3593b095ae7a7bd65ad9"
+  },
+  "npm": {
+    "merge-stream@2.0.0": {
+      "license": "MIT",
+      "integrity": "sha512-abv/qOcuPfk3URPfDzmZU1LKmuw8kT+0nIHvKrKgFrwifol/doWcdA4ZqsWQ8ENrFKkd67Mfpo/LovbIUsbt3w=="
+    }
+  }
+}

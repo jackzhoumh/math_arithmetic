@@ -1,0 +1,21 @@
+{
+  "name": "antd",
+  "version": "6.7.2",
+  "kind": "upstream",
+  "origin": "https://github.com/ant-design/ant-design",
+  "revision": "abffdbe42a6d713fe1374bccdb5e75eb32f6ee96",
+  "archiveSha256": "d0db82d557b7731e026185d8424f10a79a9c9cefa518fbb91f20cfcdbec80d36",
+  "archiveUrl": "https://codeload.github.com/ant-design/ant-design/tar.gz/abffdbe42a6d713fe1374bccdb5e75eb32f6ee96",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "antd/ant-design-ant-design-abffdbe42a6d713fe1374bccdb5e75eb32f6ee96.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "3c82654bb472ebbcacc4c1ff00f94aa8c60c4b7ee011b16bafcbacecc3703458"
+  },
+  "npm": {
+    "antd@6.7.2": {
+      "license": "MIT",
+      "integrity": "sha512-pOYblXwhVNTUMpRcp2765YYW4i8aq8s3SOZYlP0I/ALI7l9zynXCfofLn+oaEezQeZlvFQFJXXmzK4qr0dXHLw=="
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "@rc-component/steps",
+  "version": "1.2.5",
+  "kind": "published-distribution",
+  "origin": "https://github.com/react-component/steps.git",
+  "revision": "1.2.5",
+  "sourceIssue": "Expanded npm release; independent upstream rebuild not verified.",
+  "licenses": {
+    "LICENSE": "53eb8e75d95517110e08f54e1c4007e2204f2de512cca6ca0ac2f9aeb4e6e0f8"
+  },
+  "npm": {
+    "@rc-component/steps@1.2.5": {
+      "license": "MIT",
+      "integrity": "sha512-f0K114h0K2V7WaETEAPjwyo+ycL4+8OIz1x8WgqJCymeUJti4yT9eoFU8HMB0VVcvyoJ/iAHyYc9jMs/HtJeaw=="
+    }
+  }
+}

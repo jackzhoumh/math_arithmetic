@@ -1,0 +1,22 @@
+{
+  "name": "react-is",
+  "version": "19.3.1",
+  "kind": "upstream",
+  "origin": "https://github.com/react/react",
+  "revision": "61aa00df822d0eb76d0362eb8b6fdd3527693efe",
+  "archiveSha256": "df6b860384f0be8bf6e3ca6ce970226c6be70be2f2cf1cb5ed0c7567b8e4dede",
+  "archiveUrl": "https://codeload.github.com/react/react/tar.gz/61aa00df822d0eb76d0362eb8b6fdd3527693efe",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "react/react-react-61aa00df822d0eb76d0362eb8b6fdd3527693efe.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "subdirectory": "packages/react-is",
+  "licenses": {
+    "LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+  },
+  "npm": {
+    "react-is@19.3.1": {
+      "license": "MIT",
+      "integrity": "sha512-RRieF6IyxQBkcK6pP8xOHprLTPW6QjRkbGdImtqNme+/hYVwCZkLQLdlZGOhUqXwkS9IEynaGvPJtv6XB/cz0Q=="
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "dunder-proto",
+  "version": "1.0.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/es-shims/dunder-proto.git",
+  "revision": "c6f4b69ab80c495777870f6a5f6a22db16ecaecb",
+  "archiveSha256": "91edf6002c792e29222165799382a87d4be5cce1239b0a1ff4a2fae73c93ccda",
+  "archiveUrl": "https://codeload.github.com/es-shims/dunder-proto/tar.gz/c6f4b69ab80c495777870f6a5f6a22db16ecaecb",
+  "localArchive": "dunder-proto/source-1.0.1.tar.gz",
+  "licenses": {
+    "LICENSE": "2b770a704c15de238c3f622b01b0044ddd60b49ee30608ea6991ebf19db7a7a1"
+  },
+  "npm": {
+    "dunder-proto@1.0.1": {
+      "license": "MIT",
+      "integrity": "sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A=="
+    }
+  }
+}

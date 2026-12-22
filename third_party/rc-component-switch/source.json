@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/switch",
+  "version": "1.0.3",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/switch",
+  "revision": "552d3205dea2f788d4de01bb2435275afd0d4b16",
+  "archiveSha256": "e750e2715ab3699401786931617f7be7ad14a3e4a622e96129e5d11639e3322c",
+  "archiveUrl": "https://codeload.github.com/react-component/switch/tar.gz/552d3205dea2f788d4de01bb2435275afd0d4b16",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "rc-component-switch/react-component-switch-552d3205dea2f788d4de01bb2435275afd0d4b16.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "5d0427088e37071c4b942de990f6365d5c2d195f3e957ce925322d184784e2eb"
+  },
+  "npm": {
+    "@rc-component/switch@1.0.3": {
+      "license": "MIT",
+      "integrity": "sha512-Jgi+EbOBquje/XNdofr7xbJQZPYJP+BlPfR0h+WN4zFkdtB2EWqEfvkXJWeipflwjWip0/17rNbxEAqs8hVHfw=="
+    }
+  }
+}

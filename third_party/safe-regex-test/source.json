@@ -1,0 +1,19 @@
+{
+  "name": "safe-regex-test",
+  "version": "1.1.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/ljharb/safe-regex-test.git",
+  "revision": "ea4173e88d68d8e9a95717fa5548a3ea524c2dc9",
+  "archiveSha256": "e8bd84eb33b1268b81b99c59a4334e12da53be3c2969fabe0513ac34f831ecce",
+  "archiveUrl": "https://codeload.github.com/ljharb/safe-regex-test/tar.gz/ea4173e88d68d8e9a95717fa5548a3ea524c2dc9",
+  "localArchive": "safe-regex-test/source-1.1.0.tar.gz",
+  "licenses": {
+    "LICENSE": "d90bf0a089da4cf43d644ed240a0b3825dcdb705e64e38371d56995a4cc9e4c5"
+  },
+  "npm": {
+    "safe-regex-test@1.1.0": {
+      "license": "MIT",
+      "integrity": "sha512-x/+Cz4YrimQxQccJf5mKEbIa1NzeCRNI5Ecl/ekmlYaampdNLPalVyIcCZNNH3MvmqBugV5TMYZXv0ljslUlaw=="
+    }
+  }
+}

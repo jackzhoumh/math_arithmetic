@@ -1,0 +1,19 @@
+{
+  "name": "human-signals",
+  "version": "2.1.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/ehmicky/human-signals.git",
+  "revision": "55a61f4716b23a817de686773ed0f7ec32901650",
+  "archiveSha256": "9cefcba9603afe9f9b2be7639bfcb200d26bc0ad44714b195f7d248cd24556b6",
+  "archiveUrl": "https://codeload.github.com/ehmicky/human-signals/tar.gz/55a61f4716b23a817de686773ed0f7ec32901650",
+  "localArchive": "human-signals/source-2.1.0.tar.gz",
+  "licenses": {
+    "LICENSE": "0f2c1c521a08ca2e202316a29c57cba39077ebe2618cf10f23df410f4047f60a"
+  },
+  "npm": {
+    "human-signals@2.1.0": {
+      "license": "Apache-2.0",
+      "integrity": "sha512-B4FFZ6q/T2jhhksgkbEW3HBvWIfDW85snkQgawt07S7J5QXTk6BkNV+0yAeZrM5QpMAdYlocGoljn0sJ/WQkFw=="
+    }
+  }
+}

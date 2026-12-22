@@ -1,0 +1,19 @@
+{
+  "name": "shebang-command",
+  "version": "2.0.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/kevva/shebang-command.git",
+  "revision": "003c4c7d6882d029aa8b3e5777716d726894d734",
+  "archiveSha256": "5032b2b5780d4fabac06ca987dfe29cd795dfdcecd15aeb181619504062c3e53",
+  "archiveUrl": "https://codeload.github.com/kevva/shebang-command/tar.gz/003c4c7d6882d029aa8b3e5777716d726894d734",
+  "localArchive": "shebang-command/source-2.0.0.tar.gz",
+  "licenses": {
+    "LICENSE": "69dee148a2cc470554dfa7142e830662062394d0fe67cddd379aba90dc60d6b3"
+  },
+  "npm": {
+    "shebang-command@2.0.0": {
+      "license": "MIT",
+      "integrity": "sha512-kHxr2zZpYtdmrN1qDjrrX/Z1rR1kG8Dx+gkpK1G4eXmvXswmcE1hTWBWYUzlraYw1/yZp6YuDY77YtvbN0dmDA=="
+    }
+  }
+}

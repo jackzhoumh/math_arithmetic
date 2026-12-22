@@ -1,0 +1,19 @@
+{
+  "name": "@javascript-obfuscator/estraverse",
+  "version": "5.4.0",
+  "kind": "upstream",
+  "origin": "git+ssh://git@github.com/estools/estraverse.git",
+  "revision": "0adc9e4977d30aae93c87bcd57b9f99c1b3e209b",
+  "archiveSha256": "6bd6ac0c0c450b01e67d8fc2be7302b8b577c441cf032c6fba3def83b671912d",
+  "archiveUrl": "https://codeload.github.com/estools/estraverse/tar.gz/0adc9e4977d30aae93c87bcd57b9f99c1b3e209b",
+  "localArchive": "javascript-obfuscator-estraverse/source-5.4.0.tar.gz",
+  "licenses": {
+    "LICENSE": "0e74697a68cebdcd61502c30fe80ab7f9e341d995dcd452023654d57133534b1"
+  },
+  "npm": {
+    "@javascript-obfuscator/estraverse@5.4.0": {
+      "license": "BSD-2-Clause",
+      "integrity": "sha512-CZFX7UZVN9VopGbjTx4UXaXsi9ewoM1buL0kY7j1ftYdSs7p2spv9opxFjHlQ/QGTgh4UqufYqJJ0WKLml7b6w=="
+    }
+  }
+}

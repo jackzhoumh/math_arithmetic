@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/listy",
+  "version": "1.4.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/listy",
+  "revision": "58c41349e204d9d8116fd2535d0db18918118bec",
+  "archiveSha256": "77a6b2541581c24a82a0434a050916e20e218a2f5bee30e7b720ee534d84bbe4",
+  "archiveUrl": "https://codeload.github.com/react-component/listy/tar.gz/58c41349e204d9d8116fd2535d0db18918118bec",
+  "sourceIssue": "Independent rebuild from this revision awaits its upstream build dependencies.",
+  "localArchive": "rc-component-listy/react-component-listy-58c41349e204d9d8116fd2535d0db18918118bec.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "4973f756e858531bdae451f98054278dabd2ef50fc4d3dbccc084ee35964ad3d"
+  },
+  "npm": {
+    "@rc-component/listy@1.4.0": {
+      "license": "MIT",
+      "integrity": "sha512-enNtH2D3nU00qqP+YFxG3V3rnaXpN6HecFUIc/Q5SjxFmg8Ab20os1odn90Bam5y+ZIiOh52HUqvu4HwZv8pkQ=="
+    }
+  }
+}

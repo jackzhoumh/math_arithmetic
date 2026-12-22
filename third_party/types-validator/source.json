@@ -1,0 +1,16 @@
+{
+  "name": "@types/validator",
+  "version": "13.15.11",
+  "kind": "published-distribution",
+  "origin": "https://github.com/DefinitelyTyped/DefinitelyTyped.git",
+  "sourceIssue": "The registry publication does not identify an independently verified upstream source revision.",
+  "npm": {
+    "@types/validator@13.15.11": {
+      "license": "MIT",
+      "integrity": "sha512-Hpk1k5wmmbVyQSJMDrr6p0BAoXEXQGwrruN6XIINxbN2EAK5RKhajZSWs3xqSSfU4+i/NhtF3EzlHE+KQt6n0Q=="
+    }
+  },
+  "licenses": {
+    "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "lzma-native",
+  "version": "8.0.6",
+  "kind": "upstream",
+  "origin": "git+https://github.com/addaleax/lzma-native.git",
+  "revision": "287f5ae4daf8240f9d8f73a9908264bb1d325480",
+  "archiveSha256": "f0aee011039b78bf3da79f915afcfb27c12da3283a9ebd9fd3fcce5def943839",
+  "archiveUrl": "https://codeload.github.com/addaleax/lzma-native/tar.gz/287f5ae4daf8240f9d8f73a9908264bb1d325480",
+  "localArchive": "lzma-native/source-8.0.6.tar.gz",
+  "licenses": {
+    "LICENSE": "9415b233c6c5a6fc3ac6977cde3530d149f45a61d86b2fd9611cbca4bf08f4e2"
+  },
+  "npm": {
+    "lzma-native@8.0.6": {
+      "license": "MIT",
+      "integrity": "sha512-09xfg67mkL2Lz20PrrDeNYZxzeW7ADtpYFbwSQh9U8+76RIzx5QsJBMy8qikv3hbUPfpy6hqwxt6FcGK81g9AA=="
+    }
+  }
+}

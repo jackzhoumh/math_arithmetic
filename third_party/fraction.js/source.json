@@ -1,0 +1,20 @@
+{
+  "name": "fraction.js",
+  "version": "4.3.7",
+  "kind": "upstream",
+  "origin": "git://github.com/rawify/Fraction.js.git",
+  "npm": {
+    "fraction.js@4.3.7": {
+      "license": "MIT",
+      "integrity": "sha512-ZsDfxO51wGAXREY55a7la9LScWpwv9RxIrYABrlvOFBlH/ShPnrtsXeuUIfXKKOVicNxQ+o8JTbJvjS4M89yew=="
+    }
+  },
+  "revision": "8c41c1da7739c4cace893d95fe78a9d35b3877c9",
+  "revisionEvidence": "publisher gitHead",
+  "localArchive": "fraction.js/Fraction.js-8c41c1da7739c4cace893d95fe78a9d35b3877c9.tar.gz",
+  "archiveUrl": "https://codeload.github.com/rawify/Fraction.js/tar.gz/8c41c1da7739c4cace893d95fe78a9d35b3877c9",
+  "archiveSha256": "b50ced84a531f7d146dd452176b9a917e933a290145f9ddb1dc67540404554db",
+  "licenses": {
+    "LICENSE": "ff20ef9f4a15b351e2708410108383a84e9c0ac715da852961b6f7a6299651fb"
+  }
+}

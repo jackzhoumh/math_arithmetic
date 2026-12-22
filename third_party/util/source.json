@@ -1,0 +1,19 @@
+{
+  "name": "util",
+  "version": "0.12.5",
+  "kind": "upstream",
+  "origin": "git://github.com/browserify/node-util.git",
+  "revision": "ef984721db7150f651800e051de4314c9517d42c",
+  "archiveSha256": "64fd3528ad2daf57e2c80d1684c0822ef9ec82f3919b64692ae049007268974f",
+  "archiveUrl": "https://codeload.github.com/browserify/node-util/tar.gz/ef984721db7150f651800e051de4314c9517d42c",
+  "localArchive": "util/source-0.12.5.tar.gz",
+  "licenses": {
+    "LICENSE": "6239c6144c31e58cf925c34483606969c555574d64ffa96518ab5d7f45c75d43"
+  },
+  "npm": {
+    "util@0.12.5": {
+      "license": "MIT",
+      "integrity": "sha512-kZf/K6hEIrWHI6XqOFUiiMa+79wE/D8Q+NCNAWclkyg3b4d2k7s0QGepNjiABc+aR3N1PAyHL7p6UcLY6LmrnA=="
+    }
+  }
+}

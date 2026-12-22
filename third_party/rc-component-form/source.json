@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/form",
+  "version": "1.8.6",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/field-form",
+  "revision": "7ffc620d6b1f0ca297201bdd3cd3abfbcc29407c",
+  "archiveSha256": "1618faffd4f2f65c926bbfac233382f7d9c6f5c9f33f62af9a5c863aec8473b6",
+  "archiveUrl": "https://codeload.github.com/react-component/field-form/tar.gz/7ffc620d6b1f0ca297201bdd3cd3abfbcc29407c",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-form/react-component-field-form-7ffc620d6b1f0ca297201bdd3cd3abfbcc29407c.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "8781f0ca192057330d7fbab763f8bcd3c8e671032f98e9cf1f8c82d6748e5654"
+  },
+  "npm": {
+    "@rc-component/form@1.8.6": {
+      "license": "MIT",
+      "integrity": "sha512-1EXVsSKPZC6kGrIqxVck7kAWM6T65b6et/n5wIcyiaIa41VrDshD0nVLHoBDEIZr2ATQsOP6icb4XQkNFMLBAw=="
+    }
+  }
+}

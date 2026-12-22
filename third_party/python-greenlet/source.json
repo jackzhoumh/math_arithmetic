@@ -1,0 +1,42 @@
+{
+  "name": "greenlet",
+  "version": "3.5.5",
+  "kind": "upstream",
+  "origin": "https://pypi.org/project/greenlet/3.5.5/",
+  "requiresDist": [
+    "Sphinx; extra == \"docs\"",
+    "furo; extra == \"docs\"",
+    "objgraph; extra == \"test\"",
+    "psutil; extra == \"test\"",
+    "setuptools; extra == \"test\""
+  ],
+  "localArchive": "python-greenlet/greenlet-3.5.5.tar.gz",
+  "archiveUrl": "https://files.pythonhosted.org/packages/0b/d8/7cc97c142388aef03f622e001c572c4f84e9252a439549d483f555771970/greenlet-3.5.5.tar.gz",
+  "archiveSha256": "adb4bae02e91a8e863e48b177e4014bdcac8a6b5e047ea1df687a61534b85e6c",
+  "wheels": {
+    "linux-x64": {
+      "url": "https://files.pythonhosted.org/packages/78/ac/5c5b959999b6f09c3026b5dfe171575bc3121c5236ce74f495096f25b203/greenlet-3.5.5-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl",
+      "size": 621439,
+      "sha256": "147b25a42e5ca5be3d42356e8f608b37af715a1c196e9bf9d1627f3341adfe1d"
+    },
+    "darwin-arm64": {
+      "url": "https://files.pythonhosted.org/packages/2e/7e/9ecd0285e3153532ae07aeb88063c43c72b4221cf0d4d123b02f3682e3ff/greenlet-3.5.5-cp312-cp312-macosx_11_0_universal2.whl",
+      "size": 295809,
+      "sha256": "49520f0c95a48b42cf55414b8e8479beb274ea70431afc33e3f79903c71f4380"
+    },
+    "darwin-x64": {
+      "url": "https://files.pythonhosted.org/packages/2e/7e/9ecd0285e3153532ae07aeb88063c43c72b4221cf0d4d123b02f3682e3ff/greenlet-3.5.5-cp312-cp312-macosx_11_0_universal2.whl",
+      "size": 295809,
+      "sha256": "49520f0c95a48b42cf55414b8e8479beb274ea70431afc33e3f79903c71f4380"
+    },
+    "win32-x64": {
+      "url": "https://files.pythonhosted.org/packages/de/30/1f42b88dc587b5899ee50616ad56ee40cafaf225df4fb829f10183c62a5c/greenlet-3.5.5-cp312-cp312-win_amd64.whl",
+      "size": 324171,
+      "sha256": "49ddacd36af37735fab103846f4ee4d18a492dde72730d1699c0c8ebe30d9f18"
+    }
+  },
+  "licenses": {
+    "LICENSE": "769831d6e5dfaf2c20802faccff1fafb4c2025dd8f6253dfa47fcad59d4d0979",
+    "LICENSE.PSF": "e5ff3c23c110e494cd7d736c10fd96d462457bafeca310840db6527298c7d46b"
+  }
+}

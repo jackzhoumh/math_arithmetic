@@ -1,0 +1,20 @@
+{
+  "name": "typed-function",
+  "version": "4.2.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/josdejong/typed-function.git",
+  "npm": {
+    "typed-function@4.2.1": {
+      "license": "MIT",
+      "integrity": "sha512-EGjWssW7Tsk4DGfE+5yluuljS1OGYWiI1J6e8puZz9nTMM51Oug8CD5Zo4gWMsOhq5BI+1bF+rWTm4Vbj3ivRA=="
+    }
+  },
+  "revision": "fc6529fc75899aa2b55c7216ad3bf6464257e9cb",
+  "revisionEvidence": "publisher gitHead",
+  "localArchive": "typed-function/typed-function-fc6529fc75899aa2b55c7216ad3bf6464257e9cb.tar.gz",
+  "archiveUrl": "https://codeload.github.com/josdejong/typed-function/tar.gz/fc6529fc75899aa2b55c7216ad3bf6464257e9cb",
+  "archiveSha256": "741834b129911e653426b281302205816edc57d5d38ccc5ba9fd40ac2c2c68bd",
+  "licenses": {
+    "LICENSE": "0efa8c81fc2a1e8c668d49cdc60e48e9f2affdb3ee736462ace669ffe44a5dcf"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "@rc-component/virtual-list",
+  "version": "1.6.0",
+  "kind": "upstream",
+  "origin": "https://github.com/react-component/virtual-list",
+  "revision": "91057da94766140834f0f2d5fab85c2d56e670cf",
+  "archiveSha256": "755a0c7438d9a96e01b65a25e48b85ddc17418d6252aecbadd6942f2fec4ab24",
+  "archiveUrl": "https://codeload.github.com/react-component/virtual-list/tar.gz/91057da94766140834f0f2d5fab85c2d56e670cf",
+  "sourceIssue": "An independent package build from this revision has not been verified.",
+  "localArchive": "rc-component-virtual-list/react-component-virtual-list-91057da94766140834f0f2d5fab85c2d56e670cf.tar.gz",
+  "revisionEvidence": "publisher gitHead",
+  "licenses": {
+    "LICENSE": "59d606be3d687e4dfcaecb9aebcebeb048c940ee613a4a820b759e0345d31e8d"
+  },
+  "npm": {
+    "@rc-component/virtual-list@1.6.0": {
+      "license": "MIT",
+      "integrity": "sha512-aHPlTWVtfgDmzb4oJNrqBW1yeEdFeIS28EoJLQ/dGBgZPRlrQ84c2Rk/Il6JxDUV5P7FDtNFD0aXc7EB22kR3Q=="
+    }
+  }
+}

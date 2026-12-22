@@ -1,0 +1,19 @@
+{
+  "name": "cssesc",
+  "version": "3.0.0",
+  "kind": "upstream",
+  "origin": "git+https://github.com/mathiasbynens/cssesc.git",
+  "revision": "cb894eb42f27c8d3cd793f16afe35b3ab38000a1",
+  "archiveSha256": "be12fdc7f8beaee66ce4dc805b960476b931b85688f6d207715407286ddf001a",
+  "archiveUrl": "https://codeload.github.com/mathiasbynens/cssesc/tar.gz/cb894eb42f27c8d3cd793f16afe35b3ab38000a1",
+  "localArchive": "cssesc/source-3.0.0.tar.gz",
+  "licenses": {
+    "LICENSE": "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a"
+  },
+  "npm": {
+    "cssesc@3.0.0": {
+      "license": "MIT",
+      "integrity": "sha512-/Tb/JcjK111nNScGob5MNtsntNM1aCNUDipB/TkwZFhyDrrE47SOx/18wF2bbjgc3ZzCSKW1T5nt5EbFoAz/Vg=="
+    }
+  }
+}

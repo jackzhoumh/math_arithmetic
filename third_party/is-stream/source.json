@@ -1,0 +1,19 @@
+{
+  "name": "is-stream",
+  "version": "2.0.1",
+  "kind": "upstream",
+  "origin": "git+https://github.com/sindresorhus/is-stream.git",
+  "revision": "fb8caed475b4107cee3c22be3252a904020eb2d4",
+  "archiveSha256": "84d01b48a49f0c61e6b0db191dfc9acbc750a38f1111b72a1cb23fac6687800f",
+  "archiveUrl": "https://codeload.github.com/sindresorhus/is-stream/tar.gz/fb8caed475b4107cee3c22be3252a904020eb2d4",
+  "localArchive": "is-stream/source-2.0.1.tar.gz",
+  "licenses": {
+    "LICENSE": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+  },
+  "npm": {
+    "is-stream@2.0.1": {
+      "license": "MIT",
+      "integrity": "sha512-hFoiJiTl63nn+kstHGBtewWSKnQLpyb155KHheA1l39uvtO9nWIop1p3udqPcUd/xbF1VLMO4n7OI6p7RbngDg=="
+    }
+  }
+}
